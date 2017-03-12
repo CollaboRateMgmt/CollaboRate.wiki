@@ -30,10 +30,10 @@ As of now the project is in the process of releasing the first version of the to
   - Superior/impeccable code, documentation and design quality, through processes that effectively define technical role specializations and SPOCs (Single Point of Contacts) who are responsible for integration and review the work done by the crowd. The work done by the SPOCs can further be supported, reduced and eventually eliminated by indentified software tools, that can be created (or may already exist) as separate open source projects.
 
 # Sounds too good to be true! How is it possible?
-The tool, process and philosophy definitively address issues related to 3 core limitations of the traditional job-based economy, in novel ways that (as far as we are aware) are not known or used elsewhere:
-- intellectual work measurement, especially software work measurement
-- intellectual property security, especially when a project team consists of a large number of people
-- skill levels needed for work that is traditionally outsourced to a team of people
+The tool, process and philosophy definitively address 3 core areas of the traditional job-based economy, in novel ways that (as far as we are aware) are not known or used elsewhere:
+- Intellectual work measurement, especially software work measurement
+- Intellectual property security, especially when a project team consists of a large number of people
+- Skill levels needed for work that is traditionally outsourced to a team of people
 
 Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people, and on asking them to come to an office every day. This will in turn allow successful organizations that provide wage-based rather than salary-based payments to their employees, and also allow people to work from home.
 
