@@ -33,7 +33,9 @@ The tool, process and philosophy definitively address issues related to 3 core l
 - intellectual work measurement, especially software work measurement
 - intellectual property security, especially when a project team consists of a large number of people
 - skill levels needed for work that is traditionally outsourced to a team of people
-Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people and keeping an eye on them in an 'office' location.
+
+Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people, and on asking them to come to an office every day. This will in turn allow successful organizations that provide wage-based rather than salary-based payments to their employees, and also allow people to work from home.
+
 
 # Where do I begin to learn?
 You are encouraged to start playing around with the tool and also simultaneously read up on the philosophy and process recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
