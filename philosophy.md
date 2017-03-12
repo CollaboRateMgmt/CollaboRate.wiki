@@ -25,7 +25,7 @@ Let's take a closer look at what each saying could mean in the context of how ma
 
 | **"Many hands make light work."**  | **Too many cooks spoil the broth."** |
 | ------------- | ------------- |
-| To build something worthwhile in a worthwhile time-frame, many people are usually needed.   | Too many people in the same project will result in chaos.  |
+| To build something worthwhile in a worthwhile time-frame, many people are usually needed.   | Too many people in the same project will result in chaos, including damages caused by mal-intentioned 'cooks'.  |
 | Having a huge amount of work done by a person is of NO USE unless the project or product succeeds in terms of time, scope and quality, since in case of project failure, no one will get any reward.  | Too many people in a project reduce the profit that can be earned by each project member.  |
 | Pieces of work should be as 'light' (easy) as possible so that all may participate, whether genius, layman or even simpleton.| Too many people in a project will make it difficult to understand who has done what and so how much to reward.|
 |Key point: Big work divided by lots of people = Small, Easy Work | Key point: We need to have ideally just a single person who knows and controls almost everything about the 'taste' of the project |
@@ -35,8 +35,8 @@ As mentioned earlier, **a good change is one that exploits its advantages and ef
 
 | Challenges  | Solutions |
 | ------------- | ------------- |
-|Too many people in the same project will result in chaos.|This is a solvable technical problem. Organize and manage people using tools and processes. |
+|Too many people in the same project will result in chaos,  including damages caused by mal-intentioned 'cooks'.|This is a solvable technical problem. Organize, incentivize and manage people and IP, using tools and processes. |
 |Too many people in a project reduce the profit that can be earned by each project member.|This is a non-issue; there is enough work available in the world from which people can earn. It is not good to delay work because we are too lazy to search for other work.|
 |Too many people in a project will make it difficult to understand who has done what and so how much to reward.|This is a solvable technical problem. It requires defining an 'indisputable' measure of intellectual work, and having a process of work measurement and reward that is trustworthy, automated, free from human error and can be easily audited by a third party and in fact all the project members, in case the system of reward is challenged. |
 |Key point: We need to have ideally just a single person who knows and controls almost everything about the 'taste' of the project|Solution considering the key point: We shall have a single person who knows and controls almost everything about he 'taste' of the project. However this person's workload should be very small part of the entire work in the project.|
-|Challenge and Opportunity Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|Solution Summary: We can manage the cooks properly since it is just a set of solvable technical problems. We simply need to develop certain tools and processes to address these problems.|
+|Challenge and Opportunity Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|Solution Summary: We can manage the cooks properly since having so many of them will just raise a set of solvable technical problems. We simply need to develop certain tools and processes that solve these problems. These tools and processes though they may sound radical, are actually quite simple and easy to develop, remember, use and follow.|
