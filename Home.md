@@ -25,3 +25,14 @@ The system can trivially be used for open source development as well. Developers
   - Reduced financial risk especially when the crowd size per project is maximized, through a set of defined processes that shares the financial risks and burdens with the crowd.
   - Superior/impeccable code, documentation and design quality, through processes that effectively define technical role specializations and SPOCs (Single Point of Contacts) who are responsible for integration and review the work done by the crowd. The work done by the SPOCs can further be supported, reduced and eventually eliminated by indentified software tools, that can be created (or may already exist) as separate open source projects.
 
+
+# Sounds too good to be true! How does/will it work?
+The tool, process and philosophy definitively address issues related to 3 core limitations of the traditional job-based economy:
+- intellectual work measurement, especially software work measurement
+- intellectual property security, especially when a project team consists of a large number of people
+- skill levels needed for work that is traditionally outsourced to a team of people
+Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people and keeping an eye on them in an 'office' location.
+
+The tool and process also reduce task complexity and prior project/technical knowledge needed to participate in the project, to a minimum. This in turn allows for mass participation by a large number of people (the 'crowd') in the project. People are free to do as much or as little work as they can, when they can and where they can. Though anyone can take up any work, a system of financial penalties exists so that crowd members cannot cause harm to the project. In general most people except the really unintelligent would find a vast earning potential despite this system of financial penalties in place.
+
+Once the process and the tool are stabilized and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
