@@ -4,4 +4,4 @@ The problems and solutions for managing Work Allocation, Quality and Security fo
 |----|----|----|
 |Who will break down the project work so that it can be allocated to the large crowd?|The crowd will themselves break down the work|Fight fire with fire|  
 |What work will the crowd actually do?|They will do the work of breaking down the work|
-|How to ensure that each piece of work allocated is of the same size?|The work to be broken down will be limited to 300 words maximum. The significant intellectual effort will be to break down the work into 2 parts. Since everyone breaks down the work into the same number of parts (2), so the work is as same-sized as possible.|todo|
+|How to ensure that each piece of work allocated is of the same size?|The work to be broken down will be a problem statement limited to 300 words maximum. The significant intellectual effort will be to break down the work into 2 parts. Since everyone breaks down the work into the same number of parts (2), so the work is as same-sized as possible.|todo|
