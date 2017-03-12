@@ -7,11 +7,12 @@ This work is not intended to represent the views of any of the founder member's 
 MIT
 
 # What is CollaboRate?
-CollaboRate is a tool, process and philosophy to facilitate crowdsourcing of for-profit, closed-source software development to a level where it becomes the most common way of working in the commercial IT industry. Along with certain processes and philosophies in place, it can also cater to software testing, maintenance and support. The system can trivially be used for open source development as well. It may be useful for any collaborative intellectual endeavor outside software development.  It may be applied in general to overcome the limitations of the job-based enconomy, to give rise to a new kind of economy where individuals have more freedom and opportunities to earn.  
+CollaboRate is a tool, process and philosophy to facilitate crowdsourcing of for-profit, closed-source software development to a level where it becomes the most common way of working in the commercial IT industry. Along with certain processes and philosophies in place, it can also cater to software testing, maintenance and support. The system can trivially be used for open source development as well. It may be useful for any collaborative intellectual endeavor outside software development.  It may be applied in general to overcome the limitations of the job-based economy, to give rise to a new kind of economy where individuals have more freedom and opportunities to earn.  
 
-It allows the maximum number of people possible, to simultaneously work on the same project, allowing the benefits of 'many hands make light work', with tool and process in place to avoid the traditional issue of 'too many cooks spoil the broth'. People can collaborate with each other in a for-profit, closed-source model that protects the intellectual property of the crowd as a whole. At the same time, it allows people to rate each others' contributions in an as-transparent-as-possible, accurate and indisputable way. Hence the name 'CollaboRate'.
+The system can trivially be used for open source development as well. Developers could earn via this model, perhaps in conjunction with other open source business models such as open-source bounty.
 
-The system can trivially be used for open source development as well. Developers could earn via this tool and process, perhaps in conjuction with other open source business models such as open-source bounty.
+# Why the name 'CollaboRate' ?
+It allows the maximum number of people possible, to simultaneously work on the same project, allowing the benefits of 'many hands make light work', with a philosophy, process and tool in place to avoid the traditional issue of 'too many cooks spoil the broth'. People can collaborate with each other in a for-profit, closed-source model that protects the intellectual property of the crowd as a whole. At the same time, it allows people to *rate* (appraise) each others' contributions in an as-transparent-as-possible, accurate and indisputable way. Hence the name 'CollaboRate'.
 
 # Who's using it?
 As of now the project is in the process of releasing the first version of the tool, as well as the documentation for the process and philosophy needed to utilize the tool effectively.
@@ -39,4 +40,4 @@ Solving these limitations will allow organizations/projects to not have to rely 
 
 # Where do I begin to learn?
 You are encouraged to start playing around with the tool (it can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip) ).
-You should also simultaneously read up on the philosophy and process recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
+You should also simultaneously read up on the [philosophy](philosophy) and [process](process) recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
