@@ -11,7 +11,7 @@ CollaboRate is a tool and a process to facilitate crowdsourcing of for-profit, c
 
 It allows the maximum number of people possible, to simultaneously work on the same project. People can collaborate with each other in a for-profit, closed-source model that protects the intellectual property of the crowd as a whole. At the same time, it allows people to rate each other's contributions in an as-transparent-as-possible, accurate and indisputable way. Hence the name 'CollaboRate'.
 
-The system can trivially be used for open source development as well. Developers could earn via this tool and process, perhaps with models such as open-source bounty.
+The system can trivially be used for open source development as well. Developers could earn via this tool and process, perhaps in conjuction with other open source business models such as open-source bounty.
 
 # Features
  The tool, process and philosophy aim to provide the following features:
