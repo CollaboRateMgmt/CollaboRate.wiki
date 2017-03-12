@@ -37,7 +37,8 @@ The tool, process and philosophy definitively address issues related to 3 core l
 
 Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people, and on asking them to come to an office every day. This will in turn allow successful organizations that provide wage-based rather than salary-based payments to their employees, and also allow people to work from home.
 
-
 # Where do I begin to learn?
 You are encouraged to start playing around with the tool (it can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip) ).
-You should also simultaneously read up on the [philosophy](philosophy) and [process](process) recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
+You should also simultaneously read up on the [philosophy](philosophy) and [process](process) recommended to be followed while using the tool. 
+
+Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
