@@ -38,4 +38,5 @@ Solving these limitations will allow organizations/projects to not have to rely 
 
 
 # Where do I begin to learn?
-You are encouraged to start playing around with the tool and also simultaneously read up on the philosophy and process recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
+You are encouraged to start playing around with the tool (it can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip) ).
+You should also simultaneously read up on the philosophy and process recommended to be followed while using the tool. Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
