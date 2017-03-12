@@ -19,4 +19,4 @@ When the change is as fundamental as proposing a new way of working with intelle
 The essential change that this tool and philosophy is proposing, is to have a huge 'crowd' of people working on the same project at the same time. The number of people that the tool may facilitate to work on the same project at the same time, as well as the size of the work that each person does for the problem, could well be labelled as 'ridiculous and absurd' by conventional project management standards and practices. The advantages of this changed way of working can be best summarized by the following saying:  
 **"Many hands make light work."**  
 ...whereas the current disadvantages of this changed way of working can be best summarized by the following saying:  
-**Too may cooks spoil the broth."**
+**Too many cooks spoil the broth."**
