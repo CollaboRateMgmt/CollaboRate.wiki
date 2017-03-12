@@ -30,3 +30,10 @@ Let's take a closer look at what each saying could mean in the context of how ma
 | Pieces of work should be as 'light' (easy) as possible so that all may participate, whether genius, layman or even simpleton.| Too many people in a project will make it difficult to understand who has done what and so how much to reward.|
 |Key point: Big work divided by lots of people = Small, Easy Work | Key point: We need to have ideally just a single person who knows and controls almost everything about the 'taste' of the project |
 |Opportunity and Challenge Summary: Many hands make light work, but how to manage so many hands? | Challenge and Opportunity Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|
+
+As mentioned earlier, **a good change is one that exploits its advantages and effectively handles its disadvantages**. Now, let's see at a high level how to manage the disadvantages elaborated based on the saying 'Too many cooks spoil the broth':
+
+| Challenges  | Solutions |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
