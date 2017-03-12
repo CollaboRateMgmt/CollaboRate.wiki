@@ -20,3 +20,12 @@ The essential change that this tool and philosophy is proposing, is to have a hu
 **"Many hands make light work."**  
 ...whereas the current disadvantages of this changed way of working can be best summarized by the following saying:  
 **Too many cooks spoil the broth."**
+
+Let's take a closer look at what each saying could mean in the context of how many people we should have in a project:
+
+| **"Many hands make light work."**  | **Too many cooks spoil the broth."** |
+| ------------- | ------------- |
+| To build something worthwhile in a worthwhile time-frame, many people are usually needed.   | Too many people in the same project will result in chaos.  |
+| Having a huge amount of work done by a person is of NO USE unless the project or product succeeds in terms of time, scope and quality, since in case of project failure, no one will get any reward.  | Too many people in a project reduce the profit that can be earned by each project member.  |
+| Pieces of work should be as 'light' (easy) as possible so that all may participate, whether genius, layman or even simpleton.| Too many people in a project will make it difficult to understand who has done what and so how much to reward.|
+|Summary: Many hands make light work, but how to manage so many hands? | Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|
