@@ -1,9 +1,22 @@
 # Why should a Software Tool need a Philosophy?
 
-- Because very frankly speaking, the scope of this tool/project is currently limited. It needs to be supplemented with a strong shared vision and accompanying processes. These processes are currently not automated and would remain very challenging to automate for perhaps years to come. However the tool in its current form still remains highly beneficial and should be utilized as soon as possible.
-- Because it needs several people to think in a different way, that may be considered as highly unconventional, even disruptive. As people start experimenting and then working with the tool, they are undoubtedly going to experience doubts and unforeseen issues that even the project founder cannot anticipate. The project will need a fundamental and indisputable philosophy to keep it going.
+- Because very frankly speaking, the scope of this tool/project is currently limited. The people-intensive subject of this tool is such that it needs to be supplemented with a strong shared vision and accompanying processes. These processes are currently not automated and would remain very challenging to automate for perhaps years to come. However the tool in its current form still remains highly beneficial and should be utilized as soon as possible.
+- Because in order for mass use and to thereby realize its potential, it needs several people to think in a different way that may be considered as highly unconventional, even disruptive. As people start experimenting and then working with the tool, they are undoubtedly going to experience doubts and unforeseen issues that even the project founder cannot anticipate. The project will need a fundamental and indisputable philosophy to keep it going.
 - Because using this tool will probably entail sacrificing individual productivity and even technical learning opportunities, in order to achieve the best overall project performance and harmony between the project collaborators. To make this kind of sacrifice, people need to thoroughly understand and appreciate the 'big picture' i.e. the positive impact that enhanced collaboration and automatic rating of contributions would have on the IT industry and other intellectual property-intensive industries in general.
 - Only when the philosophy behind the tool and the motivation for the tool is thoroughly understood by the community, will technical issues with the tool or process by solved by contributors other than the founder.
 
 # Beliefs and Thoughts that make up the Philosophy
 
+Things are the way that they are, for good and strong reasons. It does not mean that they cannot be improved. 
+
+At the heart of improvement of any system, lies the concept that any proposed change will have both advantages as well as disadvantages. A good change is one that exploits the advantages and effectively handles the disadvantages. 
+
+When the change is as fundamental as proposing a new way of working with intellectual property, the advantages and disadvantages of the changed way of working can best be summarized by citing contradictory sayings/proverbs. There are many sayings that contradict each other! For example:  
+**"Look before you leap."**  
+...contradicts:  
+**"He who hesitates, is lost."**
+
+The essential change that this tool and philosophy is proposing, is to have a huge 'crowd' of people working on the same project at the same time. The number of people that the tool may facilitate to work on the same project at the same time, as well as the size of the work that each person does for the problem, could well be labelled as 'ridiculous and absurd' by conventional project management standards and practices. The advantages of this changed way of working can be best summarized by the following saying:  
+**"Many hands make light work."**  
+...whereas the current disadvantages of this changed way of working can be best summarized by the following saying:  
+**Too may cooks spoil the broth."**
