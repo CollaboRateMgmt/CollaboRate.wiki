@@ -13,6 +13,9 @@ It allows the maximum number of people possible, to simultaneously work on the s
 
 The system can trivially be used for open source development as well. Developers could earn via this tool and process, perhaps in conjuction with other open source business models such as open-source bounty.
 
+# Who is using it?
+As of now the project is in the process of releasing the first version of the tool and the documentation for the process and philosophy needed to utilize the tool effectively.
+
 # Features
  The tool, process and philosophy aim to provide the following features:
 - As far as practically possible, define a universal, accurate and indisputable measure of intellectual work. This will form the sole basis for determining the earnings of the crowd member. This eliminates errors and injustices done when humans appraise people. It will allow groups, organizations and economies to move past the inaccuracies of the traditional job-salary-increment-jobmarket system. People can earn as much (or as less) as they deserve, based solely on their true intellectual effort.
