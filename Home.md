@@ -7,8 +7,7 @@ This work is not intended to represent the views of any of the founder member's 
 MIT
 
 # What is CollaboRate?
-CollaboRate is a tool and a process to facilitate crowdsourcing of for-profit, closed-source software development, testing, maintenance and support, to a level where it becomes the most common way of working in the commercial IT industry. The system can trivially be used for open source development as well. Finally it may be useful for any collaborative initiative beyond software development. For more information please visit the project wiki page at:
-https://github.com/sohrabsaran/CollaboRate/wiki
+CollaboRate is a tool and a process to facilitate crowdsourcing of for-profit, closed-source software development, testing, maintenance and support, to a level where it becomes the most common way of working in the commercial IT industry. The system can trivially be used for open source development as well. Finally it may be useful for any collaborative initiative beyond software development.
 
 It holds the promise of allowing the maximum number of people possible, to simultaneously work on the same project. People can collaborate with each other in a for-profit, closed-source model that protects the intellectual property of the crowd as a whole. At the same time, it allows people to rate each other's contributions in an as-transparent-as-possible, accurate and indisputable way. Hence the name 'CollaboRate'.
 
