@@ -1,0 +1,1 @@
+# Solutions for managing work allocation, quality and security in case of very large number of people in the same project
