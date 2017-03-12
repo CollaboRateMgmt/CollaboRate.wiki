@@ -34,7 +34,7 @@ Let's take a closer look at what each saying could mean in the context of how ma
 As mentioned earlier, **a good change is one that exploits its advantages and effectively handles its disadvantages**. Now, let's see at a high level how to manage the disadvantages elaborated based on the saying 'Too many cooks spoil the broth':
 
 | Challenges  | Solutions | Detailed Solutions |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 |Too many people in the same project will result in chaos,  including damages caused by mal-intentioned 'cooks'.|This is a solvable technical problem. Organize, incentivize and manage people and IP, using tools and processes. | Solution for managing very large of people in the same project. |
 |Too many people in a project reduce the profit that can be earned by each project member.|This is a non-issue; there is enough work available in the world from which people can earn. It is not good to delay work because we are too lazy to search for other work.|N.A.|
 |Too many people in a project will make it difficult to understand who has done what and so how much to reward.|This is a solvable technical problem. It requires defining an 'indisputable' measure of intellectual work, and having a process of work measurement and reward that is trustworthy, automated, free from human error and can be easily audited by a third party and in fact all the project members, in case the system of reward is challenged. |Solution for tracking and measuring contributions and detection of tampering with contribution data |
