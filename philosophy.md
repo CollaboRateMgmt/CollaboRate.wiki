@@ -9,14 +9,14 @@
 
 Things are the way that they are, for good and strong reasons. It does not mean that they cannot be improved. 
 
-At the heart of improvement of any system, lies the concept that any proposed change will have both advantages as well as disadvantages. A good change is one that exploits the advantages and effectively handles the disadvantages. 
+At the heart of improvement of any system, lies the concept that any proposed change will have both advantages as well as disadvantages. **A good change is one that exploits its advantages and effectively handles its disadvantages.** 
 
-When the change is as fundamental as proposing a new way of working with intellectual property, the advantages and disadvantages of the changed way of working can best be summarized by citing contradictory sayings/proverbs. There are many sayings that contradict each other! For example:  
+When the change is so major that it may involve a 'paradigm shift', its advantages and disadvantages can best be summarized by citing contradictory sayings/proverbs. There are many sayings that contradict each other! For example:  
 **"Look before you leap."**  
 ...contradicts:  
 **"He who hesitates, is lost."**
 
-The essential change that this tool and philosophy is proposing, is to have a huge 'crowd' of people working on the same project at the same time. The number of people that the tool may facilitate to work on the same project at the same time, as well as the size of the work that each person does for the problem, could well be labelled as 'ridiculous and absurd' by conventional project management standards and practices. The advantages of this changed way of working can be best summarized by the following saying:  
+The essential change that this tool and philosophy is proposing, is to have a huge 'crowd' of people working on the same project at the same time. The large number of people that the tool may facilitate to work on the same project at the same time, could well be labelled as 'ridiculous and absurd' by conventional project management standards and practices. So could the small size of the work that each person does for the project. The advantages of this changed way of working can be best summarized by the following saying:  
 **"Many hands make light work."**  
 ...whereas the current disadvantages of this changed way of working can be best summarized by the following saying:  
 **Too many cooks spoil the broth."**
@@ -28,4 +28,5 @@ Let's take a closer look at what each saying could mean in the context of how ma
 | To build something worthwhile in a worthwhile time-frame, many people are usually needed.   | Too many people in the same project will result in chaos.  |
 | Having a huge amount of work done by a person is of NO USE unless the project or product succeeds in terms of time, scope and quality, since in case of project failure, no one will get any reward.  | Too many people in a project reduce the profit that can be earned by each project member.  |
 | Pieces of work should be as 'light' (easy) as possible so that all may participate, whether genius, layman or even simpleton.| Too many people in a project will make it difficult to understand who has done what and so how much to reward.|
-|Summary: Many hands make light work, but how to manage so many hands? | Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|
+|Key point: Big work divided by lots of people = Small, Easy Work | Key point: We need to have ideally 1 person who knows and controls almost everything about the 'taste' of the project |
+|Opportunity and Challenge Summary: Many hands make light work, but how to manage so many hands? | Challenge and Opportunity Summary: Too many cooks spoil the broth, but if we were to manage these cooks properly, we could have a lot of broth|
