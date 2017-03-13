@@ -7,7 +7,9 @@ This work is not intended to represent the views of any of the founder member's 
 MIT
 
 # What is CollaboRate?
-CollaboRate is a tool, process and philosophy to facilitate crowdsourcing of for-profit, closed-source software development to a level where it becomes the most common way of working in the commercial IT industry. Along with certain processes and philosophies in place, it can also cater to software testing, maintenance and support. The system can trivially be used for open source development as well. It may be useful for any collaborative intellectual endeavor outside software development.  It may be applied in general to overcome the limitations of the job-based economy, to give rise to a new kind of economy where individuals have more freedom and opportunities to earn.  
+CollaboRate is a tool, process and philosophy to facilitate crowdsourcing of for-profit, closed-source software development. Along with certain processes and philosophies in place, it can also cater to software testing, maintenance and support. It will become the most common way of working in the commercial IT industry due to benefits that it will provide customers, organizations and IT workers alike. The most interesting benefits would be for IT workers who will enjoy more freedom and opportunities than ever before.
+
+The system can trivially be used for open source development as well. It may be useful for any collaborative intellectual endeavor outside software development.  It may be applied in general to overcome the limitations of the job-based economy, to give rise to a new kind of economy where individuals have more freedom and opportunities to earn.  
 
 The system can trivially be used for open source development as well. Developers could earn via this model, perhaps in conjunction with other open source business models such as open-source bounty.
 
@@ -37,8 +39,8 @@ The tool, process and philosophy definitively address 3 core areas of the tradit
 
 Solving these limitations will allow organizations/projects to not have to rely on traditional methods of appraising people, and on asking them to come to an office every day. This will in turn allow successful organizations that provide wage-based rather than salary-based payments to their employees, and also allow people to work from home.
 
-# Where do I begin to learn?
-You are encouraged to start playing around with the tool (it can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip) ).
-You should also simultaneously read up on the [philosophy](philosophy) and [process](process) recommended to be followed while using the tool. 
+# Getting started
+You should first read up on the [philosophy and the derived process](philosophy) to be followed while using the tool.  
+Next you are encouraged to try out the tool (it can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip) ) keeping in mind where how and why it fits into the philosophy and process.
 
 Once the tool, process and philosophy are fully stabilized, understood and popularized, existing large IT organizations or a community of people working part-time can start experiments with the process and the tool, in order to validate its expected benefits.
