@@ -1,6 +1,6 @@
 The problems and solutions for managing Work Allocation, Quality and Security for a very large number of people (the 'crowd') participating in the same project, are as follows:
 
-|Problem|Solution(Process)|Philosophy behind the solution|
+|Problem|Solution(Process, Technology)|Philosophy behind the solution|
 |----|----|----|
 |Who will break down the project work so that it can be allocated to the large crowd?|The large crowd will themselves break down the work into a large number of parts.|Fight fire with fire.|  
 |What work will the crowd actually do?|They will do the work of breaking down the project's initial problem statement(s), into smaller and smaller parts until no further work breakdown is needed. Specifically in the case of software development, project problem statements (requirements) are broken down into sub-requirements, then simple use cases, then functions, sub-functions and finally, leaf functions. Each part must describe itself fully and have no irrelevant/unwanted description. **The CollaboRate tool is a 'wizard' that guides members of the crowd to break down their assigned tasks, especially at the simple use case  and function level where new/complex concepts are involved in the breakdown.** |Many hands make light work. If the work per hand is to break a given problem statement into  parts, it is the lightest work possible on that problem statement, and allows as many hands as possible in the project. |
