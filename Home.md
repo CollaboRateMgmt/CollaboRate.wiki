@@ -5,6 +5,6 @@ This process and tool allows the most number of people possible, to work on the 
 
 # Getting started
 First go through the project's readme file (introduction to the project).  You should then read up on the [philosophy and the derived process](philosophy) to follow while using the tool.  
-Next, try out the tool. It can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip). Keeping in mind where, how and why it fits into the philosophy and process.
+Next, try out the tool. It can be downloaded from [here](https://github.com/sohrabsaran/CollaboRate/archive/master.zip). Keep in mind where, how and why it fits into the philosophy and process.
 
 Next, we need to understand, debate,  test and stabilize the philosophy, process and tool . We also need experiments to confirm the process and tool. Volunteers may contact me at sohrabsaran@gmail.com .
