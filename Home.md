@@ -1,4 +1,4 @@
-Please visit [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md) for the introduction to this project.
+You should have come to this page from [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md). The readme file contains the introduction to this project.
 
 # Why the name 'CollaboRate' ?
 This process and tool allows the most number of people possible, to work on the same project at the same time. So it maximizes the power of collaboration. It also allows people to *rate* (appraise) each others' contributions. The rating is accurate, fair and transparent. Hence the name 'CollaboRate'.
