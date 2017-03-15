@@ -1,7 +1,7 @@
 Please visit [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md) for the introduction to this project.
 
 # Why the name 'CollaboRate' ?
-It allows the maximum number of people possible, to simultaneously work on the same project, maximizing the power of collaboration. At the same time, it allows people to *rate* (appraise) each others' contributions in an as-transparent-as-possible, accurate and indisputable way. Hence the name 'CollaboRate'.
+It allows the maximum number of people possible, to simultaneously work on the same project, maximizing the power of collaboration. At the same time, it allows people to *rate* (appraise) each others' contributions in an accurate, fair and transparent way. Hence the name 'CollaboRate'.
 
 # Getting started
 After going through the project's readme file (introduction to the project), you should first read up on the [philosophy and the derived process](philosophy) to be followed while using the tool.  
