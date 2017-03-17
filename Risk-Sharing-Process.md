@@ -2,19 +2,19 @@ The Collaborate process reduces the risks of incorrect or  incomplete work for t
 
 First the quality control process is summarized below, followed by the risk sharing process for the bugs found.
 
-There will be a number of quality control mechanisms:
+There will be a number of quality control mechanisms:  
 -The issue creator will act as reviewer for the breakdown of the issue by another crowd member. So all crowd members participate in review.
 - Every software development project will have a parallel regression test automation project that is also crowdsourced.
-- There will be a testing SPOC (Single Point of Contact) identified who will run the regression test automation project and file bugs against the root problem statement (issue). Each issue owner will either look for bug in their problem statement or further map the bug to a child issue.
--None of the crowd members are paid until the testing SPOC has done the testing and accepted the software.
--System of financial penalties for bugs and delays in work taken up.
+- There will be a testing SPOC (Single Point of Contact) identified who will run the regression test automation project and file bugs against the root problem statement (issue). 
+- Each issue owner will either look for bug in their problem statement or further map the bug to a child issue.
 
 The risk sharing process is as follows:
 
+- None of the crowd members are paid until the testing SPOC has done the testing and accepted the software.
 - Crowd members need to pay the cost of the task that they have delayed/split incorrectly/wrongly filed bug against. Otherwise customer/good crowd  would suffer financial loss due to delays.
 - ‘Delay’ is from time of task self-assignment. If task description changes after assignment, delay is counted from time of change.
 - If member fails to completely split the task undertaken in time or to address a bug report, then:
-  - He/she has to pay up the cost of the micro-task.
+  - He/she has to pay up the cost of the micro-task. The crowdsourcing vendor can be expected to demand a security deposit before assigning a task.
   - The reviewer must reassign the task to self and complete/correct the split. The reviewer is marked as the new creator/reviewer of the child tasks.
   - If the reviewer also does not do the split of the delayed task in time, then the reviewer also has to pay up the cost of the micro-task.
 - Incorrect bugs filed also attract a ‘1 micro-task’ penalty.
