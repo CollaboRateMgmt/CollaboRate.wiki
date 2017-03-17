@@ -1,0 +1,11 @@
+
+- customer interaction 
+- financial transactions
+- legal agreements
+- hosts the task tracking system
+- keeps the confidential codebase
+- code integration
+- code modularization and reuse of pre-existing software libraries
+- runs the regression test automation suite
+- manual acceptance testing
+- decides whether the bug is in the regression suite suite or in the software being developed, and files bugs accordingly
