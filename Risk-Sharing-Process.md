@@ -1,0 +1,15 @@
+The Collaborate process reduces the risks of incorrect or  incomplete work for the customer. It does so by sharing the financial risks with the erring crowd members via a penalty system. Most people will still continue to earn well. So they will agree to the risk sharing process.
+
+The risk sharing process is as follows:
+
+- Crowd members need to pay the cost of the task that they have delayed/split incorrectly/wrongly filed bug against. Otherwise customer/good crowd  would suffer financial loss due to delays.
+- ‘Delay’ is from time of task self-assignment. If task description changes after assignment, delay is counted from time of change.
+- If member fails to completely split the task undertaken in time or to address a bug report, then:
+  - He/she has to pay up the cost of the micro-task.
+  - The reviewer must reassign the task to self and complete/correct the split. The reviewer is marked as the new creator/reviewer of the child tasks.
+  - If the reviewer also does not do the split of the delayed task in time, then the reviewer also has to pay up the cost of the micro-task.
+- Incorrect bugs filed also attract a ‘1 micro-task’ penalty.
+- If a crowd member changes task description in a task then he/she loses micro-task compensation in a fraction that corresponds to the amount of text change in the description.
+- Some of the money collected via this penalty system could be redistributed back equally to the crowd members who have contributed so far, so that the project can sustain itself.  
+
+Note: Above is just  one of many possible systems of penalties. Less harsh ones could be invented, as long as it does not prevent the timely and successful completion of the project.
