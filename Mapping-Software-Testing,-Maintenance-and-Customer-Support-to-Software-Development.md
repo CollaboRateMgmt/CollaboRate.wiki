@@ -8,4 +8,4 @@ Note: A 'simple use case' is one that:
   - Begins with an event (can be user-generated e.g. user clicks on a button, or system-generated e.g. on application start)
   - Is applicable for a particular condition of the application (screen values, memory values, database values etc.)
   - If the condition is true, calls a particular function.
-- Customer Support: This activity is essential mapping customer requirements to product requirements and use cases and accordingly . Can follow same requirement breakdown process used in software development to conclude whether it is an existing requirement, new requirement, anti-requirement etc.
+- Customer Support:it is breaking down customer requirements to simple use cases. Can follow the same requirement breakdown process used in software development. The simple use cases can be compared by the SPOC to existing simple use cases that cover the functionality of the product to support. The delta between the simple use cases if any, can provide inputs to the development team to add new features to the product.
