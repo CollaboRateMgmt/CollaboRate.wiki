@@ -1,6 +1,6 @@
 The CollaboRate process is better than others because it exploits the principle that 'many hands make light work'. The crowd themselves break down the project work, such that you can use the most number of crowd members.  
 
-However, a project governing body made up of one or more SPOCS (Single Point of Contacts) is needed to solve the resulting issue that 'too many cooks spoil the broth'. 
+However, a project governing body made up of one or more SPOCs ((Single Point of Contact)s) solves the resulting issue 'too many cooks spoil the broth'. 
 
 However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
