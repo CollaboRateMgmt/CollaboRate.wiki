@@ -1,5 +1,11 @@
+The CollaboRate process is better than others because it exploits the principle that 'many hands make light work'. The crowd themselves break down the project work, such that you can use the most number of crowd members.  
 
-- customer interaction 
+However, a project governing body made up of one or more SPOCS (Single Point of Contacts) is needed to solve the resulting issue that 'too many cooks spoil the broth'. 
+
+However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
+
+Following are the responsibilities of the governing body:  
+- customer interaction
 - financial transactions
 - legal agreements
 - hosts the task tracking system
@@ -9,3 +15,4 @@
 - runs the regression test automation suite
 - manual acceptance testing
 - decides whether the bug is in the regression suite suite or in the software being developed, and files bugs accordingly
+- Task assignments keeping in mind the confidentiality of the code-base. The Collaborate Intellectual Property Protection security model is based on spreading the the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
