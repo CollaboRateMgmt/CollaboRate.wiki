@@ -2,17 +2,22 @@ The CollaboRate process is better than others because it exploits the principle 
 
 However, a project governing body made up of one or more SPOCS (Single Point of Contacts) is needed to solve the resulting issue that 'too many cooks spoil the broth'. 
 
-However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
+However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
 Following are the responsibilities of the governing body:  
 - customer interaction
 - financial transactions
 - legal agreements
-- hosts the task tracking system
+- hosts the task tracking system. This can be any conventional issue/bug tracking system. 
+- enters the project requirements into the task tracking system as tasks. Each task must not exceed (say) 300 words.
 - keeps the confidential codebase
 - code integration
-- code modularization and reuse of pre-existing software libraries
+- code modularization. Note that: 
+  - Though code modularization is a search/AI-type problem, it could lend itself to automation. 
+  - Codebase should be modularized at the earliest opportunity to prevent unnecessary cost to customer. Project should be sized on number of micro-tasks needed for best modularized code.
+- reuse of pre-existing software libraries
 - runs the regression test automation suite
 - manual acceptance testing
 - decides whether the bug is in the regression suite suite or in the software being developed, and files bugs accordingly
 - Task assignments keeping in mind the confidentiality of the code-base. The Collaborate Intellectual Property Protection security model is based on spreading the the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
+
