@@ -1,4 +1,4 @@
-Prerequisite for reading this document is to read the entire file readme.md  
+Prerequisite for reading this document is to read the entire file [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
 The CollaboRate tool is currently designed to guide people to do software development. For the purpose of using the CollaboRate tool, you must consider software testing, maintenance and customer support are as subsets of software development as follows:  
 - Testing: Every software development project must have a parallel regression test automation development project. The basic manual acceptance testing will not be crowdsourced.
