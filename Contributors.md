@@ -12,6 +12,7 @@ Sohrab Saran (sohrabsaran@gmail.com)
 - Internet search showed me that at least 2 organizations explored software microtasks. This increased my confidence in the feasibility of such an idea. These organizations are:
     - The University of California, Irvine
     - Microsoft Research  
+   I've contacted the authors of these white papers that I came across, asking for feedback on the tool.
 
 - I thank all the people who made the wonderful open tools on which I base and host this project: 
     - JQuery
