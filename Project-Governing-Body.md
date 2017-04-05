@@ -9,7 +9,15 @@ Following are the responsibilities of the governing body:
 - financial transactions
 - legal agreements
 - hosts the task tracking system. This can be any conventional issue/bug tracking system. 
-- enters the project requirements into the task tracking system as tasks. Each task must not exceed (say) 300 words.
+- enters the project's top-level requirements into the task tracking system as tasks. Each task must not exceed 2000 words. Initial task breakdown will likely involve:
+    - requirement validation.
+    - conversion of tabular information to sentences.
+    - conversion of images and diagrams to sentences.
+    - Breaking large text into smaller independent texts. Paste sentences that explain the terms used, before the sentence to make independent.
+
+   Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
+
+- sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated.
 - keeps the confidential codebase
 - code integration
 - code modularization. Note that: 
@@ -25,4 +33,5 @@ Following are the responsibilities of the governing body:
     - the number of microtasks done by each member 
     - the total number of microtasks in the project 
     
-Crowdsourcing vendors will define a mechanism to resolve suspicions raised by crowd members over the number of microtasks done by any particular crowd member. Limited information about the summary of the problem statements broken down by the crowd member suspected of being favored, can be be provided to suspiscious crowd member, or an investigating third party in an automated or manual way.  
+Crowdsourcing vendors will define a mechanism to resolve suspicions raised by crowd members over the number of microtasks done by any particular crowd member. Limited information about the summary of the problem statements broken down by the crowd member suspected of being favored, can be be provided to suspicious crowd member, or an investigating third party in an automated or manual way.  
+
