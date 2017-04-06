@@ -11,9 +11,9 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
 - hosts the task tracking system. This can be any conventional issue/bug tracking system. 
 - enters the project's top-level requirements into the task tracking system as tasks. Each task must not exceed 2000 words. Initial task breakdown will likely involve:
     - requirement validation.
-    - conversion of tabular information to sentences.
-    - conversion of images and diagrams to sentences.
-    - Breaking large text into smaller independent texts. Paste sentences that explain the terms used, before the sentence to make independent.
+    - **conversion of tabular information to sentences.**
+    - **conversion of images and diagrams to sentences.**
+    - **Breaking large text into smaller independent texts. Paste sentences that explain the terms used, before the sentence to make independent.**
  
    Please note the following:
    - Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
