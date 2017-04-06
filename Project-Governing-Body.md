@@ -4,7 +4,7 @@ However, a project governing body made up of one or more SPOCs ((Single Point of
 
 However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
-Following are the responsibilities of the governing body:  
+Following are the responsibilities of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC so that each SPOC does not get over-burdened:  
 - customer interaction
 - financial transactions
 - legal agreements
@@ -18,7 +18,7 @@ Following are the responsibilities of the governing body:
    Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
 
 - sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated.
-- keeps the confidential codebase
+- keeps the confidential codebase (server maintenance, version control)
 - code integration
 - code modularization. Note that: 
   - Though code modularization is a search/AI-type problem, it could lend itself to automation. 
