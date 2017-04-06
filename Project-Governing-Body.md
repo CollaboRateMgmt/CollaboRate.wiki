@@ -4,7 +4,7 @@ However, a project governing body made up of one or more SPOCs ((Single Point of
 
 However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
-Following are the responsibilities of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC so that each SPOC does not get over-burdened:  
+Following are the responsibilities of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC so that each SPOC does not get over-burdened. Responsibilities that are not usually concentrated in other project management model, are mentioned in **bold**:  
 - customer interaction
 - financial transactions
 - legal agreements
@@ -17,17 +17,17 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
 
    Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
 
-- sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated.
+- **sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated.**
 - keeps the confidential codebase (server maintenance, version control)
-- code integration
+- **code integration (translating each line of pseudocode as created by the crowd, and adding it to the codebase)**
 - code modularization. Note that: 
   - Though code modularization is a search/AI-type problem, it could lend itself to automation. 
   - Codebase should be modularized at the earliest opportunity to prevent unnecessary cost to customer. Project should be sized on number of micro-tasks needed for best modularized code.
-- reuse of pre-existing software libraries
+- **reuse of pre-existing software libraries (the SPOC(s) should know the software library well. We do not depend on the crowd to learn pre-existing software libraries or further to make effective use of them.)**
 - runs the regression test automation suite
 - manual acceptance testing
 - decides whether the bug is in the regression suite suite or in the software being developed, and files bugs accordingly
-- Task assignments keeping in mind the confidentiality of the code-base. The Collaborate Intellectual Property Protection security model is based on spreading the the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
+- **Task assignments keeping in mind the confidentiality of the code-base.** The Collaborate Intellectual Property Protection security model is based on spreading the the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
 - To promote trust in the crowdsourcing vendor, the vendor must share with the crowd members the following:
     - the names and contact details of the crowd members
     - the number of microtasks done by each member 
