@@ -14,8 +14,10 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
     - conversion of tabular information to sentences.
     - conversion of images and diagrams to sentences.
     - Breaking large text into smaller independent texts. Paste sentences that explain the terms used, before the sentence to make independent.
-
-   Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
+ 
+   Please note the following:
+   - Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
+   - UI and UX design (screen design) can be crowdsourced using crowdsourcing model other than CollaboRate. CollaboRate process is intended to measure effort needed to transform text into pseudocode. It does not yet attempt to measure UI creation. This is more an art than a science.
 
 - **sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated.**
 - keeps the confidential codebase (server maintenance, version control)
