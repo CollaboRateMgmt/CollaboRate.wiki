@@ -30,8 +30,8 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
 - Manual acceptance testing
 - Decides whether the bug is in the regression suite or in the software being developed, and files bugs accordingly
 - **Task assignments keeping in mind the confidentiality of the code-base.** The Collaborate Intellectual Property Protection security model is based on spreading the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
-- To promote trust in the crowdsourcing vendor, the vendor must share with the crowd members the following:
-    - The names and contact details of the crowd members
+- Royalties on software product sales may be additional income promised to the crowd. In this case, to promote trust in the crowdsourcing vendor, the vendor must share with the crowd members the following:
+    - The names and contact details of the other crowd members
     - The number of microtasks done by each member 
     - The total number of microtasks in the project 
     
