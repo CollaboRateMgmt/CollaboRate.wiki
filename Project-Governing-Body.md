@@ -25,7 +25,7 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
 - Code modularization. Note that: 
   - Though code modularization is a search/AI-type problem, it could lend itself to automation. 
   - Codebase should be modularized at the earliest opportunity to prevent unnecessary cost to customer. Project should be sized on number of micro-tasks needed for best modularized code.
-- **Reuse of pre-existing software libraries (the SPOC(s) should know the software library well. We do not depend on the crowd to learn pre-existing software libraries or further to make effective use of them.)**
+- **Reuse of pre-existing software libraries. The SPOC(s) should know the software library well. We do not depend on the crowd to learn pre-existing software libraries or further to make effective use of them.**
 - Runs the regression test automation suite
 - Manual acceptance testing
 - Decides whether the bug is in the regression suite or in the software being developed, and files bugs accordingly
