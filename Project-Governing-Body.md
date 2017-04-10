@@ -9,7 +9,7 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
 - Financial transactions
 - Legal agreements
 - Hosts the task tracking system. This can be any conventional issue/bug tracking system. 
-- Enters the project's top-level requirements into the task tracking system as tasks. Each task must not exceed 2000 words. Initial task breakdown will likely involve:
+- Enters the project's top-level requirements into the task tracking system as tasks. Each task must not exceed 2000 characters. Initial task breakdown will likely involve:
     - Requirement validation.
     - **Conversion of tabular information to sentences.**
     - **Conversion of images and diagrams to sentences.**
