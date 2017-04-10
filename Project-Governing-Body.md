@@ -2,9 +2,9 @@ The CollaboRate process is better than others because it exploits the principle 
 
 However, a project governing body made up of one or more SPOCs ((Single Point of Contact)s) solves the resulting issue 'too many cooks spoil the broth'. 
 
-However efforts needed from the project governing body are very small. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
+We minimize the efforts needed from the project governing body. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
-Following are the responsibilities of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC so that each SPOC does not get over-burdened. Responsibilities that are not usually concentrated in other project management model, are mentioned in **bold**:  
+Following are the responsibilities of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC so that each SPOC does not get over-burdened. Responsibilities that are not usually concentrated in other project management model, are mentioned in **bold**.
 - customer interaction
 - financial transactions
 - legal agreements
@@ -37,3 +37,7 @@ Following are the responsibilities of the governing body. As mentioned earlier, 
     
 Crowdsourcing vendors will define a mechanism to resolve suspicions raised by crowd members over the number of microtasks done by any particular crowd member. Limited information about the summary of the problem statements broken down by the crowd member suspected of being favored, can be be provided to suspicious crowd member, or an investigating third party in an automated or manual way.  
 
+Below an alternate view of the responsibilities of the Governing Body is presented. It is shown mixed with the crowd responsibilities and also lists some common software development phases and activities.
+|df | sdf |
+|===|=====|
+|asd|sdsa|
