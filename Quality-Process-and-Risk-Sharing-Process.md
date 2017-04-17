@@ -1,7 +1,7 @@
 First the quality control process is summarized below, followed by the risk sharing process for the bugs found.
 
 There will be a number of quality control mechanisms:  
--The task creator will act as reviewer for the breakdown of the issue by another crowd member. So all crowd members participate in review.
+-The task creator will act as reviewer for the breakdown of the task by another crowd member. So all crowd members participate in review.
 - Every software development project will have a parallel regression test automation project that is also crowdsourced.
 - There will be a testing SPOC (Single Point of Contact) identified who will run the regression test automation project and file bugs against the root problem statement (issue). 
 - Each issue owner will either look for bug in their problem statement or further map the bug to a child task.
