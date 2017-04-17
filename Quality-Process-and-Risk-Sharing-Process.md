@@ -21,4 +21,4 @@ The risk sharing process is as follows:
 - If a crowd member changes task description in a task then he/she loses micro-task compensation in a fraction that corresponds to the amount of text change in the description.
 - Some of the money collected via this penalty system could be redistributed back equally to the crowd members who have contributed so far, so that the project can sustain itself.  
 
-Note: Above is just  one of many possible systems of penalties. Less harsh ones could be invented, as long as it does not prevent the timely and successful completion of the project.
+Note: Above is just  one of many possible systems of penalties. Other system could be proposed to the crowd members, as long as it does not prevent the timely and successful completion of the project.
