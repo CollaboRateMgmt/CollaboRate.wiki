@@ -1,0 +1,4 @@
+
+   In case of *extra* rewards based on royalty, issues of trust may arise. The Project Governing Body must resolve them as follows:  
+   - You must provide transparency on the total number of microtasks and who did how many.
+   - Crowd members might suspect that fake tasks/microtasks exist to change royalty percentages. You must define a way to resolve this suspicion. You need to balance information disclosure with intellectual property security. You can provide limited information such as tasks summaries. Or, you can provide full information to an investigative third party. We will later provide detailed solutions for this scenario.   
