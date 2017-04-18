@@ -1,5 +1,5 @@
 
-You may use the CollaboRate process for open source development as well. Open Source collaborators could work together better with this process. As we said earlier, now a huge number of people can work at the same time, on a project that is important to the world.  Open source projects are all very important to the world. 
+You may use the CollaboRate process for open source development as well. Open Source collaborators could work together better with this process. As explained in readme.md, now a huge number of people can work at the same time, on a project that is important to the world.  Open source projects are all very important to the world. 
 
 Open source business models can use this process. Also, we hope that duplicate effort among open source projects is minimal. So people can do unique work that is important to the world, and earn at the same time.  
 
