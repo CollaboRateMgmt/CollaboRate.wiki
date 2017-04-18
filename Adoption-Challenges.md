@@ -1,6 +1,7 @@
 - The process is radical, even disruptive. We need to convince customers, organizations and people to try it out. Trial results and commercial success stories will further convince people to adopt it. 
-- The best way forward appears to be finding a customer. A website may need to be created for this purpose. We may then need to create a model startup organization that will act as the crowdsourcing vendor. This may be needed to reduce the disruption that may be caused to a conventional IT services company.
-- Developers write hundreds of lines of code per day. They may find the process overhead unbearable. But they must keep in mind that it is a worthwhile trade-off to:
+- The best way forward appears to be finding a customer. A website may need to be created, that is solely focused on attracting customers. 
+- We may need to create a model startup organization that will act as the crowdsourcing vendor. This may be needed to reduce the disruption that may be caused to a conventional IT services company. Once the concept is proven, other crowdsourcing vendors will start using CollaboRate.
+- Developers write hundreds of lines of code per day. They may find the CollaboRate process overhead unbearable. But they must keep in mind that it is a worthwhile trade-off to:
   - Ensure fairness and transparency for their fellow workers, if not for themselves.
   - Maximize the use of human minds for fast economic progress. This is after all, 'Artificial AI'!
   - Allow the masses to contribute to work that is important to the world. 
