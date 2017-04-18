@@ -1,6 +1,6 @@
 On this page we maintain a list of people who:
-- contributed ideas, text or code to this project
-- agreed to make their names and contact details public
+- Contributed ideas, text or code to this project
+- Agreed to make their names and contact details public
 
 # Created by 
 Sohrab Saran (sohrabsaran@gmail.com)
@@ -19,9 +19,10 @@ Sohrab Saran (sohrabsaran@gmail.com)
     - Github 
     - Hemingway Editor 
     - all the underlying internet technologies and tools used in this project
-- I am grateful to the following people in my organization who offered their opinions and objections to the concepts around this tool. Since this tool is not yet endorsed by my organization, nor by the individuals mentioned, initials have been changed to protected identity:
+- I am grateful to the following people in my organization who offered their opinions and objections to the concepts around this tool. Since this tool is not yet endorsed by my organization, nor by the individuals mentioned, initials have been changed to protect identity:
   - TL for pointing out the concerns of intellectual property security in crowdsourced projects.
-  - TI for pointing out that crowd may have concerns working in the CollaboRate process as technical learning opportunities may be limited.
-  - TS and LT for   
+  - TI for pointing out that crowd may have concerns working in the CollaboRate process as technical learning opportunities are lesser. 
+  - TS and LT for requesting for diagrams to explain concepts. At least one diagram has been added, more to follow!
+  - LT for pointing out that it is not clear that how exactly a crowd member or SPOC would reuse third-party software.   
 - Last but not least, I thank my family for their constant support.
 
