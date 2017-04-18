@@ -1,6 +1,6 @@
 Prerequisite for reading this document is to read the entire file [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
-The CollaboRate tool is currently designed to guide people to do software development. For the purpose of using the CollaboRate tool, you must consider software testing, maintenance and customer support are as subsets of software development as follows:  
+The CollaboRate tool is currently designed to guide people to do software development. For the purpose of using the CollaboRate tool, you must consider Software Testing, Maintenance and Customer Support as subsets of software development, as follows:  
 - Testing: Every software development project must have a parallel regression test automation development project. The basic manual acceptance testing will not be crowdsourced.
 - Maintenance: bug fixing and enhancements in existing code are considered as ‘reverse engineering’. You analyze rather than write code. The exception to this is if the function contains more than 2 steps (function calls). That is, the body of the function is too complex as compared to something that the CollaboRate tool would generate, then the code in the function is broken up into sub-functions.
 Assuming that the function is not too complex, then in the case of bug fixing, you also comment on whether the function looks buggy or incomplete as per its name/code.  In the case of enhancements, you introduce new function calls where necessary, or comment on which child function should be enhanced.
