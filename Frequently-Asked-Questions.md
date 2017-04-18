@@ -1,3 +1,5 @@
+(See also [Adoption Challenges](adoption-challenges))
+
 Q:  Isn't this process exactly the same as UML, with the only difference being that we use text notations instead of picture notations?  
 A: In CollaboRate, there are 2 major differences from UML’s goals and usage. Firstly, UML is rarely used to go down to the last line of code. For example, sequence diagrams are not usually drawn that cover every line of code. Secondly UML helps people to ‘visualize things’. In the CollaboRate model everything is English text because it is difficult to do work breakdown of a picture. In an environment where we place great importance on accuracy of the English text, even sharing optional diagrams for the root problem statements (tasks) that we crowdsource, is not recommended.  
   
