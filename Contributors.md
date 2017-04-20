@@ -23,6 +23,7 @@ Sohrab Saran (sohrabsaran@gmail.com)
   - TL for pointing out the concerns of intellectual property security in crowdsourced projects.
   - TI for pointing out that crowd may have concerns working in the CollaboRate process as technical learning opportunities are lesser. 
   - TS and LT for requesting for diagrams to explain concepts. At least one diagram has been added, more to follow!
-  - LT for pointing out that it is not clear that how exactly a crowd member or SPOC would reuse third-party software.   
+  - LT for pointing out that it is not clear that how exactly a crowd member or SPOC would reuse third-party software.
+  - LT for suggesting to have a roadmap for this project.   
 - Last but not least, I thank my family for their constant support.
 
