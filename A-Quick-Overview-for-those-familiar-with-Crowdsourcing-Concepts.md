@@ -19,6 +19,6 @@ The idea is to devise a process and technology to meet the following goals:
 
 While reading the rest of the documentation, keep in mind that it may not be perfect. The process and tool are of course not perfect. Neither are they proven. There is ample room to contribute. When in doubt, please refer to the above goals. You may skip reading the rest of this document. Devise your own process and technology to meet these goals. Then come back and read the rest of this document. It may help you to better understand the specified process and tool. It may also help you find areas for their improvement. 
 
-The following diagram attempts to visualize the CollaboRate process. Also, it summarizes its advantages and its risks. The [readme file](https://github.com/sohrabsaran/CollaboRate/blob/master/readme.md) contains information needed to fully understand the diagram.
+The following diagram attempts to visualize the CollaboRate process. Also, it summarizes its advantages and its risks. The [readme file](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md) contains information needed to fully understand the diagram.
 
 ![Summary Infographic](https://github.com/sohrabsaran/CollaboRate/blob/master/CollaboRate.png?raw=true)
