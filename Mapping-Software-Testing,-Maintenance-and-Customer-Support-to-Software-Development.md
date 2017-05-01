@@ -1,11 +1,14 @@
 Prerequisite for reading this document is to read the entire file [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
-The CollaboRate tool is currently designed to guide people to do software development. For the purpose of using the CollaboRate tool, you must consider Software Testing, Maintenance and Customer Support as subsets of software development, as follows:  
-- Testing: Every software development project must have a parallel regression test automation development project. The basic manual acceptance testing will not be crowdsourced.
-- Maintenance: bug fixing and enhancements in existing code are considered as ‘reverse engineering’. You analyze rather than write code. The exception to this is if the function contains more than 2 steps (function calls). That is, the body of the function is too complex as compared to something that the CollaboRate tool would generate, then the code in the function is broken up into sub-functions.
-Assuming that the function is not too complex, then in the case of bug fixing, you also comment on whether the function looks buggy or incomplete as per its name/code.  In the case of enhancements, you introduce new function calls where necessary, or comment on which child function should be enhanced.
-Note: A 'simple use case' is one that:
-  - Begins with an event (can be user-generated e.g. user clicks on a button, or system-generated e.g. on application start)
-  - Is applicable for a particular condition of the application (screen values, memory values, database values etc.)
-  - If the condition is true, calls a particular function.
-- Customer Support:it is breaking down customer requirements to simple use cases. Can follow the same requirement breakdown process used in software development. The simple use cases can be compared by the SPOC to existing simple use cases that cover the functionality of the product to support. The delta between the simple use cases if any, can provide inputs to the development team to add new features to the product.
+The CollaboRate tool is mainly designed for software development project. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
+- Testing: As already specified, every software development project must have a parallel regression test automation development project. The minimal manual acceptance testing effort that remains, will not be crowdsourced.  
+   So, for a project that is purely testing in nature, treat it as a pure test automation development project. The code to test, will in turn act as the test automation code for this project.
+- Maintenance: bug fixing and enhancements to existing code are ‘reverse engineering’. Open source projects may be reverse-engineered more easily because there are no security concerns related to their source code. When reverse engineering, you:
+  - Analyze rather than write code. 
+  - Provide function descriptions only to add documentation to the code. This improves the 'understandability' of the existing codebase. 
+  - In case there are no issues with the documentation, then document as part of the assigned microtask, that which sub-function needs more analysis. This will form the basis of the child task(s) of the assigned task.
+  - If the function that is being reverse-engineered contains more than 2 steps (function calls), then the code in the function must broken up into sub-functions. If the first line of code is itself not clear, then a child task is created to reverse-engineer the specified line of code, and another child task is created to reverse-engineer the remaining lines of the code in the function.   
+  - In the case of bug fixing, for a 2-step function, you comment on whether the function looks buggy or incomplete as per its name/code. If it seems buggy, provide the fix.
+  - In the case of enhancements, for 2-step functions, you introduce new function calls where necessary, and describe the old and new code in the new function call.  
+- Customer Support: This activity is to break down customer requirements into simple use cases. Customer Support projects can follow the same requirement breakdown process used in software development. The simple use cases can be compared by the SPOC to existing simple use cases that cover the functionality of the product to support. The delta between the simple use cases if any, can provide inputs to the development team to add new features to the product.
+Note: a 'simple use case' is (one of) the functions that is invoked by an event handling function for an event such as 'Button Click', 'Application Start' etc.
