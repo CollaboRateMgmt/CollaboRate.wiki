@@ -21,4 +21,4 @@ While reading the rest of the documentation, keep in mind that it may not be per
 
 The following diagram attempts to visualize the CollaboRate process. Also, it summarizes its advantages and its risks. The rest of this document contains information needed to fully understand the diagram.
 
-![Summary Infographic](CollaboRate.png?raw=true)
+![Summary Infographic](https://github.com/sohrabsaran/CollaboRate/blob/master/CollaboRate.png?raw=true)
