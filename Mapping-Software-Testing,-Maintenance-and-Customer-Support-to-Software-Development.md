@@ -1,6 +1,6 @@
 The prerequisite for reading this document is [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
-The CollaboRate tool's scope is currently limited to the kind of questions asked for software development projects. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
+The CollaboRate tool's scope is currently limited to the kind of questions needed to break down software development problem statements. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
 
 - **Testing**: As already specified, every software development project includes regression test automation. The manual acceptance testing effort that remains, is considered minimal but very important. It will not be crowdsourced.  
  You will execute a testing project as a pure test automation development project. In a reversal of roles, the test automation code will test itself against the code to be tested.
