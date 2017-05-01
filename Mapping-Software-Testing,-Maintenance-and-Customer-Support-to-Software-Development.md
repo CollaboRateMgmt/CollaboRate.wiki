@@ -1,14 +1,18 @@
-Prerequisite for reading this document is to read the entire file [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
+Prerequisite for reading this document is [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
 The CollaboRate tool is mainly designed for software development projects. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
 - Testing: As already specified, every software development project must have a parallel regression test automation development project. The minimal manual acceptance testing effort that remains, will not be crowdsourced.  
    So, for a project that is purely testing in nature, treat it as a pure test automation development project. The code to test, will in turn act as the test automation code for this project.
 - Maintenance: bug fixing and enhancements to existing code are ‘reverse engineering’. Open source projects may be reverse-engineered more easily because there are no security concerns related to their source code. When reverse engineering, you:
-  - Analyze rather than write code. 
-  - Provide function descriptions only to add documentation to the code. This improves the 'understandability' of the existing codebase. 
-  - In case there are no issues with the documentation, then document as part of the assigned microtask, that which sub-function needs more analysis. This will form the basis of the child task(s) of the assigned task.
-  - If the function that is being reverse-engineered contains more than 2 steps (function calls), then the code in the function must broken up into sub-functions. If the first line of code is itself not clear, then a child task is created to reverse-engineer the specified line of code, and another child task is created to reverse-engineer the remaining lines of the code in the function.   
+  - Need to be a crowd member who understands the program language.
+  - If necessary, are willing to learn the reusable libraries used in the code.
+  - Analyze code rather than write pseudo-code. 
+  - Mostly provide descriptions of existing functions rather than for new functions. These descriptions are used to add documentation to the code. The descriptions improve the speed at which anyone can understand any line of code. 
+  - If the function that is being reverse-engineered contains more than 2 steps of code, then you must break down the code in the function into sub-functions. If the 'n'th line of code of a function having 'm' lines of code is not clear, then: 
+    - Create a child task to reverse-engineer the nth line of code. 
+    - Create another child task to reverse-engineer the remaining lines of the code in the function.   
   - In the case of bug fixing, for a 2-step function, you comment on whether the function looks buggy or incomplete as per its name/code. If it seems buggy, provide the fix.
-  - In the case of enhancements, for 2-step functions, you introduce new function calls where necessary, and describe the old and new code in the new function call.  
-- Customer Support: This activity is to break down customer requirements into simple use cases. Customer Support projects can follow the same requirement breakdown process used in software development. The simple use cases can be compared by the SPOC to existing simple use cases that cover the functionality of the product to support. The delta between the simple use cases if any, can provide inputs to the development team to add new features to the product.
+  - In the case of enhancements, for 2-step functions, you introduce new function calls where necessary, and describe the shifted old code and new code in the new function call.  
+  - In case there are no significant issues with the existing documentation or logic for a 2-steps-of-code function, then document that which of its lines needs more analysis. This will form the basis of the child task(s) of the assigned task. Refer the CollaboRate tool for the kind of pseudocode it generates. '2 steps of code' means that functions must be made parameter-less, except in case of a call to a builtin function or function from a reusable library. Nesting is allowed only to one level, wherein the argument to a builtin function call, is allowed to be a call to a parameterless function.
+- Customer Support: This activity is to break down customer requirements into simple use cases. Customer Support projects can follow the same requirement breakdown process used in software development. The simple use cases can be compared by the SPOC, to existing simple use cases that cover the functionality of the product to support. The delta between the simple use cases if any, can provide inputs to the development team to add new features to the product.
 Note: a 'simple use case' is (one of) the functions that is invoked by an event handling function for an event such as 'Button Click', 'Application Start' etc.
