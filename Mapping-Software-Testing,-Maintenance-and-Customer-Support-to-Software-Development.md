@@ -1,6 +1,6 @@
 Prerequisite for reading this document is to read the entire file [readme.md](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md).  
 
-The CollaboRate tool is mainly designed for software development project. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
+The CollaboRate tool is mainly designed for software development projects. For the purpose of using the CollaboRate tool for other types of projects, you must consider Software Testing, Maintenance and Customer Support as subsets of software development. You can do this as follows:  
 - Testing: As already specified, every software development project must have a parallel regression test automation development project. The minimal manual acceptance testing effort that remains, will not be crowdsourced.  
    So, for a project that is purely testing in nature, treat it as a pure test automation development project. The code to test, will in turn act as the test automation code for this project.
 - Maintenance: bug fixing and enhancements to existing code are ‘reverse engineering’. Open source projects may be reverse-engineered more easily because there are no security concerns related to their source code. When reverse engineering, you:
