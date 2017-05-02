@@ -10,14 +10,6 @@ You have a large crowd of people available - either the employees of your large 
   - making the customer successful
   - provide good and easy work to the crowd
   - automating themselves out of the job, eventually becoming part of the crowd  
-   The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
-  - Requirement Validation SPOC
-  - Crowd Interaction SPOC
-  - Third-party software reuse SPOC
-  - Codebase reuse SPOC
-  - Programming Language SPOC
-  - Regression Test Automation SPOC
-  - Manual Testing SPOC
 - You understand the benefits of the CollaboRate process for your organization and your employees, namely: 
   - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
   - Fair and accurate income for employees and the organization.
@@ -38,18 +30,28 @@ You have a large crowd of people available - either the employees of your large 
 **Process**  
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
 
-2. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
+2. Assemble the team of SPOCs who will govern and architect the project. The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
+  - Requirement Validation SPOC
+  - Crowd Interaction SPOC
+  - Third-party software reuse SPOC
+  - Codebase reuse SPOC
+  - Programming Language SPOC
+  - Regression Test Automation SPOC
+  - Manual Testing SPOC
+ 
+
+3. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
    Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
 
-3. Applicable for large projects and/or small crowd: For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+4. Applicable for large projects and/or small crowd: For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
 
-4. If customer may have any technology preferences, discuss and agree on these. 
+5. If customer may have any technology preferences, discuss and agree on these. 
 
-5. Check that that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
+6. Check that that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
 
-6. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
+7. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
 
-7. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
+8. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
