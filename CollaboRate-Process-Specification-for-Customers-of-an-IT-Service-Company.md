@@ -16,7 +16,8 @@ You have a software project that you want executed. You are willing to pay a fai
 - You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
 
-**Process**  
+**The Process**  
+
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Take guidance from the IT service company to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Note that any guidance or updates provided by the crowdsourcing vendor to the excel file are not to be considered as a legally binding promise or commitment by the vendor.
 
 2. Review the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and clarity. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
