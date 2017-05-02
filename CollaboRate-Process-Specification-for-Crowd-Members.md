@@ -2,7 +2,7 @@
 
 You are a 'crowd member' who has been asked to read this page by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. 
 
-Note: currently this page is not updated to specifically cater to Open Source projects. In case you have been asked to read this page in order to contribute to an open source project, ignore all the financial details below, unless the open source project has promised monetary rewards for your work.  
+Note: In case you have been asked to read this page in order to contribute to an open source project with no financial reward mechanisms, ignore all the financial details mentioned below.  
 
 **Your Expected Profile**
 - Earning money is your priority. All you need is to send and read emails (read and write English) and do limited thinking to solve the very simple and small problems presented to you.
