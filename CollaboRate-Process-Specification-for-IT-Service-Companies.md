@@ -1,1 +1,43 @@
-1. TODO
+**Expected reader of this page**  
+
+You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or are just trying out the CollaboRate process, the 'Customer' may be one of your internal business units. You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website and ready to start working once your mass mailer/mass SMS goes out at the start of the project.
+
+**Your Expected Profile**  
+- You are able to get a group of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
+  - making the customer successful
+  - provide good and easy work to the crowd
+  - automating themselves out of the job, eventually becoming part of the crowd
+   The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
+  - Requirement Validation and Manual Testing SPOC
+  - Crowd Interaction SPOC
+  - Third-party software reuse SPOC
+  - Codebase reuse SPOC
+  - Programming Language SPOC
+  - Regression Test Automation SPOC
+- You understand the benefits of the CollaboRate process for your organization and your employees, namely: 
+  - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
+  - Fair and accurate income for employees and the organization.
+  - No need for subjective appraisals done by humans. Individual performance is now easily and accurately measurable.
+  - Almost all employees need only an internet connection, a web browser and an email account. They do not need a development environment.
+  - Project security, complexity, and development environment are no longer issues:
+    - No need to call employees to an office to keep an eye on them. Most employees can work from home!
+    - Reduce office cost. Or, end it altogether.
+    - Employees that comprise the crowd, can work for many projects and organizations at the same time. You or your customer will not have security or productivity concerns.
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You convince your customer to price the project based on the number of binary work breakdowns found necessary to complete your project.
+- You understand that you have a consulting role to the customer in the following matters:
+   - Help to estimate the project size, cost and timeline prior to start of the project
+   - Reduce the cost of the project by reusing as much third party software as possible.  
+   - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
+- While your legal liability is limited to having to complete the project execution under the CollaboRate process, (with or without the utilization of the crowd) you need to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
+- If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. This point would have been clearly discussed with the customer at the start of the project.
+
+**Process**  
+1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Note that any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
+
+2. Create the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and clarity. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
+3. For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+4. If you have any technology preferences, discuss and agree on these with the crowdsourcing vendor. 
+4. Ensure that enough budget is secured from the stakeholders and lending bodies, so that the estimated project cost and timelines are met by a comfortable margin.  
+5. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis. 
+6. If needed, gather qualitative feedback from the crowdsourcing vendor and test out whatever part of the project the crowdsourcing vendor has successfully tested.
+
