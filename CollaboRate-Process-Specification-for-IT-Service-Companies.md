@@ -1,8 +1,11 @@
 **Expected reader of this page**  
 
-You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or are just trying out the CollaboRate process, the 'Customer' may be one of your internal business units. You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website and ready to start working once your mass mailer/mass SMS goes out at the start of the project.
+You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or are just trying out the CollaboRate process, the 'Customer' may be one of your internal business units. 
+
+You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
 
 **Your Expected Profile**  
+- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. This is especially important in the backdrop of blind adoption of AI technologies, without taking sufficient care to reskill people and/or provide them with at least a basic income. 
 - You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
   - making the customer successful
   - provide good and easy work to the crowd
@@ -28,16 +31,20 @@ You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, w
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
-- While your legal liability is limited to having to complete the project execution under the CollaboRate process, (with or without the utilization of the crowd) you need to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
+- While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you need to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
 - If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. This point would have been clearly discussed with the customer at the start of the project.
 
 **Process**  
-1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Note that any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
+1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
 
-2. Create the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and clarity. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
-3. For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
-4. If you have any technology preferences, discuss and agree on these with the crowdsourcing vendor. 
-4. Ensure that enough budget is secured from the stakeholders and lending bodies, so that the estimated project cost and timelines are met by a comfortable margin.  
-5. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis. 
-6. If needed, gather qualitative feedback from the crowdsourcing vendor and test out whatever part of the project the crowdsourcing vendor has successfully tested.
+2. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer. 
 
+3. Applicable for large project and/or small crowd: For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+
+4. If customer may have any technology preferences, discuss and agree on these. 
+
+5. That that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
+
+6. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
+
+7. If needed, provide qualitative feedback to the customer and let the customer test out whatever part of the project you have successfully tested.
