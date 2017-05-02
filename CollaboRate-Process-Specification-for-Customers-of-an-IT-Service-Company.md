@@ -1,7 +1,7 @@
-**Expected background before coming to this page**
+**Expected background before coming to this page**  
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute a software project. If you are a Software Product Development Company, the IT Service Company may be one of your internal business units.
 
-**Your Expected Profile**
+**Your Expected Profile**  
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).
 - You agree that your project will be sized on the number of binary work breakdowns found necessary to complete your project.
 - You understand the benefits of the CollaboRate process for customers of IT service companies - namely: 
@@ -15,7 +15,7 @@ You have a software project that you want executed. You are willing to pay a fai
    Neither IT Service Company nor its employees are to be held liable on account of any incorrect guidance provided on this front.
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
 
-**Process**
+**Process**  
 1. See attached sample excel sheet for determining the estimated project cost and timelines. Take guidance from the IT service company to arrive at the estimated project cost and timelines. Keep this excel sheet for your reference. Note that any guidance or updates provided by the crowdsourcing vendor to the xls are not to be considered as a legally binding promise or commitment by the vendor.
 2. Review the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and clarity. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
 3. For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
