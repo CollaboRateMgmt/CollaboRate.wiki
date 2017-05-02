@@ -9,7 +9,7 @@ You have a large crowd of people available - either the employees of your large 
 - You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
   - making the customer successful
   - provide good and easy work to the crowd
-  - automating themselves out of the job, eventually becoming part of the crowd
+  - automating themselves out of the job, eventually becoming part of the crowd  
    The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
   - Requirement Validation and Manual Testing SPOC
   - Crowd Interaction SPOC
