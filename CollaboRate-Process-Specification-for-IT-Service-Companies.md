@@ -27,7 +27,8 @@ You have a large crowd of people available - either the employees of your large 
 - While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
 - If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
 
-**Process**  
+**The Process**  
+
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
 
 2. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
