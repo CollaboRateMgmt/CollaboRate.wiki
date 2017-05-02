@@ -19,19 +19,19 @@ You have a large crowd of people available - either the employees of your large 
     - No need to call employees to an office to keep an eye on them. Most employees can work from home!
     - Reduce office cost. Or, end it altogether.
     - Employees that comprise the crowd, can work for many projects and organizations at the same time. You or your customer will not have security or productivity concerns.
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You convince your customer to price the project based on the number of binary work breakdowns found necessary to complete your project.
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You have the ability to convince your customer to price the project based on the number of binary work breakdowns found necessary to complete it.
 - You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
-- While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you need to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
-- If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. This point would have been clearly discussed with the customer at the start of the project.
+- While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
+- If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. You can clearly discuss this point with the customer at the start of the project and are able to get the customer to agree.
 
 **Process**  
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
 
 2. Assemble the team of SPOCs who will govern and architect the project. The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
-  - Requirement Validation SPOC
+  - [Requirement Validation SPOC](CollaboRate-Process-Specification-for-Requirement-Validation-SPOC)
   - Crowd Interaction SPOC
   - Third-party software reuse SPOC
   - Codebase reuse SPOC
