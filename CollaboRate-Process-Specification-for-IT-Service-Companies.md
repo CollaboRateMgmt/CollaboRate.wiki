@@ -6,10 +6,10 @@ You have a large crowd of people available - either the employees of your large 
 
 **Your Expected Profile**  
 - You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. You wish to enable people to work together in harmony, and earn as much as they deserve. This is especially important in the backdrop of blind adoption of AI technologies. Without taking sufficient care to reskill people, teach them how to utilize AI, and/or provide them with at least a dignified basic income, job loss has become a major social and economic issue. 
-- You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
-  - making the customer successful
-  - provide good and easy work to the crowd
-  - automating themselves out of the job, eventually becoming part of the crowd  
+- You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
+  - Make the customer successful.
+  - Provide good and easy work to the crowd.
+  - Automate myself out of this job. Eventually, become part of the crowd.  
 - You understand the benefits of the CollaboRate process for your organization and your employees, namely: 
   - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
   - Fair and accurate income for employees and the organization.
