@@ -3,7 +3,7 @@
 You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or are just trying out the CollaboRate process, the 'Customer' may be one of your internal business units. You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website and ready to start working once your mass mailer/mass SMS goes out at the start of the project.
 
 **Your Expected Profile**  
-- You are able to get a group of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
+- You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
   - making the customer successful
   - provide good and easy work to the crowd
   - automating themselves out of the job, eventually becoming part of the crowd
