@@ -1,18 +1,18 @@
-**Expected background before coming to this page**  
+**Expected reader of this page**  
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company, the IT Service Company may be one of your internal business units.
 
 **Your Expected Profile**  
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).
-- You agree that your project will be sized on the number of binary work breakdowns found necessary to complete your project.
 - You understand the benefits of the CollaboRate process for customers of IT service companies - namely: 
   - Reduced financial risk
   - Fair and accurate project cost, and tracking of the work done
   - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd)
   - Superior code, documentation and design quality (based on the process rather than the persons involved)
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will be sized on the number of binary work breakdowns found necessary to complete your project.
 - You understand that the role of the IT Service Company is that of consultant in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
-   - Reduce the cost of the project by reusing as much third party software as possible. 
-   Neither IT Service Company nor its employees are to be held liable on account of any incorrect guidance provided on this front.
+   - Reduce the cost of the project by reusing as much third party software as possible.  
+   - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
+- You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
 
 **Process**  
