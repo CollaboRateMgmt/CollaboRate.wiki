@@ -5,7 +5,7 @@ You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, w
 You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
 
 **Your Expected Profile**  
-- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. This is especially important in the backdrop of blind adoption of AI technologies, without taking sufficient care to reskill people and/or provide them with at least a basic income. 
+- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. This is especially important in the backdrop of blind adoption of AI technologies, without taking sufficient care to reskill people, teach them how to utilize AI, and/or provide them with at least a basic income. 
 - You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together, with the common goals of:
   - making the customer successful
   - provide good and easy work to the crowd
