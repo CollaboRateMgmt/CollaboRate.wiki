@@ -36,8 +36,8 @@ You have a large crowd of people available - either the employees of your large 
   - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
   - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
   - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
-  - Regression Test Automation SPOC(CollaboRate-Process-Specification-for-Regression-Test-Automation-SPOC)
-  - Manual Testing SPOC(CollaboRate-Process-Specification-for-Manual-Testing-SPOC)
+  - [Regression Test Automation SPOC](CollaboRate-Process-Specification-for-Regression-Test-Automation-SPOC)
+  - [Manual Testing SPOC](CollaboRate-Process-Specification-for-Manual-Testing-SPOC)
  
 
 3. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
