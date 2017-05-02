@@ -13,7 +13,7 @@ You have a large crowd of people available - either the employees of your large 
 - You understand the benefits of the CollaboRate process for your organization and your employees, namely: 
   - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
   - Fair and accurate income for employees and the organization.
-  - No need for subjective appraisals done by humans. Individual performance is now easily and accurately measurable.
+  - No need for subjective appraisals done by humans. Individual performance is now simple to measure.
   - Almost all employees need only an internet connection, a web browser and an email account. They do not need a development environment.
   - Project security, complexity, and development environment are no longer issues:
     - No need to call employees to an office to keep an eye on them. Most employees can work from home!
@@ -32,12 +32,12 @@ You have a large crowd of people available - either the employees of your large 
 
 2. Assemble the team of SPOCs who will govern and architect the project. The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
   - [Requirement Validation SPOC](CollaboRate-Process-Specification-for-Requirement-Validation-SPOC)
-  - Crowd Interaction SPOC
-  - Third-party software reuse SPOC
-  - Codebase reuse SPOC
-  - Programming Language SPOC
-  - Regression Test Automation SPOC
-  - Manual Testing SPOC
+  - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
+  - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
+  - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
+  - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
+  - Regression Test Automation SPOC(CollaboRate-Process-Specification-for-Regression-Test-Automation-SPOC)
+  - Manual Testing SPOC(CollaboRate-Process-Specification-for-Manual-Testing-SPOC)
  
 
 3. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
