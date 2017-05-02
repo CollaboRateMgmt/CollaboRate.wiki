@@ -1,5 +1,5 @@
 **Expected background before coming to this page**  
-You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute a software project. If you are a Software Product Development Company, the IT Service Company may be one of your internal business units.
+You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company, the IT Service Company may be one of your internal business units.
 
 **Your Expected Profile**  
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).
