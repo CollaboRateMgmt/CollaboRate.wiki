@@ -8,13 +8,14 @@ You have a software project that you want executed. You are willing to pay a fai
   - Fair and accurate project cost, and tracking of the work done.
   - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd).
   - Superior code, documentation and design quality (based on the process rather than the persons involved).
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will be sized on the number of binary work breakdowns found necessary to complete your project.
-- You understand that the role of the IT Service Company is that of consultant in the following matters:
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project.
+- You understand that the role of the IT Service Company is limited to that of consultant, in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
 - You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
+- You have ample budget to cover the work breakdowns (microtasks) even if they are more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through some of the tasks in the task tracking system database, that will also be delivered to you at the end of the project. You don't mind paying more money than expected for the project, as long as the project gets over quickly and the reason for the additional cost can be clearly seen.
 
 **The Process**  
 
