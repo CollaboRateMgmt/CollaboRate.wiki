@@ -4,7 +4,7 @@ You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, w
 
 You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
 
-**Your Expected Profile**
+**Your Expected Motivations and Beliefs**
 - You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company. 
 - You have seen limitations in the current individual performance measurement processes in the IT industry. You want to create or help establish a better performance measurement system, that will increase employee satisfaction and employee retention.
 - You feel that the 'digital divide' and unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. 
