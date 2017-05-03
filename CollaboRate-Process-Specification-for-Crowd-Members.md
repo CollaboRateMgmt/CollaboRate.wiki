@@ -1,10 +1,18 @@
-**Expected Reader of this Page**  
+#Contents
+- [Expected Reader of this Page](#expected-reader-of-this-page)  
+- [Your Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)  
+- [The Process](#the-process)  
+
+#**Expected Reader of this Page**  
 
 You are a 'crowd member' who has been asked to read this page by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. You have been told that the nature of the work is somewhat like software development, but with emphasis on simplicity, documentation, work measurement and mass participation.
 
 Note: In case you have been asked to read this page in order to contribute to an open source project with no financial reward mechanisms, ignore all the financial details mentioned below.  
 
-**Your Expected Interests, Beliefs and Capabilities**
+[Back to Contents](#contents)
+
+#**Your Expected Interests, Beliefs and Capabilities**
+
 - Earning money is your priority. All you need is to send and read emails (read and write English) and do limited thinking to break down the very simple and small problems presented to you.
 - If you are a programmer, then learning the details of various open source software libraries and programming languages may be your hobby. It may also enable you to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you are happy to not mix earning and learning. Also be warned that a not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member. A CollaboRate SPOC may also have a more risky and stressful job than that of a crowd member.
 - You have been told, or read through the advertisement, the benefits that the CollaboRate process brings for people such as you (the crowd members):
@@ -19,7 +27,9 @@ Note: In case you have been asked to read this page in order to contribute to an
 - You believe that any problem described as a short English text can be broken into 2 such sub-problems. There is no problem in the world that cannot be broken down like this, especially with proper guidance provided from a tool that asks you questions and gives you options to choose from (a 'wizard' tool). You believe that work breakdown into 2 appropriate parts is the only way to do the smallest possible meaningful work on a problem statement. So, it is also a very accurate way to measure mental effort. It is also an elegant way to allow the maximum possible number of people to work together on the same project.
 - In the case of closed-source software: You are a trustworthy person who can keep business secrets. You are expected not to share work-related emails with anyone except certain specified people, and you can and will follow this instruction. This is needed to avoid financial loss to yourself, your customer and your fellow crowd members. You are aware that any breach of this trust, may lead to legal charges and criminal investigations against you. (These are the same warnings for use of any typical corporate email communication, but are repeated here for your convenience and safety).
 
-**The Process**  
+[Back to Contents](#contents)
+
+#**The Process**  
 
 1. You will receive an email or SMS once the project starts. It will mention an email address or a list of separate email addresses for various purposes. Alternately, you may receive a url to a website, that allows you conduct financial and work transactions. The further instructions below speak about emails, however the website could be used instead. The email or SMS will contain the following details:
 - Goal of the project, OR it will state that the project goal is confidential for business reasons, but promise that its goal is noble and ethical, and that the goal will be revealed by a particular date.
@@ -50,3 +60,5 @@ Note: In case you have been asked to read this page in order to contribute to an
 10. If a bug was found in your task, you will get to know about it via email. Note that the CollaboRate process does not crowdsource testing and debugging for reasons of security and also because with a large crowd, the quality of the project would either improve very slowly or could actually go back and forth in circles. If you acknowledge the bug reported, you are expected to make the change to your task in 24 hours else you have to respond in 24 hours explaining why you think that the bug is invalid. If the SPOCs do not agree to your plea that the bug is invalid and also do not find any alternate acceptable change in your task, they can confiscate the deposit you made for this microtask. As mentioned earlier, an escalation and grievance redressal mechanism will be in place should you choose to plead your case at a higher level. Note that something that is incorrect or unclear in the parent task CANNOT be given as an excuse for passing on this bug into the child tasks you create. Otherwise the amount of debugging and rework in the project will be very high.
 
 11. If you found something incorrect, unclear or incomplete in the description of the task assigned to you, bring it at once to the notice of the crowd interaction SPOC with subject '#taskid - issue in task description'. If your concern is not valid, then you forfeit the entire deposit amount for the microtask. As previously mentioned, something that is incorrect or unclear in the parent task CANNOT be given as an excuse for passing on this bug into the child tasks you create. So you need to study the entire text of the task assigned to you properly, and then list out everything that may be unclear, incorrect or incomplete.
+
+[Back to Contents](#contents)
