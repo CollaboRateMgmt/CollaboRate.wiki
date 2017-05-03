@@ -1,9 +1,12 @@
 First the quality control process is summarized below, followed by the risk sharing process for the bugs found.
 
 **Quality Control Process**  
+
 - Every software development project will have a parallel regression test automation project that is also crowdsourced. A test automation SPOC will take care of reusing any UI automation or web automation library.
-- There will be a testing SPOC (Single Point of Contact) identified, who will run the regression test automation project. The testing SPOC will investigate to find whether the bug is in the automation code or not. If not, then this SPOC will file a bug against the root problem statement (issue). If the bug is in the automation code, then the testing SPOC will file a bug against the root task of the automated test case.
+- There will be a Manual Testing SPOC defined for the project. This person will run the regression test automation project. The testing SPOC will investigate to find whether the bug is in the automation code or not. If not, then this SPOC will file a bug against the root problem statement (issue). If the bug is in the automation code, then the testing SPOC will file a bug against the root task of the automated test case.
 - Each issue owner will either look for bug in their problem statement or further map the bug to a child task.
+
+**Risk Sharing Process**  
 
 The Collaborate process reduces the risks of incorrect or  incomplete work for the customer. It does so by sharing the financial risks with the erring crowd members via a penalty system. Most people will still continue to earn well. So they will agree to the risk sharing process. 
 
