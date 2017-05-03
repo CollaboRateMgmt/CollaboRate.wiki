@@ -4,10 +4,10 @@ You have a software project that you want executed. You are willing to pay a fai
 
 **Your Expected Profile**  
 - You understand the benefits of the CollaboRate process for customers of IT service companies - namely: 
-  - Reduced financial risk
-  - Fair and accurate project cost, and tracking of the work done
-  - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd)
-  - Superior code, documentation and design quality (based on the process rather than the persons involved)
+  - Reduced financial risk. The financial risks of delayed or defective work are borne in fair proportion by the several workers (the crowd).
+  - Fair and accurate project cost, and tracking of the work done.
+  - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd).
+  - Superior code, documentation and design quality (based on the process rather than the persons involved).
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will be sized on the number of binary work breakdowns found necessary to complete your project.
 - You understand that the role of the IT Service Company is that of consultant in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
