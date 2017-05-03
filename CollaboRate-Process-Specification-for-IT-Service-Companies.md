@@ -1,8 +1,15 @@
+# **Contents**  
+- [Expected Reader of this Page](#expected-reader-of-this-page)
+- [Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)
+- [The Process](#the-process)
+
 # **Expected Reader of this Page**  
 
 You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
 
 You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
+
+[Back to Contents](#contents)
 
 # **Expected Interests, Beliefs and Capabilities**
 
@@ -41,6 +48,8 @@ You have a large crowd of people available - either the employees of your large 
 
 Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them, especially in the crowdsourcing of closed-source, security-sensitive software. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
 
+[Back to Contents](#contents)
+
 # **The Process**  
 
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you are reputation-bound to provide consultation to the customer to the best of your knowledge and abilities.
@@ -72,3 +81,5 @@ Unappealing and even harsh as it may seem, we feel that you will independently c
 8. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
 
 9. Take feedback from the crowd, SPOCs and customer and share your suggestions to further improve the CollaboRate process and tool.
+
+[Back to Contents](#contents)
