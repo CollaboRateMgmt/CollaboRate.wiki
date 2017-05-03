@@ -35,9 +35,10 @@ You have a large crowd of people available - either the employees of your large 
 - While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
 - If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
 - You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. If you wish to reduce or eliminate this penalty system, you need to think deeply on:
-- who else is then bearing the financial risk - is it you, your SPOCs, or your customer
-- whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities
-   Uncomfortable or even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them, especially in the crowdsourcing of closed-source, security-sensitive software.
+  - who else is then bearing the financial risk - is it you, your SPOCs, or your customer
+  - whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities
+
+Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them, especially in the crowdsourcing of closed-source, security-sensitive software. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
 
 **The Process**  
 
@@ -59,7 +60,7 @@ You have a large crowd of people available - either the employees of your large 
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
 
-4. Applicable for large projects and/or small crowd: For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+4. Applicable for large projects and/or small crowd: To sustain the crowd, it may be needed to pay them on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
 
 5. If customer may have any technology preferences, discuss and agree on these. 
 
