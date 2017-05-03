@@ -6,17 +6,17 @@ First the quality process is summarized below, followed by the risk sharing proc
 - Unfortunately we cannot effectively crowdsource review, testing and debugging activities. This is because we cannot put completely trust the crowd. Simply put, 'which crowd member will perfectly review the review, perfectly test the testing, and perfectly debug errors in the debugging'? It may take forever for the crowd to produce a defect-free project, because they would lack the motivational levels and skills of the SPOCs. Left to the crowd, the quality could either improve very slowly or could even 'go round in circles'.
 - There must be a Manual Testing SPOC defined for the project. This role could be filled by one or more people, based on need.
 - This SPOC validates the use case tasks in the task tracking system. This SPOC checks that they are correct and complete against the root requirements. If they are not, then this SPOC investigates starting from the root requirements, and files a defect against the task that is seen to have issues. 
-- Defect are conveyed by mail (automated or otherwise) and the crowd interaction SPOC comes further into the picture to communicate with the crowd and fix the defect.
+- Defects are conveyed by mail (automated or otherwise). The crowd interaction SPOC comes further into the picture to communicate with the crowd and fix the defect.
 - The manual testing SPOC will periodically run the regression test automation project. 
-- The manual testing SPOC will investigate to find whether any bug reported by the test automation suite is in the automation code, by executing the same test case manually. Next, the manual testing SPOC analyzes forward from the use case task that corresponds to the test case, and files a defect against the descendant task that is seen to have issues. If none of the tasks are seen to have issues, the manual testing SPOC works with the programming language SPOCs and the third-party software reuse SPOCs to check whether these SPOCs have caused any errors. 
+- The manual testing SPOC will investigate to find whether any bug reported by the test automation suite is in the automation code, by executing the same test case manually. Next, the manual testing SPOC analyzes forward from the use case task or test automation case, and files a defect against the descendant task that is seen to have issues. If none of the tasks are seen to have issues, the manual testing SPOC works with the programming language SPOCs and the third-party software reuse SPOCs to check whether these SPOCs have caused any errors. 
 
 **Risk Sharing Process**  
 
-The Collaborate process reduces the risks of incorrect or  incomplete work for the customer. It does so by sharing the financial risks with the erring crowd members via a penalty system. Most people will still continue to earn well. So they will agree to the risk sharing process. 
+The Collaborate process reduces the project's financial risks for the customer and the crowdsourcing vendor. It does so by sharing the financial risks caused by incorrect or incomplete work with the crowd members. This risk-sharing is done via a security deposit process and a penalty process. Most people will still continue to earn well. So they will agree to the risk sharing process.
 
 The risk sharing process is as follows:
 
-- None of the crowd members are paid until the testing SPOC has done the testing and accepted the software.
+- None of the crowd members are paid until the testing SPOC has done the testing and customer has reviewed and accepted the software.
 - Crowd members need to pay the cost of the task that they have either delayed or split incorrectly. Otherwise customer would suffer financial loss due to delays and the project may fail or be scrapped.
 - ‘Delay’ is from the time a task assignment mail is sent to the crowd member. If a task has a bug or enhancement request filed against it, delay is counted from time of emailing the bug or change request to the crowd member. 24 hours are given for task breakdown, correction or enhancement.
 - If member fails to completely split the task undertaken in time or to address a bug report, then:
