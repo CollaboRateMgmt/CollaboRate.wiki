@@ -1,9 +1,9 @@
-#Contents
+# Contents
 - [Expected Reader of this Page](#expected-reader-of-this-page)  
 - [Your Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)  
 - [The Process](#the-process)  
 
-#**Expected Reader of this Page**  
+# **Expected Reader of this Page**  
 
 You are a 'crowd member' who has been asked to read this page by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. You have been told that the nature of the work is somewhat like software development, but with emphasis on simplicity, documentation, work measurement and mass participation.
 
@@ -11,7 +11,7 @@ Note: In case you have been asked to read this page in order to contribute to an
 
 [Back to Contents](#contents)
 
-#**Your Expected Interests, Beliefs and Capabilities**
+# **Your Expected Interests, Beliefs and Capabilities**
 
 - Earning money is your priority. All you need is to send and read emails (read and write English) and do limited thinking to break down the very simple and small problems presented to you.
 - If you are a programmer, then learning the details of various open source software libraries and programming languages may be your hobby. It may also enable you to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you are happy to not mix earning and learning. Also be warned that a not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member. A CollaboRate SPOC may also have a more risky and stressful job than that of a crowd member.
@@ -29,7 +29,7 @@ Note: In case you have been asked to read this page in order to contribute to an
 
 [Back to Contents](#contents)
 
-#**The Process**  
+# **The Process**  
 
 1. You will receive an email or SMS once the project starts. It will mention an email address or a list of separate email addresses for various purposes. Alternately, you may receive a url to a website, that allows you conduct financial and work transactions. The further instructions below speak about emails, however the website could be used instead. The email or SMS will contain the following details:
 - Goal of the project, OR it will state that the project goal is confidential for business reasons, but promise that its goal is noble and ethical, and that the goal will be revealed by a particular date.
