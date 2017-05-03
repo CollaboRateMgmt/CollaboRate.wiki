@@ -19,8 +19,7 @@ The risk sharing process is as follows:
 - None of the crowd members are paid until the testing SPOC has done the testing and customer has reviewed and accepted the software.
 - Crowd members need to pay the cost of the task that they have either delayed or split incorrectly. Otherwise customer would suffer financial loss due to delays and the project may fail or be scrapped.
 - ‘Delay’ is from the time a task assignment mail is sent to the crowd member. If a task has a bug or enhancement request filed against it, delay is counted from time of emailing the bug or change request to the crowd member. 24 hours are given for task breakdown, correction or enhancement.
-- If member fails to completely split the task undertaken in time or to address a bug report, then:
-  - He/she has to pay up the cost of the micro-task. For this purpose, the crowdsourcing vendor can be expected to demand a security deposit before assigning a task.
+- If member fails to completely split the task undertaken in time or to address a bug report, then he/she has to pay up the cost of the micro-task. For this purpose, the crowdsourcing vendor can be expected to demand a security deposit before assigning a task.
 - If a crowd member changes task description in a task, then he/she loses micro-task compensation in a fraction that corresponds to the amount of text change in the description.
 - The penalty collected for a bug is redistributed back equally to those crowd members who had to change their task descriptions because of the bug. 
 - The manual testing SPOC is additionally compensated, based on the amount of tasks they needed to trace to find the bug. The compensation of all the crowd members is reduced equally to fund this compensation.
