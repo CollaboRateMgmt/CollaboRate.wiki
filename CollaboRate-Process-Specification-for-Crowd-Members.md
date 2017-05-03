@@ -1,9 +1,9 @@
 # Contents
-- [Expected Reader of this Page](#expected-reader-of-this-page)  
-- [Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)  
+- [Who Should Read this Page](#who-should-read-this-page)  
+- [What we Expect from You](#what-we-expect-from-you)  
 - [The Process](#the-process)  
 
-# **Expected Reader of this Page**  
+# **Who Should Read this Page**  
 
 You are a 'crowd member' who has been asked to read this page by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. You have been told that the nature of the work is somewhat like software development, but with emphasis on simplicity, documentation, work measurement and mass participation.
 
