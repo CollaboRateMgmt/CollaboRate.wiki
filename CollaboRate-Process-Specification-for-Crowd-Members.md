@@ -11,7 +11,7 @@ Note: In case you have been asked to read this page in order to contribute to an
 
 [Back to Contents](#contents)
 
-# **Expected Interests, Beliefs and Capabilities**
+# **What we Expect from You**
 
 - Earning money is your priority. All you need is to send and read emails (read and write English) and do limited thinking to break down the very simple and small problems presented to you.
 - If you are a programmer, then learning the details of various open source software libraries and programming languages may be your hobby. It may also enable you to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you are happy to not mix earning and learning. Also be warned that a not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member. A CollaboRate SPOC may also have a more risky and stressful job than that of a crowd member.
