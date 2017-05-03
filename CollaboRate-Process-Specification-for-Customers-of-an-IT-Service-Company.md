@@ -8,6 +8,7 @@ You have a software project that you want executed. You are willing to pay a fai
   - Fair and accurate project cost, and tracking of the work done.
   - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd).
   - Superior code, documentation and design quality (based on the process rather than the persons involved).
+  - Best possible security (none of the crowd members have access to the code or the task tracking system and are warned not to share details of the task worked on, with anyone else).
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project.
 - You understand that the role of the IT Service Company is limited to that of consultant, in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
