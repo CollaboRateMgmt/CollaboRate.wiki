@@ -1,9 +1,9 @@
 # **Contents**  
-- [Expected Reader of this Page](#expected-reader-of-this-page)
-- [Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)
+- [Who Should Read this Page](#who-should-read-this-page)
+- [Interests, Beliefs and Abilities Expected from You](#interests-beliefs-and-abilities-expected-from-you)
 - [The Process](#the-process)
 
-# **Expected Reader of this Page**  
+# **Who Should Read this Page**  
 
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
 
