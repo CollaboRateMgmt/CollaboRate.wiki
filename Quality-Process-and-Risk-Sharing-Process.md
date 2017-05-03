@@ -1,6 +1,6 @@
-First the quality control process is summarized below, followed by the risk sharing process for the bugs found.
+First the quality process is summarized below, followed by the risk sharing process for the bugs found.
 
-**Quality Control Process**  
+**Quality Process**  
 
 - Every software development project will have a parallel regression test automation project that is also crowdsourced. A test automation SPOC will take care of reusing any UI automation or web automation library.
 - Unfortunately we cannot effectively crowdsource review, testing and debugging activities. This is because we cannot put complete trust into the crowd. Simply put, 'which crowd member will perfectly review the review, perfectly test the testing, and perfectly debug errors in the debugging'? It may take forever for the crowd to produce a defect-free project, because they would lack the motivational levels of the SPOCs.
