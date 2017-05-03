@@ -1,6 +1,6 @@
 **Expected reader of this page**  
 
-You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or are just trying out the CollaboRate process, the 'Customer' may be one of your internal business units. 
+You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
 
 You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
 
