@@ -1,12 +1,12 @@
-**Contents**  
+# **Contents**  
 - [Expected Reader of this Page](#expected-reader-of-this-page)
 - [Expected Interests, Beliefs and Capabilities](#expected-interests-beliefs-and-capabilities)
 
-**Expected Reader of this Page**  
+# **Expected Reader of this Page**  
 
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
 
-**Expected Interests, Beliefs and Capabilities**  
+# **Expected Interests, Beliefs and Capabilities**  
 - You understand the benefits of the CollaboRate process for customers of IT service companies - namely: 
   - Reduced financial risk. The financial risks of delayed or defective work are borne in fair proportion by the several workers (the crowd).
   - Fair and accurate project cost, and tracking of the work done.
@@ -22,7 +22,7 @@ You have a software project that you want executed. You are willing to pay a fai
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
 - You have ample budget to cover the work breakdowns (microtasks) even if they are more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through some of the tasks in the task tracking system database, that will also be delivered to you at the end of the project. You don't mind paying more money than expected for the project, as long as the project gets over quickly and the reason for the additional cost can be clearly seen.
 
-**The Process**  
+# **The Process**  
 
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Take guidance from the IT service company to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Note that any guidance or updates provided by the crowdsourcing vendor to the excel file are not to be considered as a legally binding promise or commitment by the vendor.
 
