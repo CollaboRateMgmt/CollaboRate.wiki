@@ -3,8 +3,8 @@ First the quality process is summarized below, followed by the risk sharing proc
 **Quality Process**  
 
 - Every software development project will have a parallel regression test automation project that is also crowdsourced. A test automation SPOC will take care of reusing any UI automation or web automation library.
-- Unfortunately we cannot effectively crowdsource review, testing and debugging activities. This is because we cannot put completely trust the crowd. Simply put, 'which crowd member will perfectly review the review, perfectly test the testing, and perfectly debug errors in the debugging'? It may take forever for the crowd to produce a defect-free project, because they would lack the motivational levels of the SPOCs.
-- There must be a Manual Testing SPOC defined for the project. 
+- Unfortunately we cannot effectively crowdsource review, testing and debugging activities. This is because we cannot put completely trust the crowd. Simply put, 'which crowd member will perfectly review the review, perfectly test the testing, and perfectly debug errors in the debugging'? It may take forever for the crowd to produce a defect-free project, because they would lack the motivational levels and skills of the SPOCs. Left to the crowd, the quality could either improve very slowly or could even 'go round in circles'.
+- There must be a Manual Testing SPOC defined for the project. This role could be filled by one or more people, based on need.
 - This SPOC validates the use case tasks in the task tracking system. This SPOC checks that they are correct and complete against the root requirements. If they are not, then this SPOC investigates starting from the root requirements, and files a defect against the task that is seen to have issues. 
 - Defect are conveyed by mail (automated or otherwise) and the crowd interaction SPOC comes further into the picture to communicate with the crowd and fix the defect.
 - The manual testing SPOC will periodically run the regression test automation project. 
