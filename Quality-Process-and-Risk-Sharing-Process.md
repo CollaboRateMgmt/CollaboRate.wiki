@@ -14,10 +14,8 @@ The risk sharing process is as follows:
 - ‘Delay’ is from time of task self-assignment. If task description changes after assignment, delay is counted from time of change.
 - If member fails to completely split the task undertaken in time or to address a bug report, then:
   - He/she has to pay up the cost of the micro-task. The crowdsourcing vendor can be expected to demand a security deposit before assigning a task.
-  - The reviewer must reassign the task to self and complete/correct the split. The reviewer is marked as the new creator/reviewer of the child tasks.
-  - If the reviewer also does not do the split of the delayed task in time, then the reviewer also has to pay up the cost of the micro-task.
 - Incorrect bugs filed also attract a ‘1 micro-task’ penalty.
 - If a crowd member changes task description in a task then he/she loses micro-task compensation in a fraction that corresponds to the amount of text change in the description.
-- Some of the money collected via this penalty system could be redistributed back equally to the crowd members who have contributed so far, so that the project can sustain itself.  
+- The money collected via this penalty system is redistributed back equally to the crowd members who had to change their task descriptions because of the bug.  
 
 Note: Above is just one of many possible systems of penalties. Other systems could be proposed to the crowd members. However, any alternate penalty system devised will probably need to insure the customer to a good extent, on the financial risk. It is not sustainable for crowdsourcing vendors, to bear financial risk beyond a certain point.
