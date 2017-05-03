@@ -4,12 +4,19 @@ You are an IT Service Company, hereafter also called the Crowdsourcing Vendor, w
 
 You have a large crowd of people available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work once your mass mailer/mass SMS goes out at the start of the project. 
 
-**Your Expected Profile**  
-- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. You wish to enable people to work together in harmony, and earn as much as they deserve. This is especially important in the backdrop of blind adoption of AI technologies. Without taking sufficient care to reskill people, teach them how to utilize AI, and/or provide them with at least a dignified basic income, job loss has become a major social and economic issue. 
-- You are able to assemble a team of highly talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
+**Your Expected Profile**
+- You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company. 
+- There are limitations in the current individual performance measurement processes in the IT industry. You want a create or help establish a better performance measurement system, that will increase employee satisfaction.
+- You feel that the 'digital divide' and unemployment of perfectly employable people has become (or will become) a major social and economic issue. 
+- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. You wish to enable people to work together in harmony, and earn as much as they deserve. This is especially important in the backdrop of chances of 'blind' adoption of AI technologies, driven by pure profit motives. You believe that sufficient care might not be taken to:
+ - re-skill people
+ - teach them freely and without any hesitation, how exactly to best utilize AI technologies in their daily lives
+ - provide them with a sustainable and dignified basic income
+- You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. 
+- You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
   - Make the customer successful.
   - Provide good and easy work to the crowd.
-  - Automate myself out of this job. Eventually, become part of the crowd.  
+  - Eventually, they would love to automate themselves out of their jobs and become part of the crowd.  
 - You understand the benefits of the CollaboRate process for your organization and your employees, namely: 
   - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
   - Fair and accurate income for employees and the organization.
@@ -19,17 +26,21 @@ You have a large crowd of people available - either the employees of your large 
     - No need to call employees to an office to keep an eye on them. Most employees can work from home!
     - Reduce office cost. Or, end it altogether.
     - Employees that comprise the crowd, can work for many projects and organizations at the same time. You or your customer will not have security or productivity concerns.
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You have the ability to convince your customer to price the project based on the number of binary work breakdowns found necessary to complete it.
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You have a strong conviction that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You have the powers of persuasion to convince your customer to follow this sizing and pricing method.
 - You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
 - While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd), you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
 - If it is found that the project has exceeded the customer's budget or timeline, you nevertheless need to compensate the your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
+- You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. If you wish to reduce or eliminate this penalty system, you need to think deeply on:
+- who else is then bearing the financial risk - is it you, your SPOCs, or your customer
+- whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities
+   Uncomfortable or even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them, especially in the crowdsourcing of closed-source, security-sensitive software.
 
 **The Process**  
 
-1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However you need to provide consultation to the customer to the best of your knowledge and abilities.
+1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you are reputation-bound to provide consultation to the customer to the best of your knowledge and abilities.
 
 2. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the process to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
   - [Requirement Validation SPOC](CollaboRate-Process-Specification-for-Requirement-Validation-SPOC)
@@ -38,8 +49,8 @@ You have a large crowd of people available - either the employees of your large 
   - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
   - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
   - [Regression Test Automation SPOC](CollaboRate-Process-Specification-for-Regression-Test-Automation-SPOC)
-  - [Manual Testing SPOC](CollaboRate-Process-Specification-for-Manual-Testing-SPOC)
- 
+  - [Manual Testing SPOC](CollaboRate-Process-Specification-for-Manual-Testing-SPOC)  
+   Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion.
 
 3. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
@@ -56,3 +67,5 @@ You have a large crowd of people available - either the employees of your large 
 7. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
 
 8. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
+
+9. Take feedback from the crowd, SPOCs and customer and share your suggestions to further improve the CollaboRate process and tool.
