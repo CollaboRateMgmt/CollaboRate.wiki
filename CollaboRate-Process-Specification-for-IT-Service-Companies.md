@@ -12,8 +12,8 @@ You have a large crowd of people available - either the employees of your large 
   - re-skill people
   - teach them freely and without any hesitation, how exactly to best utilize AI technologies in their daily lives
   - provide them with a sustainable and dignified basic income
-- You feel sad that in the ending years of your career, we are at the brink of the AI revolution. Yet we humans never figured out a good way of working together. You would not like the robots teaching us, how to work together better!
-- You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. 
+- After many years of a career in IT, you feel that we are at the brink of an AI revolution. Yet we humans never figured out a good way of working together. You would not like the robots teaching us, how to work together better! Why can't we figure it out ourselves?
+- You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
 - You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
   - Make the customer successful.
   - Provide good and easy work to the crowd.
