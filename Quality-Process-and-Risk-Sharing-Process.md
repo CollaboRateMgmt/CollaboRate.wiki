@@ -24,4 +24,6 @@ The risk sharing process is as follows:
 - The penalty collected for a bug is redistributed back equally to those crowd members who had to change their task descriptions because of the bug. 
 - The manual testing SPOC is additionally compensated, based on the amount of tasks they needed to trace to find the bug. The compensation of all the crowd members is reduced equally to fund this compensation.
 
-Note: Above is just one of many possible systems of penalties. Other systems could be proposed to the crowd members. However, any alternate penalty system devised will probably need to insure the customer to a good extent, on the financial risk. It is not sustainable for customer and crowdsourcing vendor to bear financial risk beyond a certain point.
+Note: Above is just one of many possible systems of penalties. Other systems could be proposed to the crowd members. However, any alternate penalty system devised will probably need to insure the customer to a good extent, on the financial risk. It is not feasible for customer and crowdsourcing vendor to bear financial risk beyond a certain point. 
+
+Harsh and unacceptable though it may seem, any commercial, closed-source crowdsourcing model needs to pass on to the extent needed, the financial risk of delayed and buggy work to the crowd. This point needs to be explained well to the crowd members in order for any crowdsourced model to succeed.
