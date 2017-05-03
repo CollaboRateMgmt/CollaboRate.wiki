@@ -5,7 +5,7 @@
 
 # **Who Should Read this Page**  
 
-You are a 'crowd member' who has been asked to read this page by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. You have been told that the nature of the work is somewhat like software development, but with emphasis on simplicity, documentation, work measurement and mass participation.
+You are a 'crowd member' who is looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an ad to earn good income, working part-time or full-time on interesting work. You have been told that the nature of the work is somewhat like software development, but with emphasis on simplicity, documentation, work measurement and mass participation.
 
 Note: In case you have been asked to read this page in order to contribute to an open source project with no financial reward mechanisms, ignore all the financial details mentioned below.  
 
