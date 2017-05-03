@@ -8,10 +8,11 @@ You have a large crowd of people available - either the employees of your large 
 - You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company. 
 - There are limitations in the current individual performance measurement processes in the IT industry. You want a create or help establish a better performance measurement system, that will increase employee satisfaction.
 - You feel that the 'digital divide' and unemployment of perfectly employable people has become (or will become) a major social and economic issue. 
-- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. You wish to enable people to work together in harmony, and earn as much as they deserve. This is especially important in the backdrop of chances of 'blind' adoption of AI technologies, driven by pure profit motives. You believe that sufficient care might not be taken to:
- - re-skill people
- - teach them freely and without any hesitation, how exactly to best utilize AI technologies in their daily lives
- - provide them with a sustainable and dignified basic income
+- You passionately desire to provide good and easy work opportunities to your employees, or to the public at large. You wish to enable people to work together in harmony, and earn as much as they deserve. This is especially important in the backdrop of chances of 'blind' adoption of AI technologies, driven by pure profit motives. You are concerned that sufficient care might not be taken to:
+  - re-skill people
+  - teach them freely and without any hesitation, how exactly to best utilize AI technologies in their daily lives
+  - provide them with a sustainable and dignified basic income
+- You feel sad that in the ending years of your career, we are at the brink of the AI revolution. Yet we humans never figured out a good way of working together. You would not like the robots teaching us, how to work together better!
 - You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. 
 - You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
   - Make the customer successful.
