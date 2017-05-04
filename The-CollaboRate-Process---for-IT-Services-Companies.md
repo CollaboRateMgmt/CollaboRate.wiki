@@ -15,7 +15,7 @@ You have a large 'crowd' of people available to work on the project. These could
 
 - You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company. 
 - You have seen limitations in the current individual performance measurement processes in the IT industry. You want to create or help establish a better performance measurement system, that will increase employee satisfaction and employee retention.
-- You feel that the 'digital divide', rise of AI technology, and unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. 
+- You feel that the 'digital divide', rise of AI technology, and unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. You wish to provide mass employment opportunities that utilize the intelligence of people, even though they may not have any expertise in programming, software languages and frameworks.
 - You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
 - You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
   - Make the customer successful.
