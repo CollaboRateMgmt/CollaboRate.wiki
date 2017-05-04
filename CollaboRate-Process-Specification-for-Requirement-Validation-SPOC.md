@@ -9,13 +9,13 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 
 [Back to Contents](#contents)
 
-# **What We Except from You**
+# **What We Expect from You**
 
 - You are experienced at requirement analysis and validation. 
 - You share the following common goals with the other SPOCs:
   - Make the customer successful.
   - Provide good and easy work to the crowd.
-  - Eventually, you would love to automate out of your job, and become part of the crowd.  
+  - Automate yourself out of your job. Become another type of SPOC or become part of the crowd.  
 - You understand the benefits of the CollaboRate process for your organization and your employees.
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
 - You are able to break down requirements into multiple requirements, that have a pure text format. 
