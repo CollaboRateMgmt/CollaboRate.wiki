@@ -21,7 +21,7 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
   - Make the customer successful.
   - Provide good and easy work to the crowd.
   - Automate yourself out of this type of work. Become another type of SPOC or become part of the crowd.  
-- You understand the benefits of the CollaboRate process for your organization the crowd members.
+- You understand the benefits of the CollaboRate process for your organization, and for the crowd members.
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
 - You are able to set up various rules in your mail client, to filter incoming emails into different folders of your inbox based on the text in their subject line. 
 - You pride yourself on making negligible manual errors, even when dealing with hundreds of emails.
