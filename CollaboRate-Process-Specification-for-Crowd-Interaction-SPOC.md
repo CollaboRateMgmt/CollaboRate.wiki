@@ -48,36 +48,29 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 
 4. You will receive emails from the crowd requesting for work, with subject 'request for next microtask'. For every microtask a crowd member wants to work on, you must receive a separate email. 
 
-5. You will examine the financial status of the crowd member before you respond to the email. You may send a reply that your safety deposit is insufficient and further safety deposit needs to be made, or that the crowd member has not specified the details of your bank account into which payments need to be made. If the safety deposit was enough, you will send an email to the crowd member, with the details of the problem statement (task). In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject.
+5. You will examine the financial status of the crowd member that is maintained in some xls, before you respond to the email. You may send a reply that the safety deposit is insufficient and further safety deposit needs to be made, or that the crowd member has not specified the details of the bank account into which his/her payments need to be made. If the safety deposit was enough, you will send an email to the crowd member, with the details of the problem statement (task). In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject. In case of closed source projects you may need to refer to the output of some tool that tells a task id that is as unrelated as possible, to the previous task ids worked on by the crowd member. Also you will change the status of the task to 'assigned'. You will set an alarm with the deadline for this task id, to go off in the next 24 hours.
 
-TODO
+6. The crowd member will do the work breakdown and mail you back, pasting the CollaboRate tool's output as the reply. Based on the output, you will create two new child tasks in the task tracking system. You will cancel the alarm mentioned in the previous point.
 
-6. After  Reply to the original email received, pasting the tool's output as the reply. 
+7. If the crowd member does not respond within the next 24 hours, the alarm will go off. Dismiss it and in your excel sheet for the financials, deduct the cost of 1 microtask from the security deposit.
 
-7. You may now proceed to work on other microtasks. However note that enhancement requests can come in at any time for your task. These also carry a 24-hour deadline. Some enhancement requests will actually be changes due to bug fixes to ancestor tasks. 
+8. Enhancement requests will take the form of modified descriptions of the task that the crowd member broke down, with the changes (additions and deletions) highlighted as appropriate. You will send the changed description to the crowd member assigned to the task. You will inform the crowd member that he/she will be paid extra in order to redo the work breakdown. However the crowd member should note that the extra pay may not be much as it will come out of the penalty imposed onto the person who created the ancestor task. Again if the crowd member does not redo the breakdown, the 24-hour penalty applies. 
 
-8. Enhancement requests will take the form of modified descriptions of the task that you broke down, with the changes (additions and deletions) highlighted as appropriate. You will be paid extra in order to modify your task. However note that the extra pay may not be much as it will come out of the penalty imposed onto the person who created the ancestor task. 
+9. If a bug was found in a crowd member's task, he/she will get to know about it via email from a troubleshooting SPOC. The troubleshooting SPOC may keep you in the loop as you may have the sole access to the financials xls. 
 
-9. The penalty for defects in task descriptions is kept proportional to the percentage of the task description changed to fix the defect. Note that if an additional penalty proportional to the percentage of change in all the descendant tasks was imposed, crowd members such as you may find the price of mistakes too high for comfort. They may end up paying the cost of multiple microtasks, rather than just the cost of the 1 microtask that they did not do correctly. So to this extent, we go easy on crowd members who make mistakes and spread the quality risk among the crowd members. 
+10. If crowd members acknowledge bugs reported, they are expected to fix them in 24 hours. Else they have to respond in 24 hours, explaining why they think that the bug is invalid. If the troubleshooting SPOC does not agree to the crowd member's plea that the bug is invalid and also you do not find any alternate acceptable change in their task, you must confiscate the deposit for this microtask by updating the financials xls. As mentioned earlier, an escalation and grievance redressal mechanism will be in place should the crowd members choose to plead their case at a higher level. You will be informed in case you need to return the confiscated deposit.
 
-10. If a bug was found in your task, you will get to know about it via email from a troubleshooting SPOC. Note that the CollaboRate process does not crowdsource testing and debugging for reasons of security in closed-source projects. Even in open source projects, with a large crowd, the quality of the project would either improve very slowly or could actually go back and forth in circles. Further there will be duplicate effort in open source projects as multiple crowd members may try to debug at the same time, the issue that is holding up the project completion. 
-
-11. If you acknowledge the bug reported, you are expected to make the change to your task in 24 hours else you have to respond in 24 hours explaining why you think that the bug is invalid. If the troubleshooting SPOC does not agree to your plea that the bug is invalid and also do not find any alternate acceptable change in your task, they can confiscate the deposit you made for this microtask. As mentioned earlier, an escalation and grievance redressal mechanism will be in place should you choose to plead your case at a higher level. Note that if something is incorrect or unclear in the assigned task, you can pass this bug into the child tasks you create, as long as that bug does not affect the way you choose to break down the assigned task. 
-
-12. If you found something incorrect, unclear or incomplete in the description of the task assigned to you, bring it at once to the notice of the crowd interaction SPOC with subject '#taskid - issue in task description', even if the issue does not prevent you from breaking down the task and passing the issue to one of the child tasks. However if your concern is not valid, then you forfeit the entire deposit amount for the microtask.
+11. If the crow member found something incorrect, unclear or incomplete in the description of the task assigned to him/her, she or he is supposed to bring it at once to your notice with subject '#taskid - issue in task description'. You may ask a troubleshooting SPOC to investigate this further if needed. However if the crowd member's concern is not valid, then you must confiscate the entire deposit amount for the microtask.
 
 [Back to Contents](#contents)
 
 # **How are your Contributions Measured?**  
 
-You will be paid for this initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
-- the size in characters of the initial requirement document given by the customer, divided by 2000.
-- the number of initial tasks/problem statements created to crowdsource.
-
+You will be paid based on the number of emails you wrote and read.
 [Back to Contents](#contents)
 
 # **How you could Automate your Work**  
-- Create tools to translate tables into text.
-- Create tools to try and split a large word document, into separate problem statements. WARNING: This is very challenging to automate!
+- Create tools that will automatically update the financials xls/database and the task tracking system, based on the subject lines of the emails received and also their content.
+- Create tools to automatically generate and send emails, in response to emails received.
 
 [Back to Contents](#contents)
