@@ -22,6 +22,7 @@ You have a software project that you want executed. You are willing to pay a fai
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
+- If you demand that your IT Services Provider use this model for executing your project, ensure that they have a full understanding of this model first.
 
 # **The Process**  
 
