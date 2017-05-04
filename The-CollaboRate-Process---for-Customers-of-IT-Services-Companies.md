@@ -8,7 +8,7 @@
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
 
 # **What We Expect from You**  
-- You hereby understand the benefits of the CollaboRate process for customers of IT service companies - namely: 
+- You hereby understand the benefits of the CollaboRate process for customers of IT services companies - namely: 
   - Reduced financial risk. The financial risks of delayed or defective work are borne in fair proportion by the several workers (the crowd).
   - Fair and accurate project cost, and tracking of the work done.
   - Faster time to completion (subject to large crowd size availability, and incentive given to the crowd).
