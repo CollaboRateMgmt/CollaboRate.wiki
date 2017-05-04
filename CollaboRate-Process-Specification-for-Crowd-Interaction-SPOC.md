@@ -44,16 +44,15 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 - How to specify the details of the bank account into which a crowd member wishes to receive payments.
 - Legal stuff (jurisdiction, grievance redressal mechanisms).
 
-
-2. Deposit the safety deposit by following the process mentioned in the email/SMS received.
-
 3. Send an email to the specified email address with details of your bank account to which payments must be made. Subject should be 'bank account details'.
 
-4. Send an email to requesting for work, to the email address specified. For every microtask you want to work on, you must send a separate email. Subject should be 'request for next microtask'.
+4. You will receive emails from the crowd requesting for work, with subject 'request for next microtask'. For every microtask a crowd member wants to work on, you must receive a separate email. 
 
-5. You may receive a reply that your safety deposit is insufficient and further safety deposit needs to be made, or that you have not specified the details of your bank account into which payments need to be made. If the safety deposit was enough, you will receive an email from a crowd interaction SPOC, with the details of the problem statement (task). A deadline of 24 hours in which to solve the task, starts from the time the email was sent back by the crowd interaction SPOC. This deadline is more than sufficient as a task could take less than a minute to solve once you get used to it.
+5. You will examine the financial status of the crowd member before you respond to the email. You may send a reply that your safety deposit is insufficient and further safety deposit needs to be made, or that the crowd member has not specified the details of your bank account into which payments need to be made. If the safety deposit was enough, you will send an email to the crowd member, with the details of the problem statement (task). In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject.
 
-6. This task is to be broken into 2 child tasks. You can break down the task in any way you find suitable. You could break it into 2 approximately equal parts (we will term this as 'apple cutting'). Or, you could break it into a very small part and a part that is almost as large as the parent task (we will term this as 'onion-peeling'). You need to use the [CollaboRate tool](https://sohrabsaran.github.io/CollaboRate/CollaboRate.html) to break down the task. Reply to the original email received, pasting the tool's output as the reply. 
+TODO
+
+6. After  Reply to the original email received, pasting the tool's output as the reply. 
 
 7. You may now proceed to work on other microtasks. However note that enhancement requests can come in at any time for your task. These also carry a 24-hour deadline. Some enhancement requests will actually be changes due to bug fixes to ancestor tasks. 
 
