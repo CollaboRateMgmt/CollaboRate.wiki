@@ -3,6 +3,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate---Proce
 # **Contents**  
 - [Who Should Read this Page](#who-should-read-this-page)
 - [What We Expect From You](#what-we-expect-from-you)
+- [Why can't this work be Crowdsourced?](#why-cant-this-work-be-crowdsourced)
 - [The Process](#the-process)
 
 # **Expected Reader of this Page**  
@@ -24,18 +25,22 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 
 [Back to Contents](#contents)
 
+# **Why can't this work be Crowdsourced?**  
+- It is too risky to let a large crowd interact directly with the customer for requirement gathering and clarification.
+- A single requirement document in unedited form with images and tables etc. will be too confusing for the crowd to break into 2 parts. Such a document may also contain statements that are not relevant to the work that needs to be done by the crowd.
+
 # **The Process**  
 
 1. You will gather and freeze the requirements from the customer.
 2. You will create a single consolidated requirement document and get the sign-off from the customer.
 3. You will validate that the requirements are not contradictory, and are clear.
 4. You will perform the following operations on a copy of this document:
+  - Consolidation of artistic and look&feel related things, into a separate document. This is to be handed over to the code reuse SPOC(s) and the programming language SPOC.
    - Conversion of tabular information to sentences.
    - Conversion of images and diagrams to sentences.
    - Break large text into small independent texts. Each text should not be more than 2000 characters. To do this, you can paste sentences that explain the terms used, before the sentence to make independent.
 5. Enter the small independent texts as the initial tasks in the task tracking system. 
-6. Ask the customer to review the initial tasks.
-7. During the crowdsourcing phase, review the use cases created by the crowd and validate that they cover all the requirements. Answer any doubts that the crowd or the other SPOCs may have related to the initial tasks.
-8. Be prepared to modify the initial tasks in case enhancements come in from customer, or in case the requirements were found not to be valid.
+6. To be on the safe side, ask the customer to review the initial tasks.
+7. Be prepared to modify the initial tasks in case enhancements come in from customer, or in case the requirements were found not to be valid.
 
 [Back to Contents](#contents)
