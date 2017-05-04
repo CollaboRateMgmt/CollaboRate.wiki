@@ -11,6 +11,6 @@ At a high level, following is the planned process for using the CollaboRate proc
    Note that XD format means: 
   - a maximum of two steps of code per function (extreme Cyclomatic code simplicity)
   - documentation per function, having same the quality and context-freeness of CollaboRate task descriptions
-- Initially, the XD format project will be identical to the open source project. As time goes by, due to open source bounties and or due to people wanting to increase the understandability/maintainability of the open source project, the XD fork will increasingly have the code converted to XD format.
+- Initially, the XD format project will be identical to the open source project. As time goes by, due to open source bounties and/or due to people wanting to proactively increase the ease of understanding and maintenance of the open source project, the XD fork will increasingly have the code converted to XD format.
 - At some stage people may abandon the non-XD format fork, and/or keep merging in all changes in the XD fork, into the master fork.
 - Bounty hunters will be encouraged use the CollaboRate process, work on the XD fork, divide up the reverse-engineering work, and finally divide up the bounty within themselves in ratio to the microtasks done by each hunter. This will allow bounties to be solved very quickly.
