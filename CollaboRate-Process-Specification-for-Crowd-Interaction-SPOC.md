@@ -8,7 +8,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 - [How are your Contributions Measured?](#how-are-your-contributions-measured)
 - [How you could Automate your Work](#how-you-could-automate-your-work)
 
-# **Expected Reader of this Page**  
+# **Who Should Read this Page**  
 
 You are part of an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Crowd Interaction SPOC".
 
