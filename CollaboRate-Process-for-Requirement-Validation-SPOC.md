@@ -5,6 +5,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate---Proce
 - [What We Expect From You](#what-we-expect-from-you)
 - [Why can't this work be Crowdsourced?](#why-cant-this-work-be-crowdsourced)
 - [The Process](#the-process)
+- [How are your Contributions Measured?](#how-are-your-contributions-measured)
 
 # **Expected Reader of this Page**  
 
@@ -42,5 +43,13 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 5. Enter the small independent texts as the initial tasks in the task tracking system. 
 6. To be on the safe side, ask the customer to review the initial tasks.
 7. Be prepared to modify the initial tasks in case enhancements come in from customer, or in case the requirements were found not to be valid.
+
+[Back to Contents](#contents)
+
+[How are your Contributions Measured?](#how-are-your-contributions-measured)
+
+    Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
+- the size in characters of the initial requirement document given by the customer, divided by 2000.
+- the number of initial tasks/problem statements created to crowdsource.
 
 [Back to Contents](#contents)
