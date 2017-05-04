@@ -48,7 +48,7 @@ You are part of an IT Service Company, hereafter also called the Crowdsourcing V
 
 [How are your Contributions Measured?](#how-are-your-contributions-measured)
 
-    Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
+Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
 
