@@ -1,4 +1,6 @@
 The roadmap for the CollaboRate project is as follows:  
+- Specify the process in sufficient details, in a role-specific manner. Invite review comments and refine the process, and process documentation accordingly.
+- Where people find the process too complex and/or in desparate need of automation before it can be practically used, provide additional tools and/or features to existing tools, to automate the processes.
 - Provide examples of using the CollaboRate process and tool, using the Github task tracking system. 
 - Conduct trials in the organization of the project creator. Based on the results of the trials, we may change the further roadmap of this project.
 - Develop a website for companies requesting IT services, to register project requirements to crowdsourcing vendors and answer questions on financial and timeline expectations. This website will include payment facilities.
