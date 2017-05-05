@@ -21,12 +21,7 @@ Note: In case you have been asked to read this page in order to contribute to an
   - A not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member. 
   - A CollaboRate SPOC may have a more risky and stressful job than that of a crowd member.
   - The project that you are working on, may itself have something to do with Software Engineering.
-- If not already informed, know the benefits that the CollaboRate process brings for people such as you (the crowd members):
-   - Fair and accurate earning opportunity
-   - No need for subjective appraisals done by humans. Objectively measure your own performance. If you suspect foul play by the crowdsourcing vendor, you can compare your performance with that of other crowd members. In case of additional royalty-based compensation on software product development, you can also ask the vendor to disclose limited proof of the ratio of your contributions to the total contributions of the crowd.
-   - To participate you just need to send emails
-   - You can work from where you want and when you want, and earn as much you can or work as little as you want
-   - You can work part-time or full-time 
+- If not already informed, know the [benefits that the CollaboRate process brings for people such as you (the crowd members)](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees). In short, it is your dream job!
 - You understand that any mistakes or delays on your part will cause financial loss to the end customer. You trust the crowdsourcing vendor, and agree to deposit a sum of money equal to the payout per microtask (work breakdown), for each task that you take up. Even if you consider yourself as a person who makes few mistakes, we need to follow this process to safeguard the project against delays caused by other incompetent crowd members. We cannot tell who these incompetent members are in advance, or that they will remain incompetent.
 - You believe that any problem described as a short English text can be broken into 2 such sub-problems. There is no problem in the world that cannot be broken down like this, especially with proper guidance provided from a tool that asks you questions, and gives you options to choose from (a 'wizard' tool). 
 - You believe that binary work breakdown is the only way to do the smallest possible meaningful work on a problem statement. So, it is also a very accurate way to measure mental effort. It is also an elegant way to allow the maximum possible number of people to work together on the same project.
