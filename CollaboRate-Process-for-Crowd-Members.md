@@ -17,12 +17,13 @@ Note: In case you have been asked to read this page in order to contribute to an
 
 - Earning money is your priority. All you need is to send and read emails (read and write English) and do limited thinking to break down the simple and small problems (<=2000 characters) presented to you.
 - If you are a programmer, then learning the details of various open source software libraries and programming languages may be your hobby. It may also enable you to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you hereby realize the following:
-  - You are happy to not mix earning and learning. 
+  - You are happy to not mix earning and learning. The opportunity to learn traditional software design and development skills has intentionally been limited in CollaboRate, so that even the weak sections of society can participate and earn in a good way.
   - A not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member. 
   - A CollaboRate SPOC may have a more risky and stressful job than that of a crowd member.
+  - The project that you are working on, may itself have something to do with Software Engineering.
 - If not already informed, know the benefits that the CollaboRate process brings for people such as you (the crowd members):
    - Fair and accurate earning opportunity
-   - No need for subjective appraisals done by humans. Objectively measure your own performance. If you suspect foul play by the crowdsourcing vendor, you can compare your performance with that of other crowd members. If case of additional royalty-based compensation on software product development, you can also ask the vendor to disclose limited proof of the ratio of your contributions to the total contributions of the crowd.
+   - No need for subjective appraisals done by humans. Objectively measure your own performance. If you suspect foul play by the crowdsourcing vendor, you can compare your performance with that of other crowd members. In case of additional royalty-based compensation on software product development, you can also ask the vendor to disclose limited proof of the ratio of your contributions to the total contributions of the crowd.
    - To participate you just need to send emails
    - You can work from where you want and when you want, and earn as much you can or work as little as you want
    - You can work part-time or full-time 
