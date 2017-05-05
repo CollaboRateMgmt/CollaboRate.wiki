@@ -11,6 +11,8 @@ You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. 
 
 You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT service company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently.
 
+Finally, you may be a startup organization that wants to provide IT services, but with a significant difference from the old ways of doing things.
+
 [Back to Contents](#contents)
 
 # **What We Expect from You**
@@ -23,16 +25,8 @@ You have a large 'crowd' of people available to work on the project. These could
   - Make the customer successful.
   - Provide good and easy work to the crowd.
   - Eventually, they would love to automate themselves out of their jobs and become part of the crowd.  
-- You understand the benefits that the CollaboRate process achieves for your organization and your employees, namely: 
-  - Complete projects in record time using huge crowds of people. Never miss a customer deadline again!
-  - Fair and accurate income for employees and the organization.
-  - No need for subjective appraisals done by humans. Individual performance is now simple to measure.
-  - Almost all employees need only an internet connection, a web browser and an email account. They do not need a development environment.
-  - Project security, complexity, and development environment are no longer issues:
-    - No need to call employees to an office to keep an eye on them. Most employees can work from home!
-    - Reduce office cost. Or, end it altogether.
-    - Employees that comprise the crowd, can work for many projects and organizations at the same time. You or your customer will not have security or productivity concerns.
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You have a strong conviction that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can persuade your customer to follow this sizing and pricing method.
+- You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can persuade your customer to follow this sizing and pricing method.
 - You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
@@ -43,7 +37,7 @@ You have a large 'crowd' of people available to work on the project. These could
   - Who else is then bearing the financial risk - is it you, your SPOCs, or your customer?
   - Whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities?
 
-Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them, especially in the crowdsourcing of closed-source, security-sensitive software. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
+Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
 
 [Back to Contents](#contents)
 
@@ -77,6 +71,6 @@ Unappealing and even harsh as it may seem, we feel that you will independently c
 
 8. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
 
-9. Take feedback from the crowd, SPOCs and customer and share your suggestions to further improve the CollaboRate process and tool.
+9. Take feedback from the crowd, SPOCs and customer and [share your suggestions](https://github.com/sohrabsaran/CollaboRate/issues) to further improve the CollaboRate process and tool.
 
 [Back to Contents](#contents)
