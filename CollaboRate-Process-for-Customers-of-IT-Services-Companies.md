@@ -13,7 +13,7 @@ You have a software project that you want executed. You are willing to pay a fai
 - You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project.
 - You have ample budget to cover the work breakdowns (microtasks) even if they are more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through the task breakdown. You don't mind paying more than estimated, as long as the project gets over quickly and the reason for the additional cost can be clearly seen.
-- If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
+- If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company, to the extent of the budget and/or timeline. You would have sufficient 'insurance plans' in the event of this unlikely occurrence. Your backup plans, may involve the continuation of the project under a different model, with the same or different IT Services company.
 - You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
 - You understand that the role of the IT Services Company is limited to that of consultant, in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
@@ -27,7 +27,7 @@ You have a software project that you want executed. You are willing to pay a fai
 
 2. It is recommended that you review the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and completeness. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
 
-3. For the payments to the crowd members to be immediate as possible so as to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the testes/accepted work done.
+3. For payouts to be regular enough to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the tested/accepted work done.
 
 4. If you have any technology preferences, discuss and agree on these with the crowdsourcing vendor. 
 
