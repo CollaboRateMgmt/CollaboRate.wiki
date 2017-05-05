@@ -1,4 +1,4 @@
-[Back to Home Page](https://github.com/sohrabsaran/CollaboRate)
+[Back to Home Page](https://github.com/sohrabsaran/CollaboRate#collaborate---a-crowdsourcing-process-and-software-tool)
 
 The roadmap for the CollaboRate project is as follows:  
 - Specify the process in sufficient details, in a role-specific manner. Invite review comments and refine the process, and process documentation accordingly.
