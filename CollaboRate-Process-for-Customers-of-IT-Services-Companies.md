@@ -7,11 +7,11 @@
 
 # **Who Should Read this Page**  
 
-You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the software project. If you are a Software Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
+You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the project. If you are a Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
 
 # **What We Expect from You**  
-- You hereby understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services) - namely: 
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. You find this to be the most accurate way to measure the price that you need to pay for the project.
+- You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
+- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project.
 - You have ample budget to cover the work breakdowns (microtasks) even if they are more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through the task breakdown. You don't mind paying more than estimated, as long as the project gets over quickly and the reason for the additional cost can be clearly seen.
 - If it is found that the project has exceeded your budget or timeline, you agree to nevertheless compensate the IT service company as per the work done. You would have sufficient 'insurance plans' in the event of this unlikely occurrence.
 - You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
