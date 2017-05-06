@@ -9,7 +9,7 @@
 
 You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation. You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
 
-Note: If may have been informed that the project has no financial rewards. For example, it may be an open source project, without any business model for contributors to earn. In that case, ignore all financial-related points mentioned below.  
+Note: It may have been informed that the project has no financial rewards. For example, it may be an open source project, without any business model for contributors to earn. In that case, ignore all financial-related points mentioned below.  
 
 [Back to Contents](#contents)
 
