@@ -15,7 +15,7 @@ Note: It may have been informed that the project has no financial rewards. For e
 
 # **What we Expect from You**
 
-in order to appreciate and follow the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
+To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
 1. All you need to do, is to send and read emails (read and write English). You also need to do limited thinking to break down the simple and small problems (<=2000 characters) presented to you. We expect that once you get used to the process, each problem will take you about a minute to solve.
 2. Earning money is your priority. If you are a programmer, then you may be passionately interested in learning the details of various open source software libraries and programming languages. You may also wish to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you hereby realize the following:  
