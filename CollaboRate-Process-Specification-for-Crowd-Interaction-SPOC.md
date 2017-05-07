@@ -10,45 +10,37 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 
 # **Who Should Read this Page**  
 
-You are part of an IT Service Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Crowd Interaction SPOC".
+You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Crowd Interaction SPOC".
 
 [Back to Contents](#contents)
 
 # **What We Expect from You**
 
-- You are experienced at responding to a huge number of emails. You have enough practice using the task tracking system that will be used by the project. 
-- You share the following common goals with the other SPOCs:
-  - Make the customer successful.
-  - Provide good and easy work to the crowd.
-  - Automate yourself out of this type of work. Become another type of SPOC or become part of the crowd.  
-- You understand the benefits of the CollaboRate process for your organization, and for the crowd members.
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
-- You are able to set up various rules in your mail client, to filter incoming emails into different folders of your inbox based on the text in their subject line. 
-- You pride yourself on making negligible manual errors, even when dealing with hundreds of emails.
+1. You are experienced at responding to a huge number of emails. You also have enough practice using the task tracking system that will be used by the project. You are able to navigate and update the task tracking system efficiently.
+2. You share the following common goals with the other SPOCs:  
+  a. Make the customer successful.  
+  b. Provide good and easy work to the crowd.  
+  c. Automate yourself out of this type of work. Become another type of SPOC or become part of the crowd.   
+3. You understand the benefits of the CollaboRate process for your organization, and for the crowd members.
+4. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
+5. You are able to set up various rules in your mail client, to filter incoming emails into different folders of your inbox based on the text in their subject line. 
+6. You pride yourself on making negligible manual errors, even when dealing with hundreds of emails and updates to/from the task tracking system.
 
 [Back to Contents](#contents)
 
 # **Why can't this work be Crowdsourced?**  
-- For security reasons as well as to keep things simple, we don't directly expose the crowd to the task tracking system.
-- The crowd may not follow the needed conventions for subject lines of the emails that they send. A human has to read the email subject lines, then the body and then respond appropriately.
+1. For security reasons as well as to keep things simple, we don't directly expose the crowd to the task tracking system.
+2. The crowd may not follow the needed conventions for subject lines of the emails that they send. A human has to read the email subject lines, then the body and then respond appropriately.
 
 # **The Process**  
 
-1. You will send the announcement mail to the crowd when the project starts, mentioning the following details:
-- Goal of the project, OR it will state that the project goal is confidential for business reasons, but promise that its goal is noble and ethical, and that the goal will be revealed by a particular date.
-- Rate of compensation per microtask in regional currency of the crowd members (say, INR 19.17 etc.)
-- Expected duration of project completion.
-- How to deposit the safety deposit, that allows crowd members to be assigned work. The safety deposit will be equal to the compensation per microtask, multiplied by the number of microtasks that the crowd member wants to 'buy'.
-- How the crowd member can ask for refund of unused safety deposit before the project is completed. Note that excess safety deposit is automatically refunded along with your earnings at the end of the project.
-- How a crowd member can request a task to be allocated to him/her for breakdown.
-- How to specify the details of the bank account into which a crowd member wishes to receive payments.
-- Legal stuff (jurisdiction, grievance redressal mechanisms).
+1. You will send the [announcement mail](Content-of-Project-Start-Announcement-Mail) to the crowd when the project starts.
 
-3. Send an email to the specified email address with details of your bank account to which payments must be made. Subject should be 'bank account details'.
+3. You will receive emails from crowd members, with details of their bank accounts to which payments must be made. Subject of these emails will be 'bank account details'. You will update a 'financial xls' with these details.
 
 4. You will receive emails from the crowd requesting for work, with subject 'request for next microtask'. For every microtask a crowd member wants to work on, you must receive a separate email. 
 
-5. You will examine the financial status of the crowd member that is maintained in some xls, before you respond to the email. You may send a reply that the safety deposit is insufficient and further safety deposit needs to be made, or that the crowd member has not specified the details of the bank account into which his/her payments need to be made. If the safety deposit was enough, you will send an email to the crowd member, with the details of the problem statement (task). In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject. In case of closed source projects you may need to refer to the output of some tool that tells a task id that is as unrelated as possible, to the previous task ids worked on by the crowd member. Also you will change the status of the task to 'assigned'. You will set an alarm with the deadline for this task id, to go off in the next 24 hours.
+5. You will examine the financial status of the crowd member that is maintained in the financial xls, before you respond to the email. You may send a reply that the safety deposit is insufficient and further safety deposit needs to be made, or that the crowd member has not specified the details of the bank account into which his/her payments need to be made. If the safety deposit was enough, you will send an email to the crowd member, with the details of the problem statement (task). In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject. In case of closed source projects you may need to refer to the output of some tool that tells a task id that is as unrelated as possible, to the previous task ids worked on by the crowd member. Also you will change the status of the task to 'assigned'. You will set an alarm with the deadline for this task id, to go off in the next 24 hours.
 
 6. The crowd member will do the work breakdown and mail you back, pasting the CollaboRate tool's output as the reply. Based on the output, you will create two new child tasks in the task tracking system. You will cancel the alarm mentioned in the previous point.
 
