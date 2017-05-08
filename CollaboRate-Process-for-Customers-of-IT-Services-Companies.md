@@ -12,16 +12,16 @@ You have a software project that you want executed. You are willing to pay a fai
 You may also be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary as compared to the issues seen with the CollaboRate process.
 
 # **What We Expect from You**  
-- You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
-- You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project.
-- You have ample budget to cover the work breakdowns (microtasks) even if they are much more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through the task breakdown. You don't mind paying more than estimated, as long as the project gets over quickly and total number of microtasks needed to complete the project, can be clearly seen.
-- If during project execution, it is found that the project has exceeded your budget or timeline, you may choose to discontinue the project. In that case, you agree to nevertheless compensate the IT service company for the work done so far. You would have sufficient 'insurance plans' in the event of this unlikely occurrence. Your backup plans, may involve the continuation of the project under a different model, with the same or different IT Services company.
-- You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
-- You understand that the role of the IT Services Company is limited to that of consultant, in the following matters:
-   - Help to estimate the project size, cost and timeline prior to start of the project
-   - Reduce the cost of the project by reusing as much third party software as possible.  
-   - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
-- If you demand that your IT Services Provider use this model for executing your project, ensure that they have a full understanding of this model first.
+1. You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
+2. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project.
+3. You have ample budget to cover the work breakdowns (microtasks) even if they are much more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through the task breakdown. You don't mind paying more than estimated, as long as the project gets over quickly and total number of microtasks needed to complete the project, can be clearly seen.
+4. If during project execution, it is found that the project has exceeded your budget or timeline, you may choose to discontinue the project. In that case, you agree to nevertheless compensate the IT service company for the work done so far. You would have sufficient 'insurance plans' in the event of this unlikely occurrence. Your backup plans, may involve the continuation of the project under a different model, with the same or different IT Services company.
+5. You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
+6. You understand that the role of the IT Services Company is limited to that of consultant, in the following matters:  
+   a. Help to estimate the project size, cost and timeline prior to start of the project.  
+   b. Reduce the cost of the project by reusing as much third party software as possible.  
+   c. Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.  
+7. If you demand that your IT Services Provider use this model for executing your project, ensure that they have a full understanding of this model first.
 
 # **The Process**  
 
