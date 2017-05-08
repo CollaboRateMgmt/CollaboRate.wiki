@@ -7,13 +7,16 @@
 
 # **Who Should Read this Page**  
 
-You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company.  
+You are looking for work in an IT project. The nature of the work described by this page, is IT work, but it emphasizes simplicity, documentation, and work measurement, to bring several benefits to you and the project. 
 
-   Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation.  
+You may have been asked to read this page, by an IT Services Company. You may be an employee of this company.  
 
-   You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
+Or you may come to this page, in response to an advertisement on a website for IT work of a part-time, freelance nature. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. 
 
-Note: It may have been informed that the project has no financial rewards. For example, it may be an open source project, without any business model for contributors to earn. In that case, ignore all financial-related points mentioned below.  
+Or you may have been requested to read this page by an open source project, that does not yet have any business model for its contributors, to earn. In that case, ignore all financial-related points mentioned below.  
+
+   You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers. The IT Service company or project governing body, is hereafter also called the 'Crowdsourcing Vendor'. You can read about the general definition of crowdsourcing [here](https://en.wikipedia.org/wiki/Crowdsourcing). In the context of this page, 'crowdsourcing' simply means:  
+"Enable a very large number of people (the crowd) to work efficiently together on the same project at the same time."
 
 [Back to Contents](#contents)
 
