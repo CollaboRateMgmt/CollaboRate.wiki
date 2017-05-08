@@ -84,6 +84,6 @@ b. In open source projects with financial rewards for microtasks, you could be a
 
 13. In case of disagreements over bugs etc.: as mentioned earlier, an escalation and grievance redressal mechanism will be in place, should you choose to plead your case at a higher level.
 
-14. If there is any bug or enhancement in your task, you will be given the task description once more in the mail. You may find that the task description has changed from the original. The change may be due to bugs discovered in descendant tasks and fixed in the task tracking system's database using 'search and replace'. Such changes are expected to be accommodated by you. These bugs should ideally have been reported by you. It is a grace that these no penalty is being imposed on you for such bugs.
+14. If there is any bug or enhancement in your task, you will be given the task description once more in the mail. You may find that the task description has changed from the original. The change may be due to bugs discovered in descendant tasks and fixed in the task tracking system's database using 'search and replace'. Such changes are expected to be accommodated by you. These bugs should ideally have been reported by you. It is a grace that no penalty is being imposed on you for such bugs.
 
 [Back to Contents](#contents)
