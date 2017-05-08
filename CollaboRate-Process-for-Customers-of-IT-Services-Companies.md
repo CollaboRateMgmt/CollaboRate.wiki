@@ -27,7 +27,7 @@ You may also be an organization, that is trying to test and refine the CollaboRa
 
 1. See [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Take guidance from the IT services company to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Note that any guidance or updates provided by the crowdsourcing vendor to the excel file are not to be considered as a legally binding promise or commitment by the vendor.
 
-2. It is recommended that you review the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and completeness. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures.
+2. It is recommended that you review the initial problem statements that will be crowdsourced by the crowdsourcing vendor, for correctness and completeness. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. It is also recommended that you review the list of use cases created by the crowd, that are supposed to complete cover the requirements. The crowdsourcing vendor may also review this list first, and then ask for your review.
 
 3. For payouts to be regular enough to sustain the crowd, it may be needed to pay the crowdsourcing vendor on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the crowdsourcing vendor, so that the crowd can be compensated on monthly basis for the tested/accepted work done.
 
