@@ -7,7 +7,7 @@
 
 # **Who Should Read this Page**  
 
-You are looking for work. All you need to know, is how to read and write English. The work is IT work, mainly software design and development. But it is in a new form and process, that emphasizes simplicity, documentation, and work measurement. This brings several benefits to you and the project. 
+You are looking for work. All you need to know, is how to read and write English. The work is IT work, mainly software design and development. But it is in a new form and process, that emphasizes simplicity, documentation, and work measurement. This allows us to give you several benefits. 
 
 You may have been asked to read this page, by an IT Services Company. You may be an employee of this company.  
 
