@@ -1,4 +1,8 @@
-The Project Start Announcement mail, SMS or web page is sent to the Crowd Members at the start of the project. It should mention the following details:  
+Parent Topics:  
+- [CollaboRate Process for Crowd Members](Collaborate-Process-for-Crowd-Members) 
+- [CollaboRate Process for Crowd Interaction SPOC](CollaboRate-Process-for-Crowd-Interaction-SPOC)
+
+The Project Start Announcement mail, SMS or web page is sent to the Crowd Members at the start of the project. It should mention the following details:   
 1. Goal of the project. Or, it will state that the project goal is confidential for business reasons, but promise that its goal is moral and ethical, and that the goal will be revealed by a particular date.  
 2. Rate of compensation per microtask, ideally mentioned in the regional currency of the crowd members (say, INR 19.17 etc.). 
 3. Expected duration of project completion.   
