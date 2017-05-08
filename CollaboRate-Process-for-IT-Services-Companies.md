@@ -19,9 +19,9 @@ Finally, you may be a startup organization that wants to provide IT services, bu
 
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. You passionately want to help the world. You are willing to take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. For example, you believe that the pace of technology progress is too slow. It is not able to keep up with serious prevailing issues such as Global Warming, dwindling natural resources, Unemployment, Overpopulation and Aging Population. Any method that can get many people working together in harmony on technical projects that are important to the world, is worth adopting. You have the will to be a part of change, and do your bit in your field of work.
+1. You passionately want to help the world. You are willing to take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. For example, you believe that the pace of technology progress is too slow. It is not able to keep up with serious prevailing issues such as Global Warming, dwindling natural resources, Unemployment, Overpopulation and Aging Population. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. You have the will to be a part of change, and do your bit in your field of work.
 
-2. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company. 
+2. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
 3. You have seen room for improvement in the current individual performance measurement processes in the IT industry. You want to create or help establish a better variable-pay, performance measurement system, that will increase employee satisfaction and employee retention.
 
@@ -60,10 +60,12 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 # **The Process**  
 
-1. Share the following link with the customer and ask them to go through it: https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Customers-of-IT-Services-Companies   
+1. Before approaching the customer, you should ideally ensure that you have enough crowd members registered and ready to take up projects in the near future. Ensure that you have provided the crowd members with a good idea of the overall process. Share the following link with them: [https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Crowd-Members](https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Crowd-Members). Also share enough examples of correct and incorrect work breakdowns, so that crowd members are confident enough to provide security deposits when reserving tasks to break down.
+
+2. Share the following link with the customer and ask them to go through it: https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Customers-of-IT-Services-Companies   
 Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you will provide consultation to the customer to the best of your knowledge and abilities.
 
-2. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
+3. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
   - [Requirement Validation SPOC](CollaboRate-Process-for-Requirement-Validation-SPOC)
   - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
   - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
@@ -73,22 +75,22 @@ Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/ra
   - [Troubleshooting SPOC](CollaboRate-Process-Specification-for-Troubleshooting-SPOC)  
    Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion.
 
-3. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
+4. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
    Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
 
-4. Applicable for large projects and/or small crowd: To sustain the crowd, it may be needed to pay them on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+5. Applicable for large projects and/or small crowd: To sustain the crowd, it may be needed to pay them on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
 
-5. If customer may have any technology preferences, discuss and agree on these. 
+6. If customer may have any technology preferences, discuss and agree on these. 
 
-6. Check that that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
+7. Check that that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
 
-7. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
+8. Launch the project. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
 
-8. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
+9. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
 
-9. Take feedback from the crowd, SPOCs and customer and [share your suggestions](https://github.com/sohrabsaran/CollaboRate/issues) to further improve the CollaboRate process and tool.
+10. Take feedback from the crowd, SPOCs and customer and [share your suggestions](https://github.com/sohrabsaran/CollaboRate/issues) to further improve the CollaboRate process and tool.
 
 [Back to Contents](#contents)
