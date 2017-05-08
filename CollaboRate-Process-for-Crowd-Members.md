@@ -7,7 +7,7 @@
 
 # **Who Should Read this Page**  
 
-You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation. You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
+You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation. You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
 
 Note: It may have been informed that the project has no financial rewards. For example, it may be an open source project, without any business model for contributors to earn. In that case, ignore all financial-related points mentioned below.  
 
@@ -17,7 +17,7 @@ Note: It may have been informed that the project has no financial rewards. For e
 
 To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. All you need to do, is to send and read emails (read and write English). You also need to do limited thinking to break down the simple and small problems (<=2000 characters) presented to you. We expect that once you get used to the process, each problem will take you about a minute to solve.
+1. All you need to do, is read and write English. You also need to do limited thinking with the help of a web-based tool, to break down the simple and small problems (<=2000 characters) presented to you. We expect that once you get used to the process, each problem will take you about a minute to solve. You communicate over the internet with the project governing body, via email or a website.
 2. Earning money is your priority. If you are a programmer, then you may be passionately interested in learning the details of various open source software libraries and programming languages. You may also wish to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you hereby realize the following:  
   a. You are happy to not mix earning and learning. You can satisfy your thirst for learning, by contributing to Open Source projects that use the traditional model of directly writing code, rather than the CollaboRate model. The opportunity to learn traditional software design and development skills has intentionally been limited in CollaboRate. Otherwise it would not be possible to measure work accurately, and so enable mass participation.  
   b. A not-so-good CollaboRate SPOC may earn less than a CollaboRate crowd member.  
@@ -35,16 +35,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 # **The Process**  
 
-1. You will receive an email or SMS that announces the start of a project. It will mention an email address for project communication. Alternately, you may receive a url to a website, that allows you to conduct financial and work transactions. The further instructions below speak about email method, for want of lack of available of a free web application for CollaboRate SPOCs, that could be better used instead. The email/SMS announcement will contain the following details:  
- a. Goal of the project, OR it will state that the project goal is confidential for business reasons, but promise that its goal is moral and ethical, and that the goal will be revealed by a particular date.  
- b. Rate of compensation per microtask in your regional currency (say, INR 19.17 etc.).  
- c. Expected duration of project completion.  
- d. Url to an small web application that is in turn linked to internet payment gateways. You use this page to deposit the safety deposit, that allows you to be assigned work (in case of closed-source software development projects). The safety deposit will be equal to the compensation per microtask, multiplied by the number of microtasks that you want to 'buy'.  
- e. How to ask for refund of unused safety deposit before the project is completed. Note that excess safety deposit is automatically refunded along with your earnings at the end of the project.  
- f. How to request a task to be allocated to you for breakdown.  
- g. How to specify the details of the bank account into which you wish to receive payments.  
- h. Legal stuff (jurisdiction, grievance redressal mechanisms).  
- i. Url of the task tracking system (in case this is an open source project, or at least open sourced to the crowd).  
+1. You will receive an email or SMS that announces the start of a project. It will mention an email address for project communication. Alternately, you may receive a url to a website, that allows you to conduct financial and work transactions. The further instructions below speak about email method, for want of lack of available of a free web application for CollaboRate SPOCs, that could be better used instead. The email/SMS announcement will contain the details mentioned [here]().  
 
 2. Deposit the safety deposit by following the process mentioned in the email/SMS received.
 
