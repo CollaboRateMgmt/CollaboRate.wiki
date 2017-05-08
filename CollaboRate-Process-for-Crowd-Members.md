@@ -11,7 +11,7 @@ You are looking for work. All you need to know, is how to read and write English
 
 You may have been asked to read this page, by an IT Services Company. You may be an employee of this company.  
 
-Or, you may come to this page, in response to an advertisement on a website for work of a part-time, freelance nature, that will utilize your problem-solving skills to a small extent. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. 
+Or, you may have come to this page, in response to an advertisement for work of a part-time, freelance nature, that will utilize your problem-solving skills to a small extent. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. 
 
 Or, you may have been requested to read this page by an open source project, that does not yet have any business model for its contributors, to earn. In that case, ignore all financial-related points mentioned below.  
 
