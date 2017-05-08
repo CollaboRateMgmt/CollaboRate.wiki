@@ -7,7 +7,11 @@
 
 # **Who Should Read this Page**  
 
-You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company. Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation. You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
+You are looking for work in an IT project. You have been asked to read this page, by an IT Services Company (hereafter also called the Crowdsourcing Vendor). You may be an employee of this company.  
+
+   Or you may have just registered on its website, in response to an advertisement. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. You have been told that the nature of the work is somewhat like software development. But it emphasizes simplicity, documentation, work measurement and mass participation.  
+
+   You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers.
 
 Note: It may have been informed that the project has no financial rewards. For example, it may be an open source project, without any business model for contributors to earn. In that case, ignore all financial-related points mentioned below.  
 
@@ -40,6 +44,8 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 6. You believe that binary work breakdown is the only way to do the smallest possible meaningful work on a problem statement. So, it is also a very accurate way to measure mental effort. It is also an elegant way to allow the maximum possible number of people to work together on the same project.
 
 7. In the case of closed-source software projects: You are a trustworthy person who can keep business secrets. You are expected not to share work-related emails with anyone except certain specified people. You can and will follow this instruction. This is needed to avoid financial loss to yourself, your customer and your fellow crowd members. You are aware that any breach of this trust, may lead to legal charges and criminal investigations against you. These are the same warnings for use of any typical corporate email communication, but are repeated here for your convenience and safety.
+
+8. The work may not involve any social interaction with your co-workers. Any social interaction events planned by the crowdsourcing vendor are optional and is up to the crowdsourcing vendor to host, and/or up to you to suggest.
 
 [Back to Contents](#contents)
 
