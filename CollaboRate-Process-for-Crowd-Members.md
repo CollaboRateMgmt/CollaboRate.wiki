@@ -13,7 +13,7 @@ You may have been asked to read this page, by an IT Services Company. You may be
 
 Or, you may have come to this page, in response to an advertisement for work of a part-time, freelance nature, that will utilize your problem-solving skills to a small extent. The advertisement claims that you can earn unlimited income, working on interesting work. You can work as much or as little as you want to, whenever you want to, and from wherever you want. In summary, it is completely flexible work.
 
-Or, you may have been requested to read this page by an open source project, that does not yet have any business model for its contributors, to earn. In that case, ignore all financial-related points mentioned below.  
+Or, you may have been requested to read this page by an open source project. The project may not yet have any business model for its contributors to earn. In that case, ignore all financial-related points mentioned below.  
 
    You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers. The IT Service company or project governing body, is hereafter also called the 'Crowdsourcing Vendor'. You can read about the general definition of crowdsourcing [here](https://en.wikipedia.org/wiki/Crowdsourcing). In the context of this page, 'crowdsourcing' simply means:  
 "Enable a very large number of people (the crowd) to work efficiently together on the same project at the same time."
