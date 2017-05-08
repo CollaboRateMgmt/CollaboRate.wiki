@@ -9,6 +9,8 @@
 
 You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the project. If you are a Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
 
+You may also be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary as compared to the issues seen with the CollaboRate process.
+
 # **What We Expect from You**  
 - You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
 - You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project.
