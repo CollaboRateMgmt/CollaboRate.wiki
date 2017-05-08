@@ -19,7 +19,10 @@ Finally, you may be a startup organization that wants to provide IT services, bu
 
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. You passionately want to help the world. You are willing to take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. For example, you believe that the pace of technology progress is too slow. It is not able to keep up with serious prevailing issues such as Global Warming, dwindling natural resources, Unemployment, Overpopulation and Aging Population. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. You have the will to be a part of change, and do your bit in your field of work.
+1. In a world full of problems, you have the will to:
+- Be a part of change rather than be a bystander or copier.
+- Do your bit in your field of work.
+- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
 
 2. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
