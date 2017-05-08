@@ -4,6 +4,8 @@ A project governing body made up of one or more SPOCs ((Single Point of Contact)
 
 We minimize the efforts needed from the project governing body. The crowd does the maximum work possible. The governing body does activities that are best done by trusted and knowledgeable single point of contacts. The governing body forms the core part of the organization or 'crowdsourcing vendor'.
 
+Note: In case of any discrepancy in the contents of this page v/s the pages for the various SPOCs, the pages for the SPOCs will probably be more up-to-date.
+
 Following are the responsibilities (areas of specialization) of the governing body. As mentioned earlier, each responsibility can be assigned to a different SPOC, so that each SPOC does not get over-burdened. In case of small or trial projects, one person can take on the responsibility of multiple SPOCs. Responsibilities that are not usually concentrated in other project management models, are mentioned in **bold**.
 - Customer interaction
 - Financial transactions
