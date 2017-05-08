@@ -7,13 +7,13 @@
 
 # **Who Should Read this Page**  
 
-You are looking for work in an IT project. The nature of the work described by this page, is IT work, but it emphasizes simplicity, documentation, and work measurement, to bring several benefits to you and the project. 
+You are looking for work. All you need to know, is how to read and write English. The work is IT work, mainly software design and development. But it is in a new form and process, that emphasizes simplicity, documentation, and work measurement. This brings several benefits to you and the project. 
 
 You may have been asked to read this page, by an IT Services Company. You may be an employee of this company.  
 
-Or you may come to this page, in response to an advertisement on a website for IT work of a part-time, freelance nature. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. 
+Or, you may come to this page, in response to an advertisement on a website for work of a part-time, freelance nature, that will utilize your problem-solving skills to a small extent. The advertisement claims that you can earn flexible and unlimited income, working in flexible time and location, on interesting work. 
 
-Or you may have been requested to read this page by an open source project, that does not yet have any business model for its contributors, to earn. In that case, ignore all financial-related points mentioned below.  
+Or, you may have been requested to read this page by an open source project, that does not yet have any business model for its contributors, to earn. In that case, ignore all financial-related points mentioned below.  
 
    You will be one of a 'crowd' of several workers on the project. But you may not need to interact with any of these workers. The IT Service company or project governing body, is hereafter also called the 'Crowdsourcing Vendor'. You can read about the general definition of crowdsourcing [here](https://en.wikipedia.org/wiki/Crowdsourcing). In the context of this page, 'crowdsourcing' simply means:  
 "Enable a very large number of people (the crowd) to work efficiently together on the same project at the same time."
@@ -24,7 +24,7 @@ Or you may have been requested to read this page by an open source project, that
 
 To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. All you need to do, is read and write English. You also need to do limited thinking with the help of a web-based tool, to break down the simple and small problems (<=2000 characters) presented to you. We expect that once you get used to the process, each problem will take you about a minute to solve. You communicate over the internet with the project governing body, via email or a website.
+1. All you need to do, is read and write English. You do not need to draw any diagrams, create any presentations, or write any code. You also need to do limited thinking with the help of a web-based tool, to break down the simple and small problems (<=2000 characters) presented to you. We expect that once you get used to the process, each problem will take you about a minute to solve. To receive these problems and send their solutions, you communicate over the internet with the project governing body, via email or a website.
 
 2. Earning money is your priority. If you are a programmer, then you may be passionately interested in learning the details of various open source software libraries and programming languages. You may also wish to take up more interesting work as a CollaboRate SPOC (part of the project governing body). But you hereby realize the following:  
   a. You are happy to not mix earning and learning. You can satisfy your thirst for learning, by contributing to Open Source projects that use the traditional model of directly writing code, rather than the CollaboRate model. The opportunity to learn traditional software design and development skills has intentionally been limited in CollaboRate. Otherwise it would not be possible to measure work accurately, and so enable mass participation.  
@@ -40,7 +40,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
    A few crowd members may find themselves too slow and/or find themselves making too many mistakes. These crowd members will themselves find work other than CollaboRate-based crowdsourcing, that may be more suitable for them! 
 
-   If you are hesitant, we advise you to try out one microtask initially. See the nature of the work and your confidence level that you have done the work quickly and at a good speed. Your speed will of course, improve with practice. Once you have done the microtask, you could request for other microtasks. Or if you prefer to keep your risk to a minimum and first see whether the crowdsourcing vendor will actually pay you for the successfully completely microtask, you may rather wait. To help the project to complete quickly, you should spread the word about this earning opportunity, to as many of your friends and family as possible!
+   If you are hesitant, we advise you to try out one microtask initially. See the nature of the work and your confidence level that you have done the work quickly and at a good speed. Your speed will of course, improve with practice. Once you have done the microtask, you could request for other microtasks. Or if you prefer to keep your risk to a minimum and first see whether the crowdsourcing vendor will actually pay you as expected for the microtask, you may rather wait. To help the project to complete quickly, you should spread the word about this earning opportunity, to as many of your friends and family as possible! Let each of them also first try out one microtask, as you have, and further spread the word. 
 
 5. You believe that any problem described as a short English text, can be broken into 2 such sub-problems. There is no problem in the world that cannot be broken down like this, except if the problem is very small and cannot be further broken down. You have also seen the [CollaboRate tool](https://sohrabsaran.github.io/CollaboRate/CollaboRate.html) that must be used to break down the work. You have a good understanding of the purpose of the tool and how it needs to be used. You appreciate that the tool helps you to do the work breakdown easily. You also appreciate that we do not impose any restriction on the way you break down the work, as long as there is a logical breakdown of the work that you can justify with confidence.
 
