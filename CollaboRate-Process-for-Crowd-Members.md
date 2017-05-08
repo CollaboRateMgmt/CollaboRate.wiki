@@ -34,7 +34,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 3. You are aware of the [benefits that the CollaboRate process brings for people such as you (the crowd members)](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees). In short, it is your dream job!
 
-4. You understand that any mistakes or delays on your part will cause financial loss to the end customer. We need to offset the risks of crowdsourcing, for the customer. We trust your judgement about your English reading and writing skills, and your analytical skills. So, we do not ask you for your resume or for references. Neither do we want to get into validating these documents for a very large crowd of people.
+4. You understand that any mistakes or delays on your part will cause financial loss to the end customer. We need to offset the risks of crowdsourcing, for the customer. We trust your judgement about your English reading and writing skills, and your analytical skills. So, we do not ask you to submit your resume or references to  the crowdsourcing vendor. Neither do we want the crowdsourcing vendor to need to validate these documents for a very large crowd of people.
 
    In return, you must trust the crowdsourcing vendor, and agree to provide a security deposit equal to the payout per microtask (work breakdown), for each task that you take up. Even if you consider yourself as a person who makes few mistakes, we need to follow this process to safeguard the project against delays caused by other incompetent crowd members. We cannot tell who these incompetent members are in advance, or that they will remain incompetent. 
 
