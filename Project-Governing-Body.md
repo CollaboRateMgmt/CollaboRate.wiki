@@ -21,7 +21,7 @@ Following are the responsibilities (areas of specialization) of the governing bo
 
 - **Sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated by use of a public website.** Both options (email and website) can be provided, in case the website is blocked for some crowd members due to security policies that may take time to change.
 - Keeps the confidential codebase (server maintenance, version control, build automation)
-- **Code integration (translating each line of pseudocode as created by the crowd, and adding it to the codebase)**
+- **Code integration. This involves translating each line of pseudocode created by the crowd, into code and adding it to the codebase. If needed, creating new tasks to be crowdsourced, so that existing functions in the project code or reusable libraries, can be interfaced for reuse.**
 - Code modularization. Note that: 
   - Though code modularization is a search/AI-type problem, it could lend itself to automation. 
   - Codebase should be modularized at the earliest opportunity to prevent unnecessary cost to customer. Project should be sized on number of micro-tasks needed for best modularized code.
@@ -29,7 +29,7 @@ Following are the responsibilities (areas of specialization) of the governing bo
 - Validates that the use cases created by the crowd, are necessary and sufficient to validate the root requirement tasks. Investigates any issues found, and files defects against the appropriate tasks of the crowd.
 - Runs the regression test automation suite. Investigates whether a bug reported is in the regression test suite. If not, investigates to file defect against the appropriate task of the crowd.
 - Manual acceptance testing.
-- **Task assignments keeping in mind the confidentiality of the code-base.** The Collaborate Intellectual Property Protection security model is based on spreading the project into tiny pieces assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
+- **Task assignments keeping in mind the confidentiality of the code-base.** The CollaboRate Intellectual Property Protection model is based on breaking down the project into tiny pieces. These tiny pieces are then assigned to different individuals. So care needs to be taken that people doing multiple tasks on the same project, are assigned tasks that are as unrelated to each other as possible. Note: There is scope to automate task assignments using simple software algorithms and workflows.
 - Royalties on software product sales may be additional income promised to the crowd. In this case, to promote trust in the crowdsourcing vendor, the vendor must share with the crowd members the following:
     - The names and contact details of the other crowd members
     - The number of microtasks done by each member 
