@@ -10,20 +10,23 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 
 # **Who Should Read this Page**  
 
-You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT service company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Requirement Validator SPOC".
+You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT services company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Requirement Validator SPOC".
 
 [Back to Contents](#contents)
 
 # **What We Expect from You**
+
+To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
 1. You are experienced at requirement analysis and validation. 
 2. You share the following common goals with the other SPOCs:  
   a. Make the customer successful.  
   b Provide good and easy work to the crowd.  
   c. Automate yourself out of this type of work. Become another type of SPOC or become part of the crowd.  
-3. You understand the benefits of the CollaboRate process for your organization and your employees.  
+3. You understand the [benefits of the CollaboRate process for your organization and your employees](https://github.com/sohrabsaran/CollaboRate#benefits-for-it-services-companies-and-their-employees).  
 4. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).  
 5. You are able to break down requirements into multiple requirements, that have a pure text format.  
+6. You are able to validate that a list of use cases given to you, are necessary and sufficient to cover the project requirements. 
 
 [Back to Contents](#contents)
 
@@ -45,6 +48,7 @@ You are part of an IT Services Company, hereafter also called the Crowdsourcing 
 5. Enter the small independent texts as the initial tasks in the task tracking system. 
 6. To be on the safe side, ask the customer to review the initial tasks.
 7. Be prepared to modify the initial tasks in case enhancements come in from customer, or in case the requirements were found not to be valid.
+8. You will create a tool or manually check that a particular initial task has all its descendant branches gone past the 'simple use case' level. A simple use case is one that involves only a single event such as 'application start', 'button click' etc. You will validate that these use cases are necessary and sufficient to cover the requirement. If not, then you will 
 
 [Back to Contents](#contents)
 
