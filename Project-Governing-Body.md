@@ -18,7 +18,7 @@ Following are the responsibilities (areas of specialization) of the governing bo
     - **Breaking large text into smaller independent texts. Paste sentences that explain the terms used, before the sentence to make independent.**
  
    Please note the following:
-   - Requirements validation is very difficult to crowdsource. At present it is out of the scope of this project. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
+   - Requirements validation can be crowdsourced by simply exposing the unvalidated requirements to the crowd. The crowd will come back with questions. The customer may expect or request the crowdsourcing vendor to validate the requirements, as it may be embarrassing to have invalid requirements caught by the crowd. We can automate the remaining activities. The creation of such automation tools is out of the scope of this project.
    - UI and UX design (screen design) can be crowdsourced using crowdsourcing models other than CollaboRate. The CollaboRate process is intended to measure effort needed to transform text into pseudocode. It does not yet attempt to measure UI creation. This is more an art than a science.
 
 - **Sends and receives emails to and from the crowd members and updates the task tracking system accordingly. This can be automated by use of a public website.** Both options (email and website) can be provided, in case the website is blocked for some crowd members due to security policies that may take time to change.
