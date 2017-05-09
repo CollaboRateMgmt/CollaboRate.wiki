@@ -3,6 +3,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 # **Contents**  
 - [Who Should Read this Page](#who-should-read-this-page)
 - [What We Expect From You](#what-we-expect-from-you)
+- [Summary of Responsibilities](#summary-of-responsibilities)
 - [Why can't this work be Crowdsourced?](#why-cant-this-work-be-crowdsourced)
 - [The Process](#the-process)
 - [How are your Contributions Measured?](#how-are-your-contributions-measured)
@@ -27,6 +28,13 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 4. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).  
 5. You are able to break down requirements into multiple requirements, that have a pure text format.  
 6. You are able to validate that a list of use cases given to you, are necessary and sufficient to cover the project requirements. 
+
+[Back to Contents](#contents)
+
+# **Summary of Responsibilities**  
+
+1. Requirement gathering from customer.
+2. Conversion of gathered requirements into initial
 
 [Back to Contents](#contents)
 
@@ -64,5 +72,6 @@ You will be paid for this initial requirement validation and task breakdown, reg
 # **How you could Automate your Work**  
 1. Create tools to translate tables into text.
 2. Create tools to try and split a large word document, into separate problem statements. WARNING: This could be very challenging to automate!
+3. Create tools that attempt using word analysis to help validate whether some part of a requirement text is not covered by any use case, and vice versa.
 
 [Back to Contents](#contents)
