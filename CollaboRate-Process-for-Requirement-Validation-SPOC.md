@@ -10,7 +10,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 
 # **Who Should Read this Page**  
 
-You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT services company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Requirement Validator SPOC".
+You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT services company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Requirement Validation SPOC".
 
 [Back to Contents](#contents)
 
@@ -34,6 +34,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 1. It is too risky to let a large crowd interact directly with the customer for requirement gathering and clarification.
 2. A single requirement document in unedited form with images and tables etc. will be too confusing for the crowd to break into 2 parts. Such a document may also contain statements that are not relevant to the work that needs to be done by the crowd.
+3. Detection of missing, incorrect or unwanted use cases, is a validation type of activity. If we crowdsource this, then who will validate the validations? The Requirements Validation SPOC validates the list of use cases, to prevent issues from being found by the customer.
 
 # **The Process**  
 
@@ -48,7 +49,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 5. Enter the small independent texts as the initial tasks in the task tracking system. 
 6. To be on the safe side, ask the customer to review the initial tasks.
 7. Be prepared to modify the initial tasks in case enhancements come in from customer, or in case the requirements were found not to be valid.
-8. You will create a tool or manually check that a particular initial task has all its descendant branches gone past the 'simple use case' level. A simple use case is one that involves only a single event such as 'application start', 'button click' etc. You will validate that these use cases are necessary and sufficient to cover the requirement. If not, then you will 
+8. You will create a tool or manually check that a particular initial task has all its descendant branches gone past the 'simple use case' level. A simple use case is one that involves only a single event such as 'application start', 'button click' etc. You will validate that these use cases are necessary and sufficient to cover the requirement. If not, then you will raise a defect and assign to the Troubleshooting SPOC. The troubleshooting SPOC will go forward from the initial requirement to find which descendant task has the issue, that is causing the unwanted, incorrect or missing use case. Accordingly, a defect will be filed by the Troubleshooting SPOC. The crowd members will fix the defect. Details of how the crowd members fix the defect and the penalty they pay for the defect found, is given in the [process specification for crowd members](https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Crowd-Members).
 
 [Back to Contents](#contents)
 
