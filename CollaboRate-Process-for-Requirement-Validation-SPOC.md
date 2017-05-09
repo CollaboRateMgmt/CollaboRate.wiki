@@ -34,15 +34,11 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 # **Summary of Responsibilities**  
 
 1. Requirement gathering from customer.
-2. Conversion of gathered requirements into initial
+2. Conversion of gathered requirements into initial tasks to be crowdsourced.
+3. Requirement validation.
+4. Use case validation.
 
 [Back to Contents](#contents)
-
-# **Why can't this work be Crowdsourced?**  
-
-1. It is too risky to let a large crowd interact directly with the customer for requirement gathering and clarification.
-2. A single requirement document in unedited form with images and tables etc. will be too confusing for the crowd to break into 2 parts. Such a document may also contain statements that are not relevant to the work that needs to be done by the crowd.
-3. Detection of missing, incorrect or unwanted use cases, is a validation type of activity. If we crowdsource this, then who will validate the validations? The Requirements Validation SPOC validates the list of use cases, to prevent issues from being found by the customer.
 
 # **The Process**  
 
@@ -66,6 +62,14 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 You will be paid for this initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
+
+[Back to Contents](#contents)
+
+# **Why can't this work be Crowdsourced?**  
+
+1. It is too risky to let a large crowd interact directly with the customer for requirement gathering and clarification.
+2. A single requirement document in unedited form with images and tables etc. will be too confusing for the crowd to break into 2 parts. Such a document may also contain statements that are not relevant to the work that needs to be done by the crowd.
+3. Detection of missing, incorrect or unwanted use cases, is a validation type of activity. If we crowdsource this, then who will validate the validations? The Requirements Validation SPOC validates the list of use cases, to prevent issues from being found by the customer.
 
 [Back to Contents](#contents)
 
