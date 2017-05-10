@@ -11,7 +11,7 @@ By 'debugfunding' we mean "funding the debugging of bugs, by various rounds of [
 
 3. In case of a low-level defect (issue whose investigation starts from a 'simple use case' task), the bug could be in any of the following:
 - the bug itself
-- any of the tasks ranging from the 'simple use case' task 
+- the 'simple use case' task and all its descendant tasks
 - actual lines of code in the codebase, that are run during execution of the 'simple use case'
 
 4. Accordingly the crowd interaction SPOC sends a mail to each of the concerned people, with a deadline to check their tasks for any bug that might be partly or fully causing the bug reported.
