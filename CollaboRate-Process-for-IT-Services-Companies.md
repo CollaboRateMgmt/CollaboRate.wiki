@@ -11,6 +11,8 @@ You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. 
 
 You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently.
 
+You may be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary, as compared to the visibility it provides into issues with the CollaboRate process. You may be contemplating trials of the CollaboRate process in your organization. If the trials succeed, you will present your findings to your existing customers and urge them to adopt this new project management process. Else, you will provide [feedback](https://github.com/sohrabsaran/CollaboRate#project-contact-details) to the CollaboRate project.
+
 Finally, you may be a startup organization that wants to provide IT services, but with a significant difference from the old ways of doing things.
 
 [Back to Contents](#contents)
