@@ -7,7 +7,9 @@
 
 # **Who Should Read this Page**  
 
-You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the project. If you are a Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units.
+You have a software project that you want executed. You are willing to pay a fair price for the execution of this project. You have approached (or have been approached by) an IT Service Company, hereafter also called the Crowdsourcing Vendor, to execute the project. If you are a Product Development Company or a large organization, the 'IT Service Company' may be one of your internal business units. 
+
+If you are a Product Development company, you may be more interested in this process for its ability to accurately measure work done by people. You may wish to use this process only for performance and contribution measurement.
 
 # **What We Expect from You**  
 1. You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
