@@ -6,7 +6,8 @@ By 'debugfunding' we mean "funding the debugging of bugs, by various rounds of [
 - the bug itself
 - any of the tasks ranging from the initial task, to:
   - in case of a missing 'simple use case', the tasks above all the 'simple use cases' that are descendants of this initial task
-  - in case of an unwanted 'simple use case', the tasks above the un
+  - in case of an unwanted 'simple use case', the task above the unwanted 'simple use case'
+  - in case of incorrect 'simple use case', the incorrect 'simple use case'
 
 3. In case of a low-level defect (issue whose investigation starts from a 'simple use case' task), the bug could be in any of the following:
 - the bug itself
