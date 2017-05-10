@@ -84,22 +84,22 @@ To fit/enjoy the company description/process mentioned further below on this pag
 Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you will provide consultation to the customer to the best of your knowledge and abilities.
 
 3. Assemble the team of SPOCs (Single Point of Contact)s who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd. You may not immediately need to understand the details of each role. From the name of the role, simply identify people in your team who would probably be a good fit. Then, send this person the appropriate link from the list below.  
-  - [Requirements SPOC](CollaboRate-Process-for-Requirements-SPOC)
-  - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
-  - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
-  - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
-  - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
-  - [Test Automation SPOC](CollaboRate-Process-Specification-for-Test-Automation-SPOC)
-  - [Troubleshooting SPOC](CollaboRate-Process-Specification-for-Troubleshooting-SPOC)  
+   - [Requirements SPOC](CollaboRate-Process-for-Requirements-SPOC)
+   - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
+   - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
+   - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
+   - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
+   - [Test Automation SPOC](CollaboRate-Process-Specification-for-Test-Automation-SPOC)
+   - [Troubleshooting SPOC](CollaboRate-Process-Specification-for-Troubleshooting-SPOC)  
 
-   Ask him or her to go through this link in detail and get back to you with feedback as to whether the process to follow is:
-  - fully clear 
-  - doable manually, or some automation is needed
-  - the measurement criteria for the SPOC's performance, is fair
+    Ask this potential SPOC to go through this link in detail and get back to you with feedback as to whether the process to follow is:
+   - fully clear 
+   - doable manually, or some automation is needed
+   - the measurement criteria for the SPOC's performance, is fair
 
-   The rate of compensation per activity done by the SPOC, can be determined over the course of a few projects, by tracking the average effort taken by the SPOC per microtask. The compensation for the SPOC should more than the average hourly rate of compensation of a crowd member, otherwise no one will want to be a SPOC! 
+    The rate of compensation per activity done by the SPOC, can be determined over the course of a few projects, by tracking the average effort taken by the SPOC per microtask. The compensation for the SPOC should more than the average hourly rate of compensation of a crowd member, otherwise no one will want to be a SPOC! 
 
-   Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
+    Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
 
 4. One of your SPOCs will validate the requirements provided by the customer. He/she will create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
