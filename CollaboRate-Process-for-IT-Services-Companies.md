@@ -25,7 +25,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 1. You have the willpower and persistence to:
 - Make the world a better place, by making original contributions in your field.
-- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
+- Take calculated risks in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
 
 2. You (or someone in your team) need to be good at selling concepts to customers, especially when you believe them yourself. This process has new concepts of work measurement and risk sharing. 
 
