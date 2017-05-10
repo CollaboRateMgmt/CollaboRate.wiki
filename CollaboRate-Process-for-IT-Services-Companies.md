@@ -7,6 +7,8 @@
 
 # **Who Should Read this Page**  
 
+Senior Management, Sales force of IT Companies.
+
 You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. You wish to execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
    You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
 
