@@ -52,7 +52,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
   Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost.
 
-  Additionally tell the customer that this is like a Time and Material project model rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken, which is actually more sensible to measure than 'Time Taken'. 
+  Additionally tell the customer that this is like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time. 
 
   Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
 
