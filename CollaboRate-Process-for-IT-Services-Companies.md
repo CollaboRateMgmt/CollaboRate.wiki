@@ -11,7 +11,7 @@ You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. 
 
 You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
 
-Or, you may be interested in the CollaboRate process for the purpose of accurate work measurement, better traceability and better code maintainability. You may not be interested in Crowdsourcing at all!
+Or, you may be interested in the CollaboRate process for the purpose of accurate work measurement, better traceability and better code maintainability. You may not be interested in Crowdsourcing at all.
 
 You may be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary, as compared to the visibility it provides into issues with the CollaboRate process. You may be contemplating trials of the CollaboRate process in your organization. If the trials succeed, you will present your findings to your existing customers and urge them to adopt this new project management process. Else, you will provide [feedback](https://github.com/sohrabsaran/CollaboRate#project-contact-details) to the CollaboRate project.
 
@@ -23,12 +23,11 @@ Finally, you may be a startup organization that wants to provide IT services, bu
 
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. In a world full of problems, you have the will to:
-- Make the world a better place, by making contributions in your field of work.
-- Lead change, rather than just be an imitator.
+1. You have the willpower and persistence to:
+- Make the world a better place, by making original contributions in your field.
 - Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
 
-2. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing. You are especially good at selling, persuading or convincing people to try out something new, that you yourself believe in.
+2. You (or someone in your team) need to be good at selling concepts to customers, especially when you believe them yourself. This process has new concepts of work measurement and risk sharing. You are good at selling, persuading or convincing people to try out something new, that you yourself believe in.
 
 3. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
