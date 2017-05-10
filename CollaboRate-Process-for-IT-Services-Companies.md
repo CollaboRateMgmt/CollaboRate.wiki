@@ -7,7 +7,7 @@
 
 # **Who Should Read this Page**  
 
-Senior Management, Sales force of IT Companies.
+Management, HR, Legal, Sales force of IT Companies.
 
 You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. You wish to execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
    You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
@@ -25,8 +25,8 @@ Or, you may be a startup organization that wants to provide IT services, but wit
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
 1. You have the willpower and persistence to:
-- Make the world a better place, by making original contributions in your field.
-- Take calculated risks in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
+- Make a difference, by making original contributions in your field.
+- Take calculated risks in order to achieve significant rewards. Secure the future of your company. Any method that can improve customer and employee satisfaction, is worth exploring. 
 
 2. You (or someone in your team) need to be good at selling concepts to customers, especially when you believe them yourself. This process has new concepts of work measurement and risk sharing. 
 
