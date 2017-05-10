@@ -22,44 +22,46 @@ To fit/enjoy the company description/process mentioned further below on this pag
 1. In a world full of problems, you have the will to:
 - Be a part of change rather than be a bystander or copier.
 - Do your bit in your field of work.
-- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing.
+- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
 
-2. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
+2. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing. You are especially good at selling, persuading or convincing people to try out something that you yourself believe in.
 
-3. You have seen room for improvement in the current individual performance measurement processes in the IT industry. You want to create or help establish a better variable-pay, performance measurement system, that will increase employee satisfaction and employee retention.
+3. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
-4. You have the persistence to solve any legal challenges that may arise, caused by variable compensation to be given to your existing employees, whom you now want to be part of your crowd.
+4. You have seen room for improvement in the current individual performance measurement processes in the IT industry. You want to create or help establish a better variable-pay, performance measurement system, that will increase employee satisfaction and employee retention.
 
-5. You feel that the 'digital divide', rise of AI technology, and a corresponding rise in unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. You wish to provide mass employment opportunities that utilize the intelligence of people, even though they may not have any expertise in programming, software languages and frameworks.
+5. You have the persistence to solve any legal challenges that may arise, caused by variable compensation to be given to your existing employees, whom you now want to be part of your crowd.
 
-6. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
+6. You feel that the 'digital divide', rise of AI technology, and a corresponding rise in unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. You wish to provide mass employment opportunities that utilize the intelligence of people, even though they may not have any expertise in programming, software languages and frameworks.
 
-7. You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
+7. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
+
+8. You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
   - Make the customer successful.
   - Provide good and easy work to the crowd.
   - Eventually, they would love to automate themselves out of their jobs and become part of the crowd.  
 
-8. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
+9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-9. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can sell your customer this sizing and pricing method.
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can sell your customer this sizing and pricing method.
 
-10. You understand that you have a consulting role to the customer in the following matters:
+11. You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
 
-11. While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd) within X months, you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
+12. While your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd) within X months, you wish to fulfill your role as consultant in the above-mentioned matters to the best of your ability.
 
-12. If it is found that the project has exceeded the customer's budget or timeline, you must nevertheless compensate your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
+13. If it is found that the project has exceeded the customer's budget or timeline, you must nevertheless compensate your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
 
-13. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. You have the ability to sell this concept to the crowd via a web page, open-house session, and posting examples of task breakdown so that people can understand how simple work breakdowns are.
+14. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. You have the ability to sell this concept to the crowd via a web page, open-house session, and posting examples of task breakdown. People need to understand how simple the work breakdowns involved are, and that the risk of losing money is very low, except if a person is quite unintelligent.
 
    If however, you wish to reduce or eliminate this penalty system, you need to think deeply on:
   - Who else is then bearing the financial risk - is it you, your SPOCs, or your customer?
   - Whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities?
    Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
 
-14. In case you conduct trials of the CollaboRate process without sufficient rewards and penalties in place, do not expect to get reliable data from such trials.
+15. In case you conduct trials of the CollaboRate process without sufficient rewards and penalties in place, do not expect to get reliable data from such trials.
 
 [Back to Contents](#contents)
 
