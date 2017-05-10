@@ -38,14 +38,15 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 7. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
 
-8. You are able to assemble, motivate and guide a team of talented individuals (the SPOCs for the crowdsourcing model) to work together. These SPOCs share the following common goals:
+8. You are able to assemble, motivate and guide a team of talented individuals to work together. They will be the SPOCs (Single Point of Contacts)s) for the crowdsourced project. These SPOCs share the following common goals:
   - Make the customer successful.
   - Provide good and easy work to the crowd.
+  - Persist and get experience in their role, over a series of increasingly successful projects.
   - Eventually, they would love to automate themselves out of their jobs and become part of the crowd.  
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of binary work breakdowns found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can sell your customer this sizing and pricing method.
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can persuade or 'sell' your customer this sizing and pricing method.
 
 11. You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
@@ -74,7 +75,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 2. Share the following link with the customer and ask them to go through it: https://github.com/sohrabsaran/CollaboRate/wiki/CollaboRate-Process-for-Customers-of-IT-Services-Companies   
 Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you will provide consultation to the customer to the best of your knowledge and abilities.
 
-3. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
+3. Assemble the team of SPOCs (Single Point of Contact)s who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd. You may not immediately need to understand the details of each role. From the name of the role, simply identify people in your team who would probably be a good fit. Then, send this person the appropriate link from the list below.  
   - [Requirements SPOC](CollaboRate-Process-for-Requirements-SPOC)
   - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
   - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
@@ -82,26 +83,34 @@ Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/ra
   - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
   - [Test Automation SPOC](CollaboRate-Process-Specification-for-Test-Automation-SPOC)
   - [Troubleshooting SPOC](CollaboRate-Process-Specification-for-Troubleshooting-SPOC)  
+
+   Ask him or her to go through this link in detail and get back to you with feedback as to whether the process to follow is:
+  - fully clear 
+  - doable manually, or some automation is needed
+  - the measurement criteria for the SPOC's performance, is fair
+
+   The rate of compensation per activity done by the SPOC, can be determined over the course of a few projects, by tracking the average effort taken by the SPOC per microtask. The compensation for the SPOC should more than the average hourly rate of compensation of a crowd member, otherwise no one will want to be a SPOC! 
+
    Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
 
-4. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
+4. One of your SPOCs will validate the requirements provided by the customer. He/she will create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
-   Note that the customer must pay you (basically, your requirement validation SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
+   Note that the customer must pay you (basically, your Requirements SPOCs) for the initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
 - the size in characters of the initial requirement document given by the customer, divided by 2000.
 - the number of initial tasks/problem statements created to crowdsource.
 
-5. Applicable for large projects and/or small crowd: To sustain the crowd, it may be needed to pay them on a monthly basis. If the project timelines are liable to exceed a month, work out the priorities for development of the modules with the customer, so that the crowd can be compensated on monthly basis for the bug-free and accepted work done.
+5. Applicable for large projects and/or small crowd: To sustain the crowd, it may be needed to pay them on a monthly basis. If the project timelines are liable to exceed a month, your Requirements SPOC should work out the priorities for development of the initial crowdsourced tasks, along with the customer. The crowd can then be compensated on a monthly basis for the bug-free and accepted work done for a particular initial task. However note that having all the crowd members work on the same initial task at a time, can be considered as a security risk for closed-source projects. So a set of initial tasks may need to be crowdsourced in a particular month. For Intellectual Property security, the crowd members should be shuffled between unrelated tasks as much as possible. 
 
-6. If customer may have any technology preferences, discuss and agree on these. 
+6. If customer may have any technology preferences, discuss and agree on these. For these discussions, your third-party library reuse SPOC(s), your programming language SPOC and test automation SPOC are needed.
 
 7. Check that that customer has enough budget, such that the estimated project cost and timelines are met by a comfortable margin.  
 
-8. Launch the project. Monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis and report the same to the customer. 
+8. Launch the project. Have your crowd interaction SPOC monitor the project progress in terms of the number of microtasks completed by the crowd on a daily basis, and report the same to the customer. 
 
-9. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
+9. If needed, your SPOCs should provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
 
 10. Take feedback from the crowd, SPOCs and customer and [share your suggestions](https://github.com/sohrabsaran/CollaboRate/issues) to further improve the CollaboRate process and tool.
 
-11. Penalty money collected from the crowd, needs to be given back to the customer and some retained for you and your SPOCs. The ratio for sharing the penalty money, should probably be the same as the ratio of earning between you and the crowd members. 
+11. Penalty money collected from the crowd, needs to be given back to the customer and some retained for you and your SPOCs. The ratio for sharing the penalty money, should probably be the same as the ratio of earning between your organization and the crowd members, that has been decided . 
 
 [Back to Contents](#contents)
