@@ -1,0 +1,14 @@
+We coined the term 'bugbetting'  to mean - finding bugs, by betting on where they are NOT located. Bugs that need troubleshooting, are usually investigated by the Troubleshooting SPOC. However it is possible that Debugging may form a major chunk of the effort needed by the Project Governing body. So we try to crowdsource the troubleshooting process as follows:
+1. Every bug that needs to be debugged, has a bug description that describes the actual and expected behavior or use case. It should also tell us the ID of the task (either an initial task, or a 'simple use case' task) from where to start the investigation.
+2. In case of a high-level defect (issue whose investigation starts from an initial task), the bug could be in any of the following:
+- the bug itself is invalid
+- any of the tasks ranging from the initial tasks, to all the use cases that are descendants of this initial task
+3. In case of a low-level defect (issue whose investigation starts from a 'simple use case' task), the bug could be in any of the following:
+- the bug itself is invalid
+- any of the tasks ranging from the use case task, to the actual lines of code in the codebase
+4. Acccordingly one of the SPOCs (say, the troubleshooting SPOC) sends a mail to the concerned people with all of them in BCC and mentions that a bug is located in one of their tasks. The IDs of the tasks where the bugs might be are also circulated in the mail. Of course, only authorized people can access their task IDs. In case of a web interface, the task IDs that might have the location of the bug, are mentioned in a particular view. A deadline is given to all the concerned people to check their tasks for any bug that might be partly or fully causing the bug reported.
+5. IF a crowd member does not respond in time then the security deposit for the entire task is liable to be deducted, and another crowd member will be given the task to review. 
+6. If a crowd member/technical SPOCs responds within the deadline saying that no bug found, then they do not pay any penalty. Else if they say that they are not sure, they pay a small penalty. Regardless, a new crowd member/SPOC is assigned to re-inspect the task.
+7. The above process continues until someone says that they have found a bug in a particular task, that partly or fully causes the original bug reported. The troubleshooting SPOC validates this claim. If invalid, the one-microtask penalty applies for reporting invalid bugs. If valid, the previous crowd members who claimed that there was no bug in that particular task, have to now pay a penalty to all other crowd members who participated in the bugbetting, as well as a penalty to the customer/governing body.
+
+It is seen that the above-mentioned process provides incentives to people to inspect bugs 
