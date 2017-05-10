@@ -48,13 +48,13 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time. 
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time.  
 
-  Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost.
+    Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost.  
 
-  Additionally tell the customer that this is like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time. 
-
-  Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
+    Additionally tell the customer that this is like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time. 
+   
+    Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
 
 11. You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
