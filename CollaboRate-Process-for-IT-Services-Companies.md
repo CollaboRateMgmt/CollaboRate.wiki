@@ -24,11 +24,11 @@ Finally, you may be a startup organization that wants to provide IT services, bu
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
 1. In a world full of problems, you have the will to:
-- Be a part of change rather than be a bystander or copier.
-- Do your bit in your field of work.
+- Make the world a better place, by making contributions in your field of work.
+- Lead change, rather than just be an imitator.
 - Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
 
-2. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing. You are especially good at selling, persuading or convincing people to try out something that you yourself believe in.
+2. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing. You are especially good at selling, persuading or convincing people to try out something new, that you yourself believe in.
 
 3. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
@@ -48,7 +48,13 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time. Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost. You are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time. 
+
+  Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost.
+
+  Additionally tell the customer that this is like a Time and Material project model rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken, which is actually more sensible to measure than 'Time Taken'. 
+
+  Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
 
 11. You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
