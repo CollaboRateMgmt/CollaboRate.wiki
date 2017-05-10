@@ -4,7 +4,9 @@ By 'debugfunding' we mean "funding the debugging of bugs, by various rounds of [
 
 2. In case of a high-level defect (issue whose investigation starts from an initial task), the bug could be in any of the following:
 - the bug itself
-- any of the tasks ranging from the initial task, to all the 'simple use cases' that are descendants of this initial task
+- any of the tasks ranging from the initial task, to:
+  - in case of a missing 'simple use case', the tasks above all the 'simple use cases' that are descendants of this initial task
+  - in case of an unwanted 'simple use case', the tasks above the un
 
 3. In case of a low-level defect (issue whose investigation starts from a 'simple use case' task), the bug could be in any of the following:
 - the bug itself
