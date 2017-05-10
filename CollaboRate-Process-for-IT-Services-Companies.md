@@ -46,7 +46,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project, forms the most accurate measure of the project size. You are confident that you can persuade or 'sell' your customer this sizing and pricing method.
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time. Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost. You are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
 
 11. You understand that you have a consulting role to the customer in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
