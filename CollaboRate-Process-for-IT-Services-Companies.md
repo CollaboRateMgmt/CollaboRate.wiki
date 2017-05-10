@@ -8,14 +8,13 @@
 # **Who Should Read this Page**  
 
 You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. You wish to execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
-
-You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
+   You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
 
 Or, you may be interested in the CollaboRate process for the purpose of accurate work measurement, better traceability and better code maintainability. You may not be interested in Crowdsourcing at all.
 
-You may be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary, as compared to the visibility it provides into issues with the CollaboRate process. You may be contemplating trials of the CollaboRate process in your organization. If the trials succeed, you will present your findings to your existing customers and urge them to adopt this new project management process. Else, you will provide [feedback](https://github.com/sohrabsaran/CollaboRate#project-contact-details) to the CollaboRate project.
+Or, you may be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary, as compared to the visibility it provides into issues with the CollaboRate process. You may be contemplating trials of the CollaboRate process in your organization. If the trials succeed, you will present your findings to your existing customers and urge them to adopt this new project management process. Else, you will provide [feedback](https://github.com/sohrabsaran/CollaboRate#project-contact-details) to the CollaboRate project.
 
-Finally, you may be a startup organization that wants to provide IT services, but with a significant difference from the old ways of doing things.
+Or, you may be a startup organization that wants to provide IT services, but with a significant difference from the old ways of doing things.
 
 [Back to Contents](#contents)
 
@@ -35,7 +34,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 5. You have the persistence to solve any legal challenges that may arise, caused by variable compensation to be given to your existing employees, whom you now want to be part of your crowd.
 
-6. You feel that the 'digital divide', rise of AI technology, and a corresponding rise in unemployment of otherwise perfectly employable and educated people, has become (or will become) a major social and economic issue. You wish to provide mass employment opportunities that utilize the intelligence of people, even though they may not have any expertise in programming, software languages and frameworks.
+6. You feel that the 'digital divide', rise of automation, and a corresponding rise in unemployment of otherwise employable and educated people, has become major issue. You wish to provide mass employment opportunities that utilize the intelligence of people. Even those who may not have any expertise in programming, software languages or frameworks, should be able to contribute and earn.
 
 7. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
 
