@@ -22,7 +22,7 @@ To fit/enjoy the company description/process mentioned further below on this pag
 1. In a world full of problems, you have the will to:
 - Be a part of change rather than be a bystander or copier.
 - Do your bit in your field of work.
-- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. 
+- Take risks within certain parameters, in order to achieve significant rewards and secure the future of your company. Any method that can get many people working together better on technical projects that are important to the company, is worth adopting. You (or someone in your team) need to be good at selling concepts to customers, because this process has new concepts of work measurement and risk sharing.
 
 2. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
 
@@ -52,7 +52,9 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 12. If it is found that the project has exceeded the customer's budget or timeline, you must nevertheless compensate your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
 
-13. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. If you wish to reduce or eliminate this penalty system, you need to think deeply on:
+13. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. You have the ability to sell this concept to the crowd via a web page, open-house session, and posting examples of task breakdown so that people can understand how simple work breakdowns are.
+
+   If however, you wish to reduce or eliminate this penalty system, you need to think deeply on:
   - Who else is then bearing the financial risk - is it you, your SPOCs, or your customer?
   - Whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities?
    Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
@@ -69,14 +71,14 @@ To fit/enjoy the company description/process mentioned further below on this pag
 Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/raw/master/CollaboRate%20process%20sample%20cost%20and%20time%20calcs.xlsx) to calculate the estimated project cost and timelines. Share this sample excel file with the customer. Guide the customer to arrive at the estimated project cost and timelines. Keep this excel file for your reference. Clarify to the customer that as per the CollaboRate process, any guidance or updates provided by you via the excel file should not to be considered as a legally binding promise or commitment by you to the customer. However, you will provide consultation to the customer to the best of your knowledge and abilities.
 
 3. Assemble the team of SPOCs who will [govern and architect](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body) the project. The following are the SPOC roles identified and the processes to be followed by each SPOC. Depending on the project requirements and phases, a single person could work in multiple roles, or a single role may need multiple people in order to handle the huge crowd.
-  - [Requirement Validation SPOC](CollaboRate-Process-for-Requirement-Validation-SPOC)
+  - [Requirements SPOC](CollaboRate-Process-for-Requirements-SPOC)
   - [Crowd Interaction SPOC](CollaboRate-Process-Specification-for-Crowd-Interaction-SPOC)
   - [Third-party software reuse SPOC](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC)
   - [Codebase reuse SPOC](CollaboRate-Process-Specification-for-Codebase-Reuse-SPOC)
   - [Programming Language SPOC](CollaboRate-Process-Specification-for-Programming-Language-SPOC)
-  - [Regression Test Automation SPOC](CollaboRate-Process-Specification-for-Regression-Test-Automation-SPOC)
+  - [Test Automation SPOC](CollaboRate-Process-Specification-for-Test-Automation-SPOC)
   - [Troubleshooting SPOC](CollaboRate-Process-Specification-for-Troubleshooting-SPOC)  
-   Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion.
+   Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
 
 4. Validate the requirements provided by the customer. Create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
@@ -95,5 +97,7 @@ Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/ra
 9. If needed, provide qualitative feedback to the customer as requested. Let the customer test out whatever part of the project you have successfully tested.
 
 10. Take feedback from the crowd, SPOCs and customer and [share your suggestions](https://github.com/sohrabsaran/CollaboRate/issues) to further improve the CollaboRate process and tool.
+
+11. Penalty money collected from the crowd, needs to be given back to the customer and some retained for you and your SPOCs. The ratio for sharing the penalty money, should probably be the same as the ratio of earning between you and the crowd members. 
 
 [Back to Contents](#contents)
