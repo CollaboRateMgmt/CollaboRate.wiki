@@ -1,7 +1,7 @@
 # Binary Work Breakdown
 # Bugbetting
 # Crowdsourcing
-# Extremene Document Format
+# Extreme Documentation Format
 # Microtask
 # Project Governing Body
 # SPOC
