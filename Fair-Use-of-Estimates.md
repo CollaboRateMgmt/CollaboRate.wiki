@@ -10,3 +10,11 @@ Estimation of project cost and deadline is essential for the customer to determi
 
 Customer may claim inability to do the estimation themselves, since they are not as knowledgeable about software development as is the IT Services Company. Several IT Services Companies may in fact compete for the same project. The project will frequently get awarded to the lowest bidder.
 
+We recommend the following outlook on Estimates to both the Customer as well to the the IT Services Company:   
+- Estimates of project cost are currently based on things like projected lines of code, Simple-Medium-Complex classification of screens and fields, number of screens in the application, number of fields per screen etc. Ultimately all these factor are converted to time, based on some average or model productivity of developers. Then time is converted into money. Instead, we recommend to imagine the use of binary work breakdown to perform estimation of the same project scope. You will realize that previous methods of estimates are highly inaccurate compared to this method. Moreover no one will be able to calculate in advance, the number of binary work breakdowns needed to cover the given project scope. What remains worth investigating is: 
+ - How much time does it take a person on average to perform binary work breakdown.
+ - What is the size of the team available, that will perform the work breakdown.
+ - What should be the cost of a binary work breakdown.
+
+- The more time that is spent in refining the estimate, the more accurate will be the estimate. However someone (either the customer or the IT Service provider) will basically end up doing a high-level-design, technology POC, and various other things, in order to arrive at an accurate estimate. It is recommended to reduce the scope of the overall project into several prioritized iterations or milestones. Go with bottom up development, adding the non-essential and/or complex features later on to the project scope. For each iteration or milestone, go with a calculation of h
+- It is frequently seen that the IT Service Company or the Customer will want to use a recent technology. 
