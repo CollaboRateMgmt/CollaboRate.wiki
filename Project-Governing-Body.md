@@ -43,7 +43,7 @@ Below table lists all software development phases and activities, who is respons
 
 |Activity	|Owner	|Comments|
 |---------------|-------|---------------------------------------------------------------|
-|Requirements\Gathering into a single document|Requirements SPOC|It is easy for Customer to interact with one person to provide the requirements, rather interact directly with the crowd.|
+|Requirements\Gathering into a single document|Requirements SPOC|It is easy for Customer to interact with one person to provide the requirements, rather than interact directly with the crowd.|
 |Requirements\Conversion of images/diagrams in the document, into text |Requirements SPOC|Need to specify how to measure and quickly validate, before this activity can be crowdsourced under CollaboRate.|
 |Requirements\Creating a separate look and feel specification document based on images/diagrams and any relevant text |Requirements SPOC|Look & Feel is more art than engineering. CollaboRate does not yet attempt to crowdsource this.|
 |Requirements\Conversion of tables in the document, into text |Requirements SPOC|Can be automated|
