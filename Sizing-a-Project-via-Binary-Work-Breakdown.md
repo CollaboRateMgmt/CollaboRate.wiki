@@ -6,7 +6,7 @@ It is fair, but probably not the convention, that customer must pay based on the
 
 This link should help to convince customers and IT Services companies alike, that estimates should and should not be used for.
 
-For now, let us accept that the goal is to find the current size of a software development project while it is being executed, or after it has completed execution.
+For now, let us accept that the goal of this page, is to find the current actual size of a software development project while it is being executed, or after it has completed execution.
 
 Consider any physical object, say a chair. We wish to know the size of the chair. We can easily say that the size of the chair can be based on the number of molecules or atoms in the chair. 
 
