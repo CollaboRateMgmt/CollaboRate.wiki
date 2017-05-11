@@ -10,9 +10,10 @@
 Management, HR, Legal, Sales force of IT Companies.
 
 You are an IT Services Company, hereafter also called the Crowdsourcing Vendor. You wish to execute a software project for a customer. The customer is willing to pay a fair price for the execution of this project. If you are a Software Product Development Company or a large organization, the 'Customer' may be one of your internal business units. 
+
    You have a large 'crowd' of people available to work on the project. These could be the employees of your large IT Services company, who will work part time on the project. Additionally or alternately, they could be a pool of individuals from the general public, who have registered themselves on your public website. You plan to reward every person in the crowd accurately based on the exact work he or she has done. The crowd is ready to start work the moment you announce the start of the project. You also have a team of people with you, who are willing to play various roles to manage the crowd efficiently. 
 
-Or, you may be interested in the CollaboRate process for the purpose of accurate work measurement, better traceability and better code maintainability. You may not be interested in Crowdsourcing at all.
+Or, you may be interested in the CollaboRate process for the purpose of accurate work measurement, better traceability and better code maintainability. Currently, you may not be interested in Crowdsourcing at all.
 
 Or, you may be an organization, that is trying to test and refine the CollaboRate crowdsourcing process. The outcome of the project may be secondary, as compared to the visibility it provides into issues with the CollaboRate process. You may be contemplating trials of the CollaboRate process in your organization. If the trials succeed, you will present your findings to your existing customers and urge them to adopt this new project management process. Else, you will provide [feedback](https://github.com/sohrabsaran/CollaboRate#project-contact-details) to the CollaboRate project.
 
@@ -24,21 +25,19 @@ Or, you may be a startup organization that wants to provide IT services, but wit
 
 To fit/enjoy the company description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. You have the willpower and persistence to:
-- Make a difference, by making original contributions in your field.
-- Take calculated risks in order to achieve significant rewards. Secure the future of your company. Any method that can improve customer and employee satisfaction, is worth exploring. 
+1. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility. You have seen room for improvement in the current individual performance measurement processes in the IT industry. You want to help establish a more accurate performance measurement system. The best way you see to achieve this, is to have a simple and accurate way to measure work. You will then provide variable compensation to employees, based on the work measurement.
 
-2. You (or someone in your team) need to be good at selling concepts to customers, especially when you believe them yourself. This process has new concepts of work measurement and risk sharing. 
+2. You feel that the 'digital divide', rise of automation, and a corresponding rise in unemployment of otherwise employable and educated people, are major issues in the IT industry. You wish to provide mass employment opportunities where people can apply their intelligence, to earn and contribute. Even those who may not have any expertise in programming, software languages or frameworks, should be able to contribute and earn. The work done by each individual in the large crowd of people, should be simple to measure.
 
-3. You want to be an employer with a difference. You have a strong sense of Corporate Social Responsibility and are willing to try out the best ways of working in your company.
+3. You have the willpower and persistence to:
+- Make a difference to your industry, by trying out better ways of working, and refining these ways of working over a period of time.
+- Take calculated risks in order to achieve significant rewards. Secure the future of your company. 
 
-4. You have seen room for improvement in the current individual performance measurement processes in the IT industry. You want to create or help establish a better variable-pay, performance measurement system, that will increase employee satisfaction and employee retention.
+4. You (or someone in your team) need to be good at convincing customers to try new business models, especially when you believe them yourself. This process has new concepts of work measurement and risk sharing. 
 
 5. You have the persistence to solve any legal challenges that may arise, caused by variable compensation to be given to your existing employees, whom you now want to be part of your crowd.
 
-6. You feel that the 'digital divide', rise of automation, and a corresponding rise in unemployment of otherwise employable and educated people, has become major issue. You wish to provide mass employment opportunities that utilize the intelligence of people. Even those who may not have any expertise in programming, software languages or frameworks, should be able to contribute and earn.
-
-7. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
+6. You believe in the saying 'many hands make light work'. You believe that if a large number of people come together and can be made to work well with each other, great things can be quickly achieved. It will be a win-win situation for all concerned. 
 
 8. You are able to assemble, motivate and guide a team of talented individuals to work together. They will be the SPOCs (Single Point of Contacts)s) for the crowdsourced project. These SPOCs share the following common goals:
   - Make the customer successful.
@@ -48,11 +47,15 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are absolutely certain that the the most accurate measure of the project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. The old or usual way of pricing, might be to base the project cost on the estimated work rather than actual work. There was limited traceability between the requirements and the code. Work used to expand to fill time.  
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are convinced that the most accurate measure of project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. 
 
-    Under the new process, one can easily trace every single line of code back to the requirements. This makes it possible to use actual size rather than the expected size to determine the project's cost.  
+   In the old ways of working, there was limited traceability between the requirements and the code. Work used to expand to fill time. Lines of code and lines of documentation even if calculated on project completion, do not represent an accurate enough measure of the project size. So customers used to prefer to base the project cost on the estimated work rather than actual work.  
 
-    Additionally tell the customer that this is like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time. 
+   Under the new process, one can easily trace every single step of code back to the requirements. The design effort and coding effort can also be measured with more accuracy, than 'lines of code' and 'lines of documentation'. This makes it possible to use actual size rather than the expected size to determine the project's cost.
+
+    Additionally you may inform the customer, that this is like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. Instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time. 
+
+   Finally with a sufficiently large and incentivized crowd, and a penalty system in place to control financial risks to the customer and improve the quality of output from the crowd, it is possible to complete projects in far shorter timespans than otherwise.
    
     Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method.
 
@@ -99,7 +102,7 @@ Next, see [this sample excel file](https://github.com/sohrabsaran/CollaboRate/ra
 
     The rate of compensation per activity done by the SPOC, can be determined over the course of a few projects, by tracking the average effort taken by the SPOC per microtask. The compensation for the SPOC should more than the average hourly rate of compensation of a crowd member, otherwise no one will want to be a SPOC! 
 
-    Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project, so that the SPOCs do not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
+    Why so many SPOCs and roles? When dealing with hundreds (if not thousands) of crowd members, it is a reasonable expectation to have tens of people in the project. The SPOCs should not become the bottleneck for project completion. Secondly in order to make it easy to automate the work done by the SPOCs, it is good to have specialized roles for each SPOC. SPOCs can then spend some of their time between projects, in automating the specific process that they perform. You are encouraged to share your automation tools back to the CollaboRate project. The CollaboRate project plans to develop and make available freely, various open source tools to further automate the work done by the SPOCs.
 
 4. One of your SPOCs will validate the requirements provided by the customer. He/she will create the initial problem statements to crowdsource. Note that each problem statement cannot exceed 2000 characters and must contain only text without any pictures. If found beneficial, have the initial problem statements reviewed by the customer.  
    
