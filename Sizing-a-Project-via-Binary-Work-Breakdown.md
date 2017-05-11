@@ -4,7 +4,7 @@ It is fair, but probably not the convention, that customer must pay based on the
 - Why project financials are usually based on estimates, rather than on actuals.
 - Why this 'is fair in a twisted way', but now can be no longer be considered the fairest way of doing business, now that the CollaboRate process is available.
 
-This link should help to convince customers and IT Services companies alike, that estimates should and should not be used for.
+This link should help to convince customers and IT Services companies alike on how to use estimates in the right way.
 
 For now, let us accept that the goal of this page, is to find the current actual size of a software development project while it is being executed, or after it has completed execution.
 
@@ -28,4 +28,4 @@ It is easy to have tools to calculate the number of binary work breakdowns from 
 
 The cost charged to the customer for each binary work breakdown done by the crowd, can include components for the project governing body who perform various activities to coordinate and facilitate the crowd.
 
-For a discussion on what estimates are currently used for and how should they be used, see [this link])(What-Are-Estimates-For).
+For a discussion on what estimates are currently used for and how should they be used, see [this link])(Fair-Use-of-Estimates).
