@@ -28,4 +28,4 @@ It is easy to have tools to calculate the number of binary work breakdowns from 
 
 The cost charged to the customer for each binary work breakdown done by the crowd, can include components for the project governing body who perform various activities to coordinate and facilitate the crowd.
 
-For a discussion on what estimates are currently used for and how should they be used, see [this link])(Fair-Use-of-Estimates).
+For a discussion on what estimates are currently used for and how should they be used, see [this link](Fair-Use-of-Estimates).
