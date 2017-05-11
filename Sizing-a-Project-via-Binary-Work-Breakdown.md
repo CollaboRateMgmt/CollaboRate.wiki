@@ -1,8 +1,10 @@
-This page explains why sizing a software development project with the help of the number of binary work breakdowns seen needed to complete the project, is the most accurate way of sizing such a project. By 'sizing', we mean 'finding the mental effort or work that has gone into the project'. 
+This page explains why calculating the current size of a software development project based on the number of binary work breakdowns seen needed so far, is the most accurate way of sizing the project. By 'sizing', we mean 'finding the mental effort or work that has gone into the project'. 
 
-It is fair that customer must pay based on the actual size of the project as calculated on completion. Industry conventions can be very hard to challenge, and exhausting to debate verbally. Most people are scared of change. They may never accept that the old ways of working have flaws. For the time being, do not worry that the size of the project is being calculated on completion, rather than being estimated. Later we will provide a link to a discussion about:
-- Why project financials are usually based on estimates rather than on actuals.
+It is fair, but probably not the convention, that customer must pay based on the actual size of the project as calculated on completion. Industry conventions can be very hard to challenge, and exhausting to debate verbally. Most people are scared of change. They may never accept that the old ways of working have flaws. For the time being, do not worry that the size of the project is being calculated on completion, rather than being estimated. Later we will provide a link to a frank discussion about:
+- Why project financials are usually based on estimates, rather than on actuals.
 - Why this 'is fair in a twisted way', but now can be no longer be considered the fairest way of doing business, now that the CollaboRate process is available.
+
+This link should help to convince customers and IT Services companies alike, that estimates should and should not be used for.
 
 For now, let us accept that the goal is to find the current size of a software development project while it is being executed, or after it has completed execution.
 
@@ -10,7 +12,7 @@ Consider any physical object, say a chair. We wish to know the size of the chair
 
 But with a software project, what will be the equivalent of atoms? We need to calculate the project size considering design and development efforts as well. Review, testing and bug fixing efforts should not be considered as part of the project size because it would be an inflated size that is dependent on the bugs made by the team members. It is not purely a property of the project. 
 
-Work Breakdown is a proven technique for project management. It is division of a problem into sub-problems. These sub-problems are further divided. You can read more about it [here](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
+Work Breakdown is a proven technique for project management. It is division of a problem into sub-problems. These sub-problems are further divided. You can read more about it [here](https://en.wikipedia.org/wiki/Work_breakdown_structure). A large part of software design and development can be considered as breakdown of work.
 
 By 'Binary Work Breakdown', we mean that a task or problem statement, is broken into a maximum of two parts. Some problem statements are so small that they will be translated into a call to an existing function, or the retrieval of a constant value.
 
@@ -23,3 +25,7 @@ As per the CollaboRate process, efforts are taken to reduce the number of breakd
 So in the CollaboRate process, the number of binary work breakdowns can be relied on by the customer to calculate the size of the project. This size will not be a bloated one. The customer can check the codebase to see whether there is scope to reduce any steps of code, before agreeing to the size of the project.
 
 It is easy to have tools to calculate the number of binary work breakdowns from the data in the task tracking system.
+
+The cost charged to the customer for each binary work breakdown done by the crowd, can include components for the project governing body who perform various activities to coordinate and facilitate the crowd.
+
+For a discussion on what estimates are currently used for and how should they be used, see [this link])(What-Are-Estimates-For).
