@@ -13,6 +13,8 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 
 You are part of an IT Services Company, hereafter also called the Crowdsourcing Vendor, who will execute a software project for a customer. A large crowd of people is available - either the employees of your large IT services company, and/or a pool of individuals who have registered themselves on your website. They are ready to start work at short notice. You are part of a team of SPOCs (Single Point of Contacts) who will help the crowd to work to the maximum possible extent on the project. The role currently assigned to you is "Requirement Validation SPOC".
 
+Or, you are the customer, who is using the CollaboRate process in 'crowd computing' mode. As the customer, you will yourself perform the work mentioned below.
+
 [Back to Contents](#contents)
 
 # **What We Expect from You**
@@ -20,13 +22,19 @@ You are part of an IT Services Company, hereafter also called the Crowdsourcing 
 To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
 1. You are experienced at requirement analysis and validation. 
+
 2. You share the following common goals with the other SPOCs:  
   a. Make the customer successful.  
   b Provide good and easy work to the crowd.  
-  c. Automate yourself out of this type of work. Become another type of SPOC or become part of the crowd.  
+  c. Persist and gain experience in this line of work. Suggest refinements to the CollaboRate process.
+  d. Eventually, you would love to automate yourself out of this type of work. You will contribute your automation tools and ideas to the CollaboRate project, to benefit the community. You will become another type of SPOC, or become part of the crowd.  
+
 3. You understand the [benefits of the CollaboRate process for your organization and your employees](https://github.com/sohrabsaran/CollaboRate#benefits-for-it-services-companies-and-their-employees).  
+
 4. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure).  
+
 5. You are able to break down requirements into multiple requirements, that have a pure text format.  
+
 6. You are able to validate that a list of use cases given to you, are necessary and sufficient to cover the project requirements. 
 
 [Back to Contents](#contents)
@@ -34,15 +42,16 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 # **Summary of Responsibilities**  
 
 1. Requirement gathering from customer.
-2. Conversion of gathered requirements into initial tasks to be crowdsourced.
+2. Conversion of gathered requirements, into initial tasks to be crowdsourced.
 3. Requirement validation.
 4. Use case validation.
+5. Modification of initial tasks to be crowdsourced, as per enhancement requests or change requests made by the customer.
 
 [Back to Contents](#contents)
 
 # **The Process**  
 
-1. You will gather and freeze the requirements from the customer.
+1. You will gather the requirements from the customer, and freeze them against an estimation.
 2. You will create a single consolidated requirement document and get the sign-off from the customer.
 3. You will validate that the requirements are not contradictory, and are clear.
 4. You will perform the following operations on a copy of this document:  
@@ -75,7 +84,7 @@ You will be paid for this initial requirement validation and task breakdown, reg
 
 # **How you could Automate your Work**  
 1. Create tools to translate tables into text.
-2. Create tools to try and split a large word document, into separate problem statements. WARNING: This could be very challenging to automate!
+2. Create tools to try and split a large word document, into separate problem statements. WARNING: This could be very challenging to automate! This may require 'Human Intelligence' and a good amount of Natural Language Processing.
 3. Create tools that attempt using word analysis to help validate whether some part of a requirement text is not covered by any use case, and vice versa.
 
 [Back to Contents](#contents)
