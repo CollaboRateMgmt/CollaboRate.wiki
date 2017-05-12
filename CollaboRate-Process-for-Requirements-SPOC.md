@@ -27,7 +27,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 2. You share the following common goals with the other SPOCs:  
   a. Make the customer successful.  
   b Provide good and easy work to the crowd.  
-  c. Persist and gain experience in this line of work. Suggest refinements to the CollaboRate process.
+  c. Persist and gain experience in this line of work. Suggest refinements to the CollaboRate process.  
   d. Eventually, you would love to automate yourself out of this type of work. You will contribute your automation tools and ideas to the CollaboRate project, to benefit the community. You will become another type of SPOC, or become part of the crowd.  
 
 3. You understand the [benefits of the CollaboRate process for your organization and your employees](https://github.com/sohrabsaran/CollaboRate#benefits-for-it-services-companies-and-their-employees).  
