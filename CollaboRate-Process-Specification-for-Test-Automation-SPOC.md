@@ -32,7 +32,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 5. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). 
 
-6. You are able and willing to perform some manual testing, in order to determine whether the test automation is free of bugs, or is falsely reporting success and failures. 
+6. You are able and willing to perform some manual testing, in order to determine whether the test automation is free of bugs, or is falsely reporting success and failures. You do the internal manual acceptance testing, before the Project Governing body releases the codebase (along with database of the task tracking system) to the customer.
 
 [Back to Contents](#contents)
 
