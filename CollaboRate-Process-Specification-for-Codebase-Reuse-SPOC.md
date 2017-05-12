@@ -36,7 +36,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 # **Why can't this work be Crowdsourced?**  
 
-1. Not crowdsourcing this, eliminates knowledge barrier to crowd participation. It also eliminates security barrier to participation in case of closed-source projects. We ensure proper and high code reuse, by having a single controlling and coordinating person for the entire project codebase.
+1. Not crowdsourcing this, eliminates knowledge barrier to crowd participation about what is the functionality that is already available in the codebase and should be reused. It also eliminates security barrier to participation in case of closed-source projects. We ensure proper and high code reuse, by having a single controlling and coordinating person for the entire project codebase.
 
 # **The Process**  
 1. You will have a list of tasks to review for potential reuse of the codebase. 
