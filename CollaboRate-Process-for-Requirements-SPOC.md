@@ -1,4 +1,6 @@
-Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process-for-IT-Services-Companies)
+Parent Pages:  
+- [CollaboRate Process for IT Services Companies](CollaboRate-Process-for-IT-Services-Companies)
+- [Project Governing Body](https://github.com/sohrabsaran/CollaboRate/wiki/Project-Governing-Body)
 
 # **Contents**  
 - [Who Should Read this Page](#who-should-read-this-page)
