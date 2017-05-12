@@ -12,15 +12,24 @@ You have a software project that you want executed. You are willing to pay a fai
 If you are a Product Development company, you may be more interested in this process for its ability to accurately measure work done by people. You may wish to use this process only for performance and contribution measurement.
 
 # **What We Expect from You**  
+
+To appreciate and successfully use the CollaboRate process to execute your project, we expect the following interest, beliefs and abilities from you and your organization:
+
 1. You understand the [benefits of the CollaboRate process for customers of IT services companies](https://github.com/sohrabsaran/CollaboRate#benefits-for-customers-of-it-services).
+
 2. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You agree that your project will have its cost based on the number of binary work breakdowns found necessary to complete your project. 'Binary work breakdown' means that a task is allowed to be broken into not more than 2 sub-tasks. You agree that counting the number of binary work breakdowns needed for your project, will be the most accurate way to measure the price that you need to pay for the project. See [this link](Sizing-a-Project-via-Binary-Work-Breakdown) for a detailed understanding of how binary work breakdown allows accurate measurement of the current project size. Also, see [this link](Fair-Use-of-Estimates) for a detailed discussion on why current industry practice may be to compensate the IT Services company based on estimate provided by them rather than the actual work done, and why this practice need not be followed any longer.
+
 3. You have ample budget to cover the work breakdowns (microtasks) even if they are much more than estimated. In order to confirm that no microtask was unnecessary, you are free to go through the task breakdown. You don't mind paying more than estimated, as long as the project gets over quickly and total number of microtasks needed to complete the project, can be clearly seen.
-4. If during project execution, it is found that the project has exceeded your budget or timeline, you may choose to discontinue the project. In that case, you agree to nevertheless compensate the IT service company for the work done so far. You would have sufficient 'insurance plans' in the event of this unlikely occurrence. Your backup plans, may involve the continuation of the project under a different model, with the same or different IT Services company.
-5. You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process, with or without the utilization of the crowd.
+
+4. If during project execution, it is found that the project has exceeded your budget or timeline, you may choose to discontinue the project. In that case, you agree to nevertheless compensate the IT service company for the work done so far. You would have sufficient 'insurance plans' in the event of this unlikely occurrence. Your backup plans, may involve the continuation of the project under under the same or different model, with the same or different IT Services company, with or without a crowd.
+
+5. You accept that the liability of the crowdsourcing vendor is limited to having to complete the project execution under the CollaboRate process within a further period of X months, and provide a defect-free deliverable, with or without the utilization of the crowd. Payment terms for the remaining period may be mentioned in the contract, and may differ from binary work breakdown project sizing.
+
 6. You understand that the role of the IT Services Company is limited to that of consultant, in the following matters:  
    a. Help to estimate the project size, cost and timeline prior to start of the project.  
    b. Reduce the cost of the project by reusing as much third party software as possible.  
    c. Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.  
+
 7. If you demand that your IT Services Provider use this model for executing your project, ensure that they have a full understanding of this model first.
 
 # **The Process**  
