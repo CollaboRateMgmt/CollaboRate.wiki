@@ -5,10 +5,9 @@ Parent Pages:
 # **Contents**  
 - [Who Should Read this Page](#who-should-read-this-page)
 - [What We Expect From You](#what-we-expect-from-you)
-- [Summary of Responsibilities](#summary-of-responsibilities)
 - [Why can't this work be Crowdsourced?](#why-cant-this-work-be-crowdsourced)
 - [The Process](#the-process)
-- [How are your Contributions Measured?](#how-are-your-contributions-measured)
+- [Your Contributions and their Measurement](#your-contributions-and-their-measurement)
 - [How you could Automate your Work](#how-you-could-automate-your-work)
 
 # **Who Should Read this Page**  
@@ -41,16 +40,6 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 [Back to Contents](#contents)
 
-# **Summary of Responsibilities**  
-
-1. Requirement gathering from customer.
-2. Conversion of gathered requirements, into initial tasks to be crowdsourced.
-3. Requirement validation.
-4. Use case validation.
-5. Modification of initial tasks to be crowdsourced, as per enhancement requests or change requests made by the customer.
-
-[Back to Contents](#contents)
-
 # **The Process**  
 
 1. You will gather the requirements from the customer, and freeze them against an estimation.
@@ -68,11 +57,15 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 [Back to Contents](#contents)
 
-# **How are your Contributions Measured?**  
+# **Your Contributions and their Measurement**  
 
-You will be paid for this initial requirement validation and task breakdown, regardless of whether the project is further executed. The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:
-- the size in characters of the initial requirement document given by the customer, divided by 2000.
-- the number of initial tasks/problem statements created to crowdsource.
+|Contribution|Measurement|
+|------------|-----------|
+|Requirement gathering from customer.|Time-based|
+|Conversion of gathered requirements, into initial tasks to be crowdsourced.|The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:<br><ul><li>the size in characters of the initial requirement document given by the customer, divided by 2000.</li><li>the number of initial tasks/problem statements created to crowdsource.</li></ul>|
+|Requirement validation.|Based on percentage change needed in the text of the initial task.|
+|Use case validation.|Based on number of use cases + number of requirements|
+|Modification of initial tasks to be crowdsourced, as per enhancement requests or change requests made by the customer.|Based on percentage change needed in the text of the initial task.|
 
 [Back to Contents](#contents)
 
