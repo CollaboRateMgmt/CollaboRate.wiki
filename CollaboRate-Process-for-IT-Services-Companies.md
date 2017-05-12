@@ -48,24 +48,26 @@ To fit/enjoy the company description/process mentioned further below on this pag
 
 9. You understand the [benefits that the CollaboRate process achieves for your organization and your employees](https://github.com/sohrabsaran/CollaboRate/blob/master/README.md#benefits-for-it-services-companies-and-their-employees)
 
-10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are convinced that the most accurate measure of project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. See [this link](https://github.com/sohrabsaran/CollaboRate/wiki/Sizing-a-Project-via-Binary-Work-Breakdown) for a detailed explanation of why binary work breakdown is the most accurate way to size the project. See [this link](Fair-Use-of-Estimates) for a detailed discussion on which pricing projects on the basis of estimates, need not be followed any longer, especially for projects executed under the CollaboRate process.
+10. You understand the concept of [work breakdown](https://en.wikipedia.org/wiki/Work_breakdown_structure). You are convinced that the most accurate measure of project size, is the number of 'binary work breakdowns'(work breakdown into a maximum of 2 parts) found necessary to complete the project. See [this link](Sizing-a-Project-via-Binary-Work-Breakdown) for a detailed explanation of why binary work breakdown is the most accurate way to size the project. See [this link](Fair-Use-of-Estimates) for a detailed discussion on which pricing projects on the basis of estimates, need not be followed any longer, especially for projects executed under the CollaboRate process.
     Whatever you choose to say, you are confident that you can persuade or 'sell' your customer the new sizing and pricing method, as well as the new process of working.
 
-11. As per the CollaboRate process specification, your legal liability is limited to having to complete the project execution under the CollaboRate process (with or without the utilization of the crowd) within X months (where 'X' is mutually agreed between you and the customer). However you have a role as consultant to the customer in certain matters. You will provide guidance to the customer the best of your ability, in the following matters:
+11. As per this CollaboRate process specification, if it is found that the project has exceeded the customer's budget or timeline, your customer must nevertheless compensate your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
+
+12. As per this CollaboRate process specification, your legal liability is limited to having to complete the project execution within X months (where 'X' is mutually agreed between you and the customer), after the estimated budget or deadline under the CollaboRate process and using a crowd of people, has passed. The further terms of 'remaining work estimation opportunity', payments, penalties and permitted models of project execution, depend upon the specific contract between you and the customer. 
+
+13. You have a role as consultant to the customer in certain matters. You will provide guidance to the customer the best of your ability, in the following matters:
    - Help to estimate the project size, cost and timeline prior to start of the project
    - Reduce the cost of the project by reusing as much third party software as possible.  
    - Reduce the cost of the project by keeping the project code as small as possible. This will also enhance the code maintainability.
 
-12. If it is found that the project has exceeded the customer's budget or timeline, you must nevertheless compensate your employees (including the crowd) as per the work done. You are able to clearly discuss this point with the customer at the start of the project, and are able to get the customer to agree.
-
-13. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. You have the ability to sell this concept to the crowd via a web page, open-house session, and posting examples of task breakdown. People need to understand how simple the work breakdowns involved are, and that the risk of losing money is very low, except if a person is quite unintelligent. It also provides an incentive to the crowd to provide high-quality work.
+14. You understand that the CollaboRate process specifies that the risks of delayed or defective work should also be fairly borne by the crowd. This risk is shared in terms of monetary security deposits requested from the crowd. In case of part time crowdsourcing from a pool of employees, appropriate deduction from their salary can be done in case of delayed or incomplete work. You have the ability to sell this concept to the crowd via a web page, open-house session, and posting examples of task breakdown. People need to understand how simple the work breakdowns involved are, and that the risk of losing money is very low, except if a person is quite unintelligent. It also provides an incentive to the crowd to provide high-quality work.
 
    If however, you wish to reduce or eliminate this penalty system, you need to think deeply on:
   - Who else is then bearing the financial risk - is it you, your SPOCs, or your customer?
   - Whether this shifted risk-bearing is fair and sustainable to the above-mentioned entities?
    Unappealing and even harsh as it may seem, we feel that you will independently come to the conclusion that: sooner or later, those who make the defects or delays should pay for them. Not fixing enough financial risks of defects and delays onto the crowd, may forever remain the 'stumbling block' for any crowdsourcing model. 
 
-14. In case you conduct trials of the CollaboRate process without sufficient rewards and penalties in place, do not expect to get reliable data from such trials.
+15. In case you conduct trials of the CollaboRate process without sufficient rewards and penalties in place, do not expect to get reliable data from such trials.
 
 [Back to Contents](#contents)
 
