@@ -1,4 +1,4 @@
-This page is a brief essay on Estimates in Software Development Projects - how they are currently used, and why. Finally we recommend how they should be used instead. This final recommended use of estimates, forms part of the specifications of the CollaboRate process.
+This page is an essay on Estimates in Software Development Projects - how they are currently used, and why. Finally we recommend how they should be used instead. This final recommended use of estimates, forms part of the specifications of the CollaboRate process.
 
 # How are Estimates Currently Used, and Why?
 
@@ -12,13 +12,21 @@ Estimation of project cost and deadline is essential for the customer to determi
 
 Customer may claim inability to do the estimation themselves, since they are not as knowledgeable about software development as is the IT Services Company, however this may not always be true. Several IT Services Companies may compete for the same project. The project will frequently get awarded to the lowest bidder - i.e. the company that gave the lowest estimate in terms of cost and time.
 
-Estimates need to be done anyway. Customers and perhaps even the IT Services companies, may like to go with estimates for pricing rather than with actuals. After the project is over, it will be an additional task to count the lines of code, even though LOC tools have become better and more easily available nowadays. Lines of code may be counted differently by different people, mistakes could be made while counting the code or using the LOC tool, and there is no guarantee that how long or complex or even unnecessary, a particular line of code could be. Same issue is true for lines of design documentation, diagrams etc.
+Estimates need to be done anyway. Customers and perhaps even the IT Services companies, may like to go with estimates for pricing rather than with actuals. After the project is over, it will be an additional task to count the lines of code, even though LOC tools have become better and more easily available nowadays. Lines of code may be counted differently by different people, mistakes could be made while counting the code or using the LOC tool, and there is no guarantee that how long or complex or even unnecessary, a particular line of code could be. The same issue is true for lines of design documentation, diagrams etc.
 
 Finally, IT Services companies (or rather, the technical workers and architects) may provide 'value additions' and increase the scope of the project. Or they may use some unnecessarily fancy and complex architecture or technology for the project, without being fully up to speed on the architecture/technology. Due to these 'labors of love', people may work extra hours on the project, and still deliver as per the deadline. The IT Services company will now want to charge the customer as per the estimate rather than per actuals. This is because it has now become too complex to calculate the size of onlyy the 'agreed-on actuals'. It may also not be possible to justify why the lines of code for the actuals is so high. 
 
 # Recommended Use of Estimates
 
 We recommend the following outlook on Estimates to both the Customer as well to the the IT Services Company. This is necessarily in the context of using the CollaboRate process for project execution:   
+
+- The CollaboRate model is more like a [Time and Material project pricing model](https://en.wikipedia.org/wiki/Time_and_materials) rather than a Fixed Price Project model. However instead of 'Time Taken', we measure the number of Binary Work Breakdowns Taken. This is actually more sensible to measure than 'Time Taken', because in T&M model, a services company is actually incentivized to waste time.
+
+- In the old ways of working, there was limited traceability between the requirements and the code. Work used to expand to fill time. Lines of code and lines of documentation even if calculated on project completion, did not represent an accurate enough measure of the project size. There was always a doubt on unwanted lines of code or lines of documentation being present in the project. So customers used to prefer to base the project cost on the estimated work rather than actual work.  
+
+- Under the new process, one can easily trace every single step of code back to the requirements. The design effort and coding effort can also be measured with more accuracy, than 'lines of code' and 'lines of documentation'. This makes it possible to use actual size rather than the expected size to determine the project's cost.  
+
+- One of the main reasons why customers prefer to use estimates for the project cost, is to link the cost to meeting the estimated deadline. In turn, this is because the project duration for a conventional team size is high. Under the CollaboRate process, it is possible to complete projects in a far shorter time than otherwise. Of course, this needs a sufficiently large and incentivized crowd. It also needs a penalty system in place to control financial risks to the customer, and incentivize the quality of output from the crowd, . Execution times are bound to reduce even further, with further evolution of the CollaboRate process, and with IT Services companies gaining experience in this process.
 
 - IT Services companies should compete on the basis of superior code quality, and faster time to completion. Cost should be something that is fair to both the customer and the workers. Any cost advantages per work breakdown if offered, should be due to advantages such as process automation.
 
