@@ -53,11 +53,13 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 |Contribution|Measurement|
 |-----|------|
 |Scanning tasks|You will be paid based on the number of tasks you scanned.|
+|Task breakdowns|You will also be paid based on the number of task breakdowns you did, in order to reuse the codebase.|
+|Shrink the number of steps in the generated code|This is an error-correction activity needed to reduce the cost to the customer, and provide the best possible code quality. Compensation from the other contributions should be sufficient to cover your efforts on this front.|
 
 [Back to Contents](#contents)
 
 # **How you could Automate your Work**  
-- Create a tool that automatically scans the codebase and modularizes the code. 
+- Create a tool that automatically scans the codebase and reduces the steps of code. 
 - Create a tool that automatically scans the task descriptions and maps them to descriptions of other tasks. 
 
 [Back to Contents](#contents)
