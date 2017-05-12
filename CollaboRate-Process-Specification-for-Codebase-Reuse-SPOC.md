@@ -18,7 +18,7 @@ You are part of an IT Services Company, hereafter also called the Crowdsourcing 
 
 To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. You love to shrink the total steps of code in a codebase, to the minimum possible value. You have a good memory and good architecture skills that allow to have a very good control over the entire codebase. If you do not keep the steps of code in the code base as small as possible and you do not see opportunities to reuse code quickly enough, you will cause the customer financial loss. Hence this is a position of very specialized work, and of high responsibility.
+1. You greatly enjoy the work of shrinking the total steps of code in a codebase, to the minimum possible value. You have a good memory and good architecture skills that allow to have a very good control over the entire codebase. If you do not keep the steps of code in the code base as small as possible and you do not see opportunities to reuse code quickly enough, you will cause the customer financial loss. Hence this is a position of very specialized work, and of high responsibility.
 
 2. You do not care much about business logic. But you are able to quickly scan problem statements (<= 2000 characters) and their summaries (<= 150 characters) in order to identify opportunities for reusing the existing codebase. You are able to take up tasks and break them down yourself in order for the steps of code to be shrunk. Where possible, you can create new tasks to calculate certain global variables, based on the overall context of the task and the project. 
 
@@ -45,6 +45,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
    a. Check for any global variables available that need to be set before calling this function. Accordingly create a child task to set these variables. This may need understanding of the context of the task and the overall project context.
    b. Update the codebase or if autogeneration of code is implemented, the task tracking system, with the exact call that needs to be made to the function that will be reused.
 4. Apart from the tasks to review, you also scan the code to identify any locations where code logic can be made common and so the overall steps of code in the codebase, can be reduced.
+5. You will modify existing tasks/functions if needed, to make them 'accept' global variables as parameters, so that existing tasks/functions can be 'softcoded' in order to be reused by new tasks/functions.
 
 [Back to Contents](#contents)
 
@@ -54,6 +55,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 |-----|------|
 |Scanning tasks|You will be paid based on the number of tasks you scanned.|
 |Task breakdowns|You will also be paid based on the number of task breakdowns you did, in order to reuse the codebase.|
+|Task changes|You will also be paid based on the percentages of changes that you had to make to tasks, in order to reuse the codebase.|
 |Shrink the number of steps in the generated code|This is an error-correction activity needed to reduce the cost to the customer, and provide the best possible code quality. Compensation from the other contributions should be sufficient to cover your efforts on this front.|
 
 [Back to Contents](#contents)
