@@ -36,7 +36,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 # **Why can't this work be Crowdsourced?**  
 
-1. Not crowdsourcing this, eliminates knowledge barrier to crowd participation, of the programming language and its associated libraries. We ensure proper and high code reuse by 'third-party software reuse' SPOC, who is an expert in the library that has to be reused. 
+1. Not crowdsourcing this, eliminates knowledge barrier to crowd participation, of the programming language and its associated libraries. We ensure proper and high code reuse of the builtin libraries of the programming language. 
 
 2. We free the SPOC from having to perform review and rework, for possibly incorrect and unoptimal use of the programming language and its builtin libraries by the crowd. Reviewing and getting the crowd to rework the usage of a framework or library may be more time-consuming than the SPOC directly reusing the code himself.
 
@@ -46,6 +46,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 1. You will have a list of tasks to review that are of type 'function tasks'. These correspond to 2-step functions, whose description will mention 1 or 2 small steps of pseudocode.
 2. Once you have reviewed a task and if needed, acted on it, mark it as reviewed for your library by adding a comment. 
 3. Convert the pseudocode into the equivalent code.
+4. Like the ['3rd-party library reuse SPOC'](CollaboRate-Process-Specification-for-Third-Party-Software-Reuse-SPOC), you will be on the lookout for opportunities to use the builtin functions of your programming language.
 
 [Back to Contents](#contents)
 
@@ -54,6 +55,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 |Contribution|Measurement|
 |-----|------|
 |Function tasks|You will be paid based on the number of function tasks.|
+|Reuse of builtin functions in the programming language|As per compensation rules for 3rd-party library reuse SPOCs|
 
 [Back to Contents](#contents)
 
