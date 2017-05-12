@@ -61,7 +61,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 |Contribution|Measurement|
 |------------|-----------|
-|Requirement gathering from customer.|Time-based|
+|Requirement gathering from customer.|Time-based. Ideally, should submit evidence of emails and verbal interaction time|
 |Conversion of gathered requirements, into initial tasks to be crowdsourced.|The number of microtasks executed for this initial work breakdown can be considered as the greater of the following two values:<br><ul><li>the size in characters of the initial requirement document given by the customer, divided by 2000.</li><li>the number of initial tasks/problem statements created to crowdsource.</li></ul>|
 |Requirement validation.|Based on percentage change needed in the text of the initial task.|
 |Use case validation.|Based on number of use cases + number of requirements|
