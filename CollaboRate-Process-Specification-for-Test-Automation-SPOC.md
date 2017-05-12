@@ -56,7 +56,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
 |Contribution|Measurement|
 |-----|------|
-|Function tasks|You will be paid based on the number of use case tasks.|
+|'Automated Test' task creation|You will be paid based on the number of 'automated test' tasks created.|
 |Manual testing|Number of times you had to execute a test case manually.|
 |Bugs filed|As per the number of bugs filed.|
 
