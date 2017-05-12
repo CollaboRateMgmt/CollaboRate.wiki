@@ -48,7 +48,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 4. You will perform the following operations on a copy of this document:  
   a. Consolidation of artistic and look&feel related things, into a separate document. This is to be handed over to the code reuse SPOC(s) and the programming language SPOC.  
   b. Conversion of tabular information to sentences.  
-  c. Conversion of images and diagrams to sentences.  
+  c. Conversion of images and diagrams to sentences.   
   d. Break large text into small independent texts. Each text should not be more than 2000 characters. To do this, you can paste sentences that explain the terms used, before the sentence to make independent.  
 5. Enter the small independent texts as the initial tasks in the task tracking system. 
 6. To be on the safe side, ask the customer to review the initial tasks.
