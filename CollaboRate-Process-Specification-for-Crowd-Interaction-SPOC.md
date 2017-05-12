@@ -5,7 +5,7 @@ Parent Page: [CollaboRate Process for IT Services Companies](CollaboRate-Process
 - [What We Expect From You](#what-we-expect-from-you)
 - [Why can't this work be Crowdsourced?](#why-cant-this-work-be-crowdsourced)
 - [The Process](#the-process)
-- [How are your Contributions Measured?](#how-are-your-contributions-measured)
+- [Your Contributions and their Measurement](#your-contributions-and-their-measurement)
 - [How you could Automate your Work](#how-you-could-automate-your-work)
 
 # **Who Should Read this Page**  
@@ -18,7 +18,7 @@ You are part of an IT Services Company, hereafter also called the Crowdsourcing 
 
 To fit/enjoy the job description/process mentioned further below on this page, we expect the following interests, beliefs and abilities from you:
 
-1. You are able and willing to do a quick validation of task breakdowns for 'duplicate tasks' and 'duplicate logic'. In duplicate tasks, as evident from the task summary, there should be a difference between the child tasks. By 'duplicate logic', the task should be broken down such that it is not a breakdown having same logic, but that operates on different data. This is where you get to use your intelligence. The rest of the expectations described below, are more common and straightforward, and we expect you to automate or help automate these in a short span of time.
+1. You are able and willing to do a quick validation of task breakdowns for 'duplicate tasks' and 'duplicate logic'. In duplicate tasks, as evident from the task summary, there should be a difference between the child tasks. By 'duplicate logic', the task should be broken down such that it is not a breakdown having same logic, but that operates on different data. You also need to quickly inspect the differences between the parent task and child task description (as highlighted by a diff tool) to check for any malicious intent. This is where you get to use your intelligence. The rest of the expectations described below, are highly administrative in nature. We expect you to automate or help automate these in a short span of time.
 
 2. You are experienced at responding to a huge number of emails. You also have enough practice using the task tracking system that will be used by the project. You are able to navigate and update the task tracking system efficiently. You are also good at tools such as Excel, for performing simple financial accounting and calculations.
 
@@ -55,7 +55,7 @@ To fit/enjoy the job description/process mentioned further below on this page, w
 
    If the safety deposit was enough, you will wait until any code modularization activity that is being done by the codebase reuse SPOC, is over. Then send an email to the crowd member, with the details of the problem statement (task). Send the most recently created task that has a go-ahead given to be crowdsourced. Doing this will reduce the chance of duplicate tasks differing only in data rather than logic, from being created. In the task tracking system, note the time the email was sent, as well as the email id of the crowd member assigned to the task. Ensure that the task id is in the subject. In case of closed source projects, you may need to refer to the output of some tool that provides a task id that is as unrelated as possible, to the previous task ids worked on by the crowd member. Also you will change the status of the task to 'assigned'. You will set an alarm with the deadline for this task id, to go off in the next 24 hours.
 
-6. The crowd member will do the work breakdown and mail you back, pasting the CollaboRate tool's output as the reply. Based on the output, you will do a minimum validation of the breakdown, that it should not be a 'duplicate task' or a 'duplicate logic' work breakdown. It is expected that this validation will be very fast as compared to the time needed by the crowd member to break down the task. You will then create two new child tasks in the task tracking system. You will cancel the alarm mentioned in the previous point. If however the work breakdown provided by the crowd member is invalid, you need to update the financial xls and confiscate the security deposit for this task. Accordingly update the task tracking system and mark this task again as unassigned. 
+6. The crowd member will do the work breakdown and mail you back, pasting the CollaboRate tool's output as the reply. Based on the output, you will do a minimum validation of the breakdown, that it should not be a 'duplicate task' or a 'duplicate logic' work breakdown. It is expected that this validation will be very fast as compared to the time needed by the crowd member to break down the task. You will then create two new child tasks in the task tracking system. You will cancel the alarm mentioned in the previous point. If however the work breakdown provided by the crowd member is invalid at your sanity check level itself, you need to update the financial xls and confiscate the security deposit for this task. Accordingly update the task tracking system and mark this task again as unassigned. 
 
 7. If the crowd member does not respond within the next 24 hours, the alarm will go off. Dismiss it and in your excel sheet for the financials, deduct the cost of 1 microtask from the security deposit.
 
@@ -70,14 +70,18 @@ You will send the changed description to the crowd member assigned to the task, 
 
 [Back to Contents](#contents)
 
-# **How are your Contributions Measured?**  
+# **Your Contributions and their Measurement**  
 
-You will be paid based on the number of emails you wrote and read.
+|Contribution|Measurement|
+|-----|------|
+|Sending and responding to emails|You will be paid based on the number of emails you wrote and read.|
+
 [Back to Contents](#contents)
 
 # **How you could Automate your Work**  
 - Create tools that will automatically update the financials xls/database and the task tracking system, based on the subject lines of the emails received and also their content.
 - Create tools to automatically generate and send emails, in response to emails received.
 - Better still, create (or help create) a web application, that can be used instead of (or in addition to) email-based communication.
+- Eventually only the design review and general crowd query handling part of this job description will remain after process automation
 
 [Back to Contents](#contents)
