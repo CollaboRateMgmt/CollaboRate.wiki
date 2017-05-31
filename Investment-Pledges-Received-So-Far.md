@@ -1,3 +1,4 @@
-|Investor|Amount pledged (INR)|  
-|====|=====|  
+
+|Investor|Amount pledged (INR)|
+|--------|--------------------|
 |Sohrab Saran|100000|
