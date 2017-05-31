@@ -5,7 +5,7 @@ Open source business models can use this process. Also, we hope that duplicate e
 
 The [open-source bounty model](https://en.wikipedia.org/wiki/Open-source_bounty) is the best open source business model. It allows crowdfunding of significant rewards from an unlimited number of requestors. The requests are to fix or enhance open source software. We may fund the development of CollaboRate with this model!
 
-At a high level, following is the planned process for using the CollaboRate process and the open source bounty model together. Note that this is a work in process, so some of the text below may be unclear:
+At a high level, following is the planned process for using the CollaboRate process and the open source bounty model together. Note that this is a work in progress, so some of the text below may be unclear:
 - Treat the open source software project as a maintenance project. Refer the process modifications needed, to use the CollaboRate tool and process for maintenance projects.
 - Create a fork of the open source software project, that corresponds to the Extreme Documentation (XD) format of the open source project. Assume that a sync mechanism exists between the two projects in both directions. 
    Note that XD format means: 
