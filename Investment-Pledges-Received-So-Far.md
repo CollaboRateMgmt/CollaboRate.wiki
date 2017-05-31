@@ -1,4 +1,4 @@
-[Investor Pitch](Investor-Pitch)
+[Back to Investor Pitch](Investor-Pitch)
 
 |Investor|Amount pledged (INR)|
 |--------|--------------------|
