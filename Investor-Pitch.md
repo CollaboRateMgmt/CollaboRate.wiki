@@ -2,7 +2,7 @@
 
 # Problem
 
-There is increasing job loss due to AI and Automation, and it is going to get worse. At the same time, this means that more jobs are becoming intellectual in nature. Solutions like Universal Basic Income are risky. They may be neither affordable nor sustainable.
+There is increasing job loss due to AI, Automation, and technology churn. Software development has become commonplace. As a result, competition for jobs and freelance opportunities has become cutthroat. The situation is only going to get worse. At the same time, this means that more jobs are becoming intellectual in nature. Solutions like Universal Basic Income are risky. They may be neither affordable nor sustainable.
 
 # Solution
 
