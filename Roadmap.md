@@ -1,6 +1,9 @@
 [Back to Home Page](https://github.com/CollaboRateMgmt/CollaboRate#collaborate---a-crowdsourcing-process-and-software-tool)
 
 The roadmap for the CollaboRate project is as follows:  
+- Make the WBS wizard generate SML output
+- Integrate with github bug tracking system for purpose of work breakdown examples.
+- Support code generation in js from work breakdown trees in github bug tracker.
 - Specify the process in sufficient details, in a role-specific manner. Invite review comments and refine the process, and process documentation accordingly.
 - Where people find the process too complex and/or in desparate need of automation before it can be practically used, provide additional tools and/or features to existing tools, to automate the processes.
 - Provide examples of using the CollaboRate process and tool, using the Github task tracking system. 
