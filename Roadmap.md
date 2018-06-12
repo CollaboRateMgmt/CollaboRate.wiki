@@ -11,4 +11,4 @@ The roadmap for the CollaboRate project is as follows:
 - Develop a website for companies requesting IT services, to register project requirements to crowdsourcing vendors and answer questions on financial and timeline expectations. This website will include payment facilities.
 - Mass advertise the website over the internet. Ensure enough evidence of Demand.
 - Develop a website for crowd members who want employment and who meet the criteria to work in the CollaboRate process, to register on the site and answer questions related to financial expectations. Ensure enough evidence of Supply. This website will include 2-way payment facilities.
-- Based on enough evidence of supply and demand, approach Venture Capitalists etc. to fund an example (startup) IT services company, It will be the first crowdsourcing vendor, that uses the CollaboRate process to execute projects. Such a venture will be profitable from day one with low risks. The SPOCs would need a good understanding of the CollaboRate process. They must be ready to refine and improvise in case of unexpected challenges seen.
+- Provide example of commercial use of the process.
