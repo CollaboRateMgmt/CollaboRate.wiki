@@ -1,6 +1,7 @@
-- The process is radical, even disruptive. We need to convince customers, organizations and people to try it out. Trial results and commercial success stories will further convince people to adopt it. 
-- The best way forward appears to be finding a customer. A website may need to be created, that is solely focused on attracting customers. 
-- We may need to create a model startup organization that will act as the crowdsourcing vendor. This may be needed to reduce the disruption that may be caused to a conventional IT services company. Once the concept is proven, other crowdsourcing vendors will start using CollaboRate.
+- A fully worked problem needs to be put into GitHub. Code generation for at least one programming language (e.g.) js needs to be included into the scope of the CollaboRate project. This will help people to understand how the system works.
+- Commercial success stories need to be attempted and showcased. 
+- Incentivised crowd peer review process and/or proprietary automated validation may be needed
+- Crowdsourced problems may need to be tagged by industrial document because even common knowledge available over the internet may take time for crowd members to understand and digest.
 - Developers write hundreds of lines of code per day. They may find the CollaboRate process overhead unbearable. But they must keep in mind that it is a worthwhile trade-off to:
   - Ensure fairness and transparency for their fellow workers, if not for themselves.
   - Maximize the use of human minds for fast economic progress. This is after all, 'Artificial AI'!
