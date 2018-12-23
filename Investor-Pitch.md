@@ -76,7 +76,7 @@ The model is applicable to entire IT Industry that is worth trillions of dollars
 - In summary, first dividends will be given out after 4-5 years.
 
 # How to Invest
-- Send mail to sohrabsaran@gmail.com with subject 'Pledge to Invest'. Mention the amount of funds you would like to invest, and whether you would like to remain anonymous. 
+- Send mail to contactus@crowdiantech.com with subject 'Pledge to Invest'. Mention the amount of funds you would like to invest, and whether you would like to remain anonymous. 
 - I will tabulate the pledges and publish them [here](Investment-Pledges-Received-So-Far).
 - Once the seed capital has been reached, I will call for the investments to be credited to an account.
 - Investors shall be updated with suitable frequency (every 6 months) on the progress and funds spent. 
